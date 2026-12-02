@@ -149,7 +149,7 @@ record PreguntaDto(@NotBlank @Size(max = 2000) String texto) {}
 record RespuestaDto(String texto) {}
 ```
 
-Fíjate en el `@Size(max = 2000)`: validar la longitud de la entrada con Bean Validation no es un detalle estético. Cada carácter que dejas pasar son tokens que pagas, y un usuario malicioso puede enviarte un texto de cien páginas.
+Fíjate en el `@Size(max = 2000)`: validar la longitud de la entrada con [Bean Validation](/2026/06/spring-boot-validation) no es un detalle estético. Cada carácter que dejas pasar son tokens que pagas, y un usuario malicioso puede enviarte un texto de cien páginas.
 
 Un detalle de la API que confunde al principio: `call()` no ejecuta nada por sí solo. La petición al modelo ocurre cuando pides el resultado con `content()`, `entity()`, `chatResponse()` o `responseEntity()`. Si necesitas metadatos como el uso de tokens o el motivo de fin, usa `chatResponse()` en lugar de `content()`.
 

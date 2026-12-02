@@ -49,7 +49,7 @@ Un monolito suele ser ideal cuando:
 Aunque sea una sola aplicación, conviene diseñarla con límites claros:
 
 1. **Modulariza por dominio**: Separa funcionalidades en módulos internos bien definidos.
-2. **Define contratos internos**: Evita accesos cruzados desordenados entre capas.
+2. **Define contratos internos**: Evita accesos cruzados desordenados entre [capas](/2026/04/arquitectura-capas).
 3. **Automatiza pruebas**: Unitarias, integración y regresión para reducir riesgo en despliegues.
 4. **[Observabilidad](/2026/07/observabilidad-microservicios) desde el inicio**: Logs estructurados, métricas y trazabilidad.
 5. **Prepara una evolución gradual**: Diseña para poder extraer módulos a futuro si el negocio lo requiere.

@@ -303,7 +303,7 @@ Testcontainers también ofrece la opción de reutilización explícita con `.wit
 
 Con contenedores compartidos, el estado de la base de datos persiste entre métodos de test dentro de la misma suite. Hay varias estrategias para mantener el aislamiento:
 
-**Transacciones revertidas**: la anotación `@Transactional` en los tests hace que Spring revierta la transacción al finalizar cada método. Es la opción más sencilla para tests de repositorio.
+**Transacciones revertidas**: la anotación [`@Transactional`](/2026/06/spring-transaction-management) en los tests hace que Spring revierta la transacción al finalizar cada método. Es la opción más sencilla para tests de repositorio.
 
 ```java
 @Transactional

@@ -314,7 +314,7 @@ class ProductIntegrationTest {
 }
 ```
 
-`@Transactional` en la clase de test hace que cada método se ejecute en una transacción que se revierte al terminar, manteniendo la base de datos limpia entre tests.
+[`@Transactional`](/2026/06/spring-transaction-management) en la clase de test hace que cada método se ejecute en una transacción que se revierte al terminar, manteniendo la base de datos limpia entre tests.
 
 `WebEnvironment.RANDOM_PORT` levanta el servidor en un puerto aleatorio, lo que evita conflictos si varios tests corren en paralelo.
 

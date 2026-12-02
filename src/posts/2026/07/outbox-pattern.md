@@ -38,7 +38,7 @@ public void confirmarPedido(String pedidoId) {
 }
 ```
 
-El `@Transactional` protege la escritura en base de datos, pero Kafka está fuera de esa transacción. Si la publicación falla — red caída, broker reiniciándose, error en la serialización — el pedido ya fue confirmado en la base de datos pero el resto del sistema no lo sabe. El inventario nunca reservó los productos. El pedido quedó en un estado inconsistente.
+El [`@Transactional`](/2026/06/spring-transaction-management) protege la escritura en base de datos, pero Kafka está fuera de esa transacción. Si la publicación falla — red caída, broker reiniciándose, error en la serialización — el pedido ya fue confirmado en la base de datos pero el resto del sistema no lo sabe. El inventario nunca reservó los productos. El pedido quedó en un estado inconsistente.
 
 Podría invertirse el orden, publicando primero en Kafka, pero el problema es el mismo con los roles cambiados.
 

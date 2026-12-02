@@ -1,10 +1,10 @@
 ---
 titulo: "Circuit Breaker en Spring Boot con Resilience4J"
-seoTitulo: "Circuit Breaker con Resilience4J en Spring Boot: guía práctica de tolerancia a fallos"
+seoTitulo: "Circuit Breaker con Resilience4J en Spring Boot"
 fecha: "2026-07-13"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a implementar el patrón Circuit Breaker en Spring Boot usando Resilience4J: estados, configuración, Retry, RateLimiter, Bulkhead y estrategias para entornos de producción."
+descripcion: "Circuit Breaker en Spring Boot con Resilience4J: estados y configuración, más Retry, RateLimiter y Bulkhead para entornos de producción."
 imagenPortada: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Java", "Backend", "Resilience4J", "Circuit Breaker", "Microservicios", "Tolerancia a Fallos"]
 categoria: "tech"

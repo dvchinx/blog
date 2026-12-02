@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Data Redis: más allá de la caché"
-seoTitulo: "Spring Data Redis: RedisTemplate, pub/sub, sorted sets y bloqueos distribuidos en Spring Boot"
+seoTitulo: "Spring Data Redis: RedisTemplate, pub/sub y locks"
 fecha: "2026-06-30"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a usar Spring Data Redis más allá de @Cacheable: operaciones directas con RedisTemplate, sorted sets, pub/sub, bloqueos distribuidos y repositorios Redis."
+descripcion: "Spring Data Redis más allá de @Cacheable: RedisTemplate, sorted sets, pub/sub, bloqueos distribuidos y repositorios Redis en Spring Boot."
 imagenPortada: "https://i.imgur.com/B9LJ6jO.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Redis", "Java", "Backend", "Caché", "Pub/Sub", "Distributed Systems"]
 categoria: "tech"

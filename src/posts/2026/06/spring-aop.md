@@ -1,10 +1,10 @@
 ---
 titulo: "Spring AOP: aspectos para código limpio y transversal"
-seoTitulo: "Spring AOP: guía práctica de Programación Orientada a Aspectos en Spring Boot"
+seoTitulo: "Spring AOP: programación orientada a aspectos en Spring"
 fecha: "2026-06-10"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a usar Spring AOP para separar responsabilidades transversales como logging, auditoría y métricas del código de negocio. Cubre pointcuts, advices, @Around, @Before, @AfterReturning y casos de uso reales."
+descripcion: "Spring AOP en Spring Boot: separa logging, auditoría y métricas del código de negocio con pointcuts y advices como @Around y @Before."
 imagenPortada: "https://images.unsplash.com/photo-1542831371-32f555c86880?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "AOP", "Java", "Backend", "Aspectos", "Logging"]
 categoria: "tech"

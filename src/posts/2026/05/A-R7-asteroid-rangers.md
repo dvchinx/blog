@@ -1,10 +1,10 @@
 ---
 titulo: "CCPL R7 - A. Asteroid Rangers"
-seoTitulo: "Asteroid Rangers — solución A (CCPL R7) y análisis de algoritmos"
+seoTitulo: "Asteroid Rangers: solución con Kruskal en Python (CCPL R7)"
 fecha: "2026-05-15"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Ejercicio A - CCPL R7 2025"
+descripcion: "Solución de Asteroid Rangers (CCPL R7) en Python: cuántas veces cambia el árbol de expansión mínima entre asteroides en movimiento, usando Kruskal."
 imagenPortada: "https://i.imgur.com/Ou7N1uO.png?w=1000&h=500&fit=crop"
 etiquetas: ["CCPL"]
 categoria: "coding"

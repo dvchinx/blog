@@ -1,10 +1,10 @@
 ---
 titulo: "Spring AMQP con RabbitMQ: mensajería asíncrona en Java"
-seoTitulo: "Spring AMQP con RabbitMQ: guía práctica de mensajería asíncrona en Spring Boot"
+seoTitulo: "RabbitMQ con Spring Boot y Spring AMQP: guía práctica"
 fecha: "2026-07-23"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a integrar RabbitMQ en Spring Boot con Spring AMQP: configura exchanges, queues y bindings, envía mensajes con RabbitTemplate y consúmelos con @RabbitListener, con manejo de errores y dead-letter queues."
+descripcion: "RabbitMQ en Spring Boot con Spring AMQP: exchanges, queues y bindings, envío con RabbitTemplate, consumo con @RabbitListener y dead-letter queues."
 imagenPortada: "https://i.imgur.com/J1U9rba.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "RabbitMQ", "Java", "Mensajería", "AMQP", "Backend"]
 categoria: "tech"

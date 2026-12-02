@@ -1,10 +1,10 @@
 ---
 titulo: "Kattis - Reversed Binary Numbers"
-seoTitulo: "Kattis Reversed Binary Numbers — solución en Python: invertir representación binaria"
+seoTitulo: "Kattis Reversed Binary Numbers: solución en Python"
 fecha: "2026-08-09"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Dificultad: 2.0 Fácil"
+descripcion: "Solución de Kattis Reversed Binary Numbers en Python: invierte la representación binaria de n y conviértela a decimal con int(s, 2)."
 imagenPortada: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=800&h=500&fit=crop"
 etiquetas: ["Kattis", "Math", "Strings", "Binary"]
 categoria: "coding"

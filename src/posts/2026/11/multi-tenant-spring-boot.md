@@ -4,7 +4,7 @@ seoTitulo: "Multi-tenant en Spring Boot: esquema, BD o tenant_id"
 fecha: "2026-11-03"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Multi-tenant en Spring Boot 4 con Hibernate 7: elige entre BD, esquema o tenant_id, toma el tenant del JWT, migra cada esquema con Flyway y evita fugas de datos."
+descripcion: "Multi-tenant en Spring Boot 4 con Hibernate 7: BD, esquema o tenant_id, el tenant desde el JWT, Flyway por esquema y cómo evitar fugas de datos."
 imagenPortada: "https://i.imgur.com/sT0pIcu.png"
 etiquetas: ["Spring Boot", "Arquitectura", "Hibernate", "Base de datos", "Microservicios", "Java", "Backend"]
 categoria: "tech"

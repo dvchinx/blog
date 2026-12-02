@@ -1,10 +1,10 @@
 ---
 titulo: "Documentación automática de APIs con Springdoc OpenAPI en Spring Boot"
-seoTitulo: "Springdoc OpenAPI en Spring Boot: guía completa de documentación automática de APIs REST"
+seoTitulo: "Springdoc OpenAPI en Spring Boot: Swagger UI y docs"
 fecha: "2026-08-08"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a generar documentación interactiva de tus APIs REST con Springdoc OpenAPI: configura Swagger UI, anota controladores y DTOs, protege el esquema con JWT, organiza múltiples grupos de APIs y personaliza la especificación para entornos reales."
+descripcion: "Documenta tus APIs REST con Springdoc OpenAPI en Spring Boot: Swagger UI, anotaciones en controladores y DTOs, seguridad JWT y grupos de APIs."
 imagenPortada: "https://i.imgur.com/D0kJrND.png?w=800&h=600&fit=crop"
 etiquetas: ["Spring Boot", "OpenAPI", "Swagger", "Java", "Backend", "REST API", "Documentación"]
 categoria: "tech"

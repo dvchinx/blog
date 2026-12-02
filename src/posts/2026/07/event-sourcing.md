@@ -1,10 +1,10 @@
 ---
 titulo: "Event Sourcing: guardar eventos en lugar de estado"
-seoTitulo: "Event Sourcing explicado: qué es, cómo funciona, ventajas y cuándo usarlo"
+seoTitulo: "Event Sourcing: qué es, cómo funciona y cuándo usarlo"
 fecha: "2026-07-03"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es Event Sourcing, por qué almacenar el historial de eventos en lugar del estado actual simplifica la auditoría y el debugging, y cómo se complementa con CQRS para construir sistemas más trazables y resilientes."
+descripcion: "Qué es Event Sourcing, por qué guardar eventos en lugar del estado facilita la auditoría y el debugging, y cómo se combina con CQRS."
 imagenPortada: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Event Sourcing", "CQRS", "Best Practices", "Software"]
 categoria: "tech"

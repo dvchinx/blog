@@ -1,10 +1,10 @@
 ---
 titulo: "282A - Bit++"
-seoTitulo: "Bit++ (Codeforces 282A) — solución y explicación de operadores bit a bit"
+seoTitulo: "Codeforces 282A Bit++: solución en Python explicada"
 fecha: "2026-02-24"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 173 (Div 2)"
+descripcion: "Solución de Codeforces 282A Bit++ en Python: recorre las instrucciones y suma o resta según contengan ++ o --. Explicación sencilla y código comentado."
 imagenPortada: "https://i.imgur.com/V41Ezdq.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "800 elo"]
 categoria: "coding"

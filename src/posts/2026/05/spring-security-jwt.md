@@ -1,10 +1,10 @@
 ---
 titulo: "Autenticación con Spring Security y JWT"
-seoTitulo: "Spring Security JWT: autenticación stateless en Spring Boot paso a paso"
+seoTitulo: "Spring Security con JWT en Spring Boot paso a paso"
 fecha: "2026-06-01"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a implementar autenticación stateless en Spring Boot usando Spring Security y JSON Web Tokens. Desde la configuración básica hasta el filtro de validación."
+descripcion: "Autenticación stateless en Spring Boot con Spring Security y JWT: configuración, generación de tokens y filtro de validación, paso a paso."
 imagenPortada: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring Security", "JWT", "Java", "Backend"]
 categoria: "tech"

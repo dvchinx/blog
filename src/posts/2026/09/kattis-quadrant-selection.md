@@ -1,10 +1,10 @@
 ---
 titulo: "Kattis - Quadrant Selection"
-seoTitulo: "Kattis Quadrant Selection — solución en C++: determinar el cuadrante de un punto"
+seoTitulo: "Kattis Quadrant Selection: solución en C++ explicada"
 fecha: "2026-09-12"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Dificultad: 1.1 Fácil"
+descripcion: "Solución de Kattis Quadrant Selection en C++: el cuadrante de un punto según el signo de x e y, con indexado por booleanos. Código explicado."
 imagenPortada: "https://i.imgur.com/qVt4pWP.png?w=800&h=500&fit=crop"
 etiquetas: ["Kattis", "Math", "Geometry", "Conditionals"]
 categoria: "coding"

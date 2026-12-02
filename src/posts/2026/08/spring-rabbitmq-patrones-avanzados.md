@@ -1,6 +1,6 @@
 ---
 titulo: "Patrones avanzados con RabbitMQ en Spring AMQP"
-seoTitulo: "Patrones avanzados de RabbitMQ con Spring AMQP: Publisher Confirms, RPC, TTL y Priority Queues"
+seoTitulo: "RabbitMQ avanzado en Spring: confirms, RPC, TTL y prioridad"
 fecha: "2026-08-12"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

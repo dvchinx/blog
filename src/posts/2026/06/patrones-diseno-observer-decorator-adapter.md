@@ -1,10 +1,10 @@
 ---
 titulo: "Patrones de Diseño en Java: Observer, Decorator y Adapter"
-seoTitulo: "Patrones de Diseño en Java: Observer, Decorator y Adapter con ejemplos prácticos"
+seoTitulo: "Patrones Observer, Decorator y Adapter en Java"
 fecha: "2026-06-20"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a aplicar tres patrones de diseño fundamentales en Java: Observer para notificaciones reactivas, Decorator para extender comportamiento sin herencia, y Adapter para integrar interfaces incompatibles."
+descripcion: "Patrones Observer, Decorator y Adapter en Java: notificar cambios, extender comportamiento sin herencia e integrar interfaces, con ejemplos."
 imagenPortada: "https://i.imgur.com/HLLPAvl.png?w=800&h=500&fit=crop"
 etiquetas: ["Java", "Patrones de Diseño", "Design Patterns", "Backend", "POO"]
 categoria: "tech"

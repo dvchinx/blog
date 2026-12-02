@@ -1,10 +1,10 @@
 ---
 titulo: "Arranque de julio en IA: Sonnet 5, Sol en Cerebras y Grok 4 en la puerta"
-seoTitulo: "Noticias IA inicio julio 2026: Claude Sonnet 5, GPT-5.6 Sol, Grok 4, Gemini 3.5 Pro"
+seoTitulo: "Noticias IA julio 2026: Claude Sonnet 5 y GPT-5.6 Sol"
 fecha: "2026-07-02"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Julio arranca con el lanzamiento de Claude Sonnet 5 como modelo por defecto para todos los usuarios, la preview de GPT-5.6 Sol en Cerebras a 750 tokens por segundo, Grok 4 anunciado para después del 4 de julio, y Google aplazando Gemini 3.5 Pro al mes en curso."
+descripcion: "Noticias de IA de inicio de julio 2026: Claude Sonnet 5 por defecto, GPT-5.6 Sol en Cerebras, Grok 4 y el retraso de Gemini 3.5 Pro."
 imagenPortada: "https://images.unsplash.com/photo-1674027444485-cec3da58eef4?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Anthropic", "OpenAI", "xAI", "Google"]
 categoria: "tech"

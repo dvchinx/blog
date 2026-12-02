@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Cloud Eureka: descubrimiento de servicios"
-seoTitulo: "Spring Cloud Eureka: guía de service discovery y registro con Spring Boot"
+seoTitulo: "Spring Cloud Eureka: service discovery en Spring Boot"
 fecha: "2026-07-10"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a implementar descubrimiento de servicios con Spring Cloud Eureka: configura el Eureka Server, registra microservicios como clientes, implementa balanceo de carga con Spring Cloud LoadBalancer y entiende cómo integrarlo con Spring Cloud Gateway."
+descripcion: "Service discovery con Spring Cloud Eureka: Eureka Server, registro de clientes, balanceo con Spring Cloud LoadBalancer e integración con Gateway."
 imagenPortada: "https://i.imgur.com/Ozk7rO6.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring Cloud", "Microservicios", "Java", "Backend", "Eureka"]
 categoria: "tech"

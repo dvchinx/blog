@@ -4,7 +4,7 @@ seoTitulo: "Solución de 362E. Petya and Pipes (CodeForces) en Python"
 fecha: "2026-06-11"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 212 (Div 2)"
+descripcion: "Solución de Codeforces 362E Petya and Pipes en Python: maximiza el flujo ampliando tuberías con flujo de costo mínimo (MCMF). Modelado y código."
 imagenPortada: "https://i.imgur.com/NLAiXiQ.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "2300 Elo", "Flujo de Costo Mínimo", "MCMF", "Grafos", "SPFA"]
 categoria: "coding"

@@ -4,7 +4,7 @@ seoTitulo: "Round Robin Scheduling — solución, explicación y algoritmos"
 fecha: "2026-03-06"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Ejercicio B - CCPL R1 2026"
+descripcion: "Solución de Round Robin Scheduling (CCPL R1) en Python: ordena las tareas por tiempo y calcula cuándo termina cada una sin simular segundo a segundo."
 imagenPortada: "https://i.imgur.com/xrcKuDA.png?w=800&h=500&fit=crop"
 etiquetas: ["CCPL"]
 categoria: "coding"

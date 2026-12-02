@@ -1,10 +1,10 @@
 ---
 titulo: "Arquitectura Hexagonal: Ports and Adapters en la práctica"
-seoTitulo: "Arquitectura Hexagonal explicada: Ports and Adapters con ejemplos en Java paso a paso"
+seoTitulo: "Arquitectura hexagonal: ports and adapters en Java"
 fecha: "2026-06-15"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es la Arquitectura Hexagonal (Ports and Adapters), por qué separa la lógica de negocio de los detalles técnicos y cómo implementarla en Java con un ejemplo concreto."
+descripcion: "Qué es la arquitectura hexagonal (Ports and Adapters), por qué separa el dominio de los detalles técnicos y cómo implementarla en Java con un ejemplo."
 imagenPortada: "https://images.unsplash.com/photo-1626285094816-39f688104ce0?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Hexagonal", "Clean Architecture", "Java", "Backend", "Best Practices"]
 categoria: "tech"

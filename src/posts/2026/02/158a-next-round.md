@@ -1,10 +1,10 @@
 ---
 titulo: "158A - Next Round"
-seoTitulo: "Next Round (Codeforces 158A) — solución, explicación y código en Python/JS"
+seoTitulo: "Codeforces 158A Next Round: solución en Python"
 fecha: "2026-02-27"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "VK Cup 2012 Qualification Round 1"
+descripcion: "Solución de Codeforces 158A Next Round en Python: cuenta quién tiene puntuación positiva y mayor o igual a la del k-ésimo, con el código explicado."
 imagenPortada: "https://i.imgur.com/PYYiXRA.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "800 elo"]
 categoria: "coding"

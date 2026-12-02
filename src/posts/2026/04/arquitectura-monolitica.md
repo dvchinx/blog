@@ -1,6 +1,6 @@
 ---
 titulo: "Arquitectura Monolitica"
-seoTitulo: "Arquitectura monolítica: características, ventajas y cuándo usarla"
+seoTitulo: "Arquitectura monolítica: ventajas y cuándo usarla"
 fecha: "2026-04-24"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

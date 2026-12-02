@@ -1,6 +1,6 @@
 ---
 titulo: "Spring Data JPA: persistencia sin boilerplate"
-seoTitulo: "Spring Data JPA: guía práctica para persistencia en Spring Boot"
+seoTitulo: "Spring Data JPA: guía práctica de persistencia"
 fecha: "2026-06-03"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

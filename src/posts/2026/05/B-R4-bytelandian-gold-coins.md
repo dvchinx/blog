@@ -1,10 +1,10 @@
 ---
 titulo: "CCPL R4 - B. Bytelandian Gold Coins"
-seoTitulo: "Bytelandian Gold Coins — solución B (CCPL R4) y análisis de programación dinámica"
+seoTitulo: "Bytelandian Gold Coins: solución con DP en Python"
 fecha: "2026-05-12"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Ejercicio B - CCPL R4 2026"
+descripcion: "Solución de Bytelandian Gold Coins (CCPL R4) en Python: programación dinámica con memoización para decidir si cambiar la moneda o venderla."
 imagenPortada: "https://i.imgur.com/TZe28SI.png?w=1000&h=500&fit=crop"
 etiquetas: ["CCPL"]
 categoria: "coding"

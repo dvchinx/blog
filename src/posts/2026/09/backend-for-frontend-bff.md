@@ -1,10 +1,10 @@
 ---
 titulo: "Backend for Frontend (BFF): un backend a la medida de cada cliente"
-seoTitulo: "Backend for Frontend (BFF) Pattern: qué es, cuándo usarlo y cómo implementarlo"
+seoTitulo: "Backend for Frontend (BFF): qué es y cómo implementarlo"
 fecha: "2026-09-29"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Qué es el patrón Backend for Frontend (BFF), por qué surge cuando web, móvil y partners consumen la misma API de microservicios, en qué se diferencia de un API Gateway genérico y cómo implementarlo con ejemplos prácticos."
+descripcion: "Qué es el patrón Backend for Frontend (BFF), cuándo conviene si web y móvil consumen tus microservicios y en qué se diferencia de un API Gateway."
 imagenPortada: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Microservices", "API Design", "BFF Pattern", "Best Practices"]
 categoria: "tech"

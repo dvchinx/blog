@@ -1,10 +1,10 @@
 ---
 titulo: "71A - Way too long words"
-seoTitulo: "Way too long words (Codeforces 71A) — solución y explicación de manipulación de strings"
+seoTitulo: "Codeforces 71A Way Too Long Words: solución en Python"
 fecha: "2026-02-15"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Beta Round 65 (Div 2)"
+descripcion: "Solución de Codeforces 71A Way Too Long Words en Python: abrevia las palabras de más de 10 letras con la primera letra, un número y la última."
 imagenPortada: "https://i.imgur.com/gTKjVJi.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "800 elo"]
 categoria: "coding"

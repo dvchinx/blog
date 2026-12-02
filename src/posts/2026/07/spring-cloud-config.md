@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Cloud Config: configuración centralizada para microservicios"
-seoTitulo: "Spring Cloud Config: guía práctica de configuración centralizada en Spring Boot"
+seoTitulo: "Spring Cloud Config: configuración centralizada"
 fecha: "2026-07-05"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a usar Spring Cloud Config Server y Config Client para gestionar la configuración de múltiples microservicios desde un repositorio Git centralizado, con soporte para perfiles, refresco en caliente y propiedades cifradas."
+descripcion: "Spring Cloud Config: centraliza en Git la configuración de tus microservicios, con perfiles, refresco en caliente y propiedades cifradas."
 imagenPortada: "https://i.imgur.com/qVzfPJp.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring Cloud", "Microservicios", "Java", "Backend", "Configuración"]
 categoria: "tech"

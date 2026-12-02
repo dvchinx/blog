@@ -1,10 +1,10 @@
 ---
 titulo: "Service Mesh: gestionando la comunicación entre microservicios con Istio"
-seoTitulo: "Service Mesh explicado: sidecar pattern, Istio, mTLS y traffic management"
+seoTitulo: "Service mesh explicado: sidecar, Istio y mTLS"
 fecha: "2026-09-22"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Qué es un service mesh, cómo funciona el patrón sidecar con Envoy e Istio, y cómo resuelve el tráfico, la seguridad y la observabilidad entre microservicios sin tocar el código de la aplicación."
+descripcion: "Qué es un service mesh, cómo funciona el sidecar con Envoy e Istio y cómo gestiona tráfico, seguridad y observabilidad sin tocar tu código."
 imagenPortada: "https://i.imgur.com/VB1sMdn.png?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Microservices", "Service Mesh", "Istio", "Kubernetes", "Observability"]
 categoria: "tech"

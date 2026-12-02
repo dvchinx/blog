@@ -1,10 +1,10 @@
 ---
 titulo: "Patrones de Microservicios: Circuit Breaker, Saga y API Gateway"
-seoTitulo: "Patrones de Microservicios: Circuit Breaker, Saga y API Gateway explicados con ejemplos"
+seoTitulo: "Patrones de microservicios: Circuit Breaker, Saga y Gateway"
 fecha: "2026-06-31"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende tres patrones fundamentales para arquitecturas de microservicios: Circuit Breaker para tolerancia a fallos, Saga para transacciones distribuidas y API Gateway para gestionar el acceso a servicios."
+descripcion: "Circuit Breaker, Saga y API Gateway: tres patrones clave de microservicios para tolerar fallos, coordinar transacciones y controlar el acceso."
 imagenPortada: "https://i.imgur.com/VHxjbCU.png?w=800&h=500&fit=crop"
 etiquetas: ["Microservicios", "Architecture", "Circuit Breaker", "Saga", "API Gateway", "Backend"]
 categoria: "tech"

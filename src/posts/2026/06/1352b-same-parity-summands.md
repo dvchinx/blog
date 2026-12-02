@@ -1,10 +1,10 @@
 ---
 titulo: "Codeforces 1352B - Same Parity Summands"
-seoTitulo: "Solución de 1352B. Same Parity Summands (CodeForces) en Python"
+seoTitulo: "Codeforces 1352B Same Parity Summands: solución en Python"
 fecha: "2026-06-16"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 643 (Div. 2)"
+descripcion: "Solución de Codeforces 1352B Same Parity Summands en Python: prueba con k impares o k pares y completa la suma con unos o doses. Explicación y código."
 imagenPortada: "https://i.imgur.com/WGyd0Cl.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "1200 elo", "Matemáticas", "Greedy"]
 categoria: "coding"

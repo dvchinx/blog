@@ -1,6 +1,6 @@
 ---
 titulo: "Arquitectura Orientada a Eventos (EDA)"
-seoTitulo: "Arquitectura orientada a eventos (EDA): qué es, ventajas y patrones"
+seoTitulo: "Arquitectura orientada a eventos (EDA): qué es y patrones"
 fecha: "2026-05-28"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

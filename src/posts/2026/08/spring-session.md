@@ -1,10 +1,10 @@
 ---
 titulo: "Sesiones distribuidas en Spring Boot con Spring Session"
-seoTitulo: "Spring Session con Redis en Spring Boot: guía completa de sesiones distribuidas"
+seoTitulo: "Spring Session con Redis: sesiones distribuidas"
 fecha: "2026-09-01"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a gestionar sesiones HTTP distribuidas en Spring Boot con Spring Session y Redis: configuración, persistencia, seguridad, expiración y consideraciones para entornos de múltiples instancias."
+descripcion: "Sesiones HTTP distribuidas en Spring Boot con Spring Session y Redis: configuración, persistencia, seguridad, expiración y varias instancias."
 imagenPortada: "https://i.imgur.com/c8xZ3zy.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring Session", "Redis", "Java", "Seguridad", "Backend"]
 categoria: "tech"

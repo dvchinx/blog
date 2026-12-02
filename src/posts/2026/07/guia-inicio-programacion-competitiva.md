@@ -1,6 +1,6 @@
 ---
 titulo: "Cómo empezar en programación competitiva"
-seoTitulo: "Guía para empezar en programación competitiva: plataformas, temas y estrategias"
+seoTitulo: "Cómo empezar en programación competitiva: guía completa"
 fecha: "2026-07-15"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

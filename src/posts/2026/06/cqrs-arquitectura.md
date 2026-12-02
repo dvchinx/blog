@@ -1,10 +1,10 @@
 ---
 titulo: "CQRS: separar lecturas y escrituras para escalar mejor"
-seoTitulo: "CQRS explicado: qué es Command Query Responsibility Segregation y cuándo usarlo"
+seoTitulo: "CQRS explicado: qué es y cuándo usarlo"
 fecha: "2026-06-27"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es CQRS, cómo separa las operaciones de lectura y escritura en un sistema, cuándo tiene sentido aplicarlo y qué ventajas ofrece frente a un modelo CRUD tradicional."
+descripcion: "Qué es CQRS, cómo separa lecturas y escrituras, cuándo conviene aplicarlo y qué ventajas tiene frente a un modelo CRUD tradicional."
 imagenPortada: "https://i.imgur.com/G4VvzdP.png?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "CQRS", "Best Practices", "Software", "Design Patterns"]
 categoria: "tech"

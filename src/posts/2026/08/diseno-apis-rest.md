@@ -1,10 +1,10 @@
 ---
 titulo: "Diseño de APIs REST: principios y convenciones que todo equipo debería seguir"
-seoTitulo: "Diseño de APIs REST: guía de principios, convenciones y buenas prácticas"
+seoTitulo: "Diseño de APIs REST: principios y buenas prácticas"
 fecha: "2026-08-06"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende los principios fundamentales del diseño de APIs REST: cómo nombrar recursos, elegir métodos HTTP correctamente, usar códigos de estado, paginar resultados y manejar errores de forma consistente."
+descripcion: "Principios de diseño de APIs REST: nombres de recursos, métodos HTTP, códigos de estado, paginación y un manejo de errores consistente."
 imagenPortada: "https://i.imgur.com/VBbdPRV.png?w=800&h=500&fit=crop"
 etiquetas: ["REST", "API Design", "Best Practices", "Architecture", "Backend"]
 categoria: "tech"

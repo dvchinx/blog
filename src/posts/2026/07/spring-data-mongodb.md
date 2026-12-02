@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Data MongoDB: persistencia NoSQL con Spring Boot"
-seoTitulo: "Spring Data MongoDB en Spring Boot: guía práctica de persistencia NoSQL con documentos"
+seoTitulo: "Spring Data MongoDB en Spring Boot: guía práctica"
 fecha: "2026-07-22"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a usar Spring Data MongoDB en Spring Boot: modela documentos con @Document, crea repositorios sin boilerplate, escribe queries derivadas y personalizadas con MongoTemplate, y gestiona índices para consultas eficientes."
+descripcion: "Spring Data MongoDB en Spring Boot: documentos con @Document, repositorios, queries derivadas, MongoTemplate e índices para consultas eficientes."
 imagenPortada: "https://i.imgur.com/4XhZeUs.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "MongoDB", "Spring Data", "Java", "Backend", "NoSQL"]
 categoria: "tech"

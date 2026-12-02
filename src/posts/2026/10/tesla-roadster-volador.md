@@ -4,7 +4,7 @@ seoTitulo: "Tesla Roadster volador: qué mostró Musk y qué falta"
 fecha: "2026-10-17"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Tesla Roadster volador: qué mostró Elon Musk el 15 de octubre, cómo funcionan sus propulsores de SpaceX, versiones, precio, física del salto y por qué aún no vuela."
+descripcion: "Tesla Roadster volador: qué mostró Musk el 15 de octubre, cómo funcionan sus propulsores de SpaceX, versiones, precio y por qué aún no vuela."
 imagenPortada: "https://i.imgur.com/J0Ydwkt.png"
 etiquetas: ["Tesla", "Elon Musk", "SpaceX", "Autos voladores", "Vehículos eléctricos", "Noticias"]
 categoria: "tech"

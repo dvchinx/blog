@@ -1,10 +1,10 @@
 ---
 titulo: "Idempotencia en APIs y sistemas distribuidos: operaciones seguras de reintentar"
-seoTitulo: "Idempotencia en APIs REST y sistemas distribuidos: patrones, claves de idempotencia y deduplicación"
+seoTitulo: "Idempotencia en APIs REST y sistemas distribuidos"
 fecha: "2026-08-11"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es la idempotencia, por qué es esencial en APIs y sistemas distribuidos, cómo implementar claves de idempotencia en operaciones HTTP y cómo garantizar procesamiento exactamente-una-vez en consumidores de mensajes."
+descripcion: "Qué es la idempotencia, por qué es esencial en APIs y sistemas distribuidos, y cómo implementar claves de idempotencia y deduplicar mensajes."
 imagenPortada: "https://i.imgur.com/XSccD7r.png?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "APIs", "Distributed Systems", "Best Practices", "Reliability"]
 categoria: "tech"

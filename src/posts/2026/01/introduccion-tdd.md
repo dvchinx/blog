@@ -1,6 +1,6 @@
 ---
 titulo: "Introducción a Test-Driven Development (TDD)"
-seoTitulo: "Introducción a TDD: Test-Driven Development, ciclo Red-Green-Refactor y ejemplos"
+seoTitulo: "Introducción a TDD: ciclo Red-Green-Refactor con ejemplos"
 fecha: "2026-01-12"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

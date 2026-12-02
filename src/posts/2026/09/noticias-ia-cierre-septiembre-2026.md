@@ -1,10 +1,10 @@
 ---
 titulo: "IA en la recta final de septiembre: la carrera de la ciberseguridad, Opus 5.5 y Claude construyendo a Claude"
-seoTitulo: "Noticias IA septiembre 2026: GPT-6 Astra, Gemini 3.8 Flash Cyber, Claude Opus 5.5, organismo de autorregulación, Grok 4.7"
+seoTitulo: "Noticias IA fin de septiembre 2026: GPT-6 Astra y Opus 5.5"
 fecha: "2026-09-26"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Septiembre cierra con los tres grandes laboratorios lanzando modelos de ciberseguridad en la misma semana (GPT-6 Astra, Gemini 3.8 Flash Cyber y Mythos 5.1), Anthropic estrenando Claude Opus 5.5 un 40% más barato, la revelación de que Claude ya lidera el 26% de la I+D de Anthropic, un movimiento de Anthropic, OpenAI y Google hacia un organismo de autorregulación de seguridad, y el fin del retraso de Grok 4.7 en xAI."
+descripcion: "Noticias de IA de fin de septiembre 2026: GPT-6 Astra, Gemini 3.8 Flash Cyber, Claude Opus 5.5 un 40% más barato y un organismo de autorregulación."
 imagenPortada: "https://i.imgur.com/mrND9GN.png?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Anthropic", "OpenAI", "Google", "xAI", "Seguridad IA", "Ciberseguridad"]
 categoria: "tech"

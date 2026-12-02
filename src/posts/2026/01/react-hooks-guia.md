@@ -1,6 +1,6 @@
 ---
 titulo: "React Hooks: Una Guía Completa"
-seoTitulo: "React Hooks — guía completa: useState, useEffect, useMemo y buenas prácticas"
+seoTitulo: "React Hooks: guía de useState, useEffect y useMemo"
 fecha: "2026-01-10"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

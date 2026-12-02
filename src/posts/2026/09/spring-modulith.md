@@ -1,10 +1,10 @@
 ---
 titulo: "Monolitos modulares con Spring Modulith"
-seoTitulo: "Spring Modulith: monolito modular en Spring Boot — módulos, eventos y tests de arquitectura"
+seoTitulo: "Spring Modulith: monolito modular en Spring Boot"
 fecha: "2026-09-08"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a estructurar aplicaciones Spring Boot como monolitos modulares con Spring Modulith: definición de módulos, comunicación mediante eventos, enforcement de dependencias y tests de arquitectura automatizados."
+descripcion: "Monolitos modulares con Spring Modulith en Spring Boot: módulos, comunicación por eventos, control de dependencias y tests de arquitectura."
 imagenPortada: "https://i.imgur.com/EsMz4Hg.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring Modulith", "Java", "Arquitectura", "Monolito Modular", "Backend"]
 categoria: "tech"

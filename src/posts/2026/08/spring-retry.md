@@ -1,10 +1,10 @@
 ---
 titulo: "Reintentos declarativos en Spring Boot con Spring Retry"
-seoTitulo: "Spring Retry: @Retryable, @Recover, RetryTemplate y backoff en Spring Boot"
+seoTitulo: "Spring Retry: @Retryable, @Recover y backoff"
 fecha: "2026-08-23"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a manejar fallos transitorios en Spring Boot con Spring Retry: anotaciones @Retryable y @Recover, backoff exponencial con jitter, RetryTemplate programático y cuándo preferirlo sobre un Circuit Breaker."
+descripcion: "Fallos transitorios en Spring Boot con Spring Retry: @Retryable, @Recover, backoff exponencial con jitter, RetryTemplate y cuándo usar Circuit Breaker."
 imagenPortada: "https://i.imgur.com/q58nOu9.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring Retry", "Java", "Resiliencia", "Backend"]
 categoria: "tech"

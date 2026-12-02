@@ -1,10 +1,10 @@
 ---
 titulo: "Virtual Threads en Spring Boot: concurrencia sin el coste de los hilos de plataforma"
-seoTitulo: "Virtual Threads en Spring Boot 3.2+ — concurrencia con Project Loom, configuración y trampas comunes"
+seoTitulo: "Virtual Threads en Spring Boot 3.2+: guía y trampas"
 fecha: "2026-09-24"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Cómo activar y aprovechar los Virtual Threads de Java 21 (Project Loom) en Spring Boot 3.2+: configuración, impacto en Tomcat y en pools JDBC, el problema del pinning con synchronized, y cuándo NO usarlos."
+descripcion: "Virtual Threads de Java 21 en Spring Boot 3.2+: cómo activarlos, su impacto en Tomcat y JDBC, el pinning con synchronized y cuándo no usarlos."
 imagenPortada: "https://i.imgur.com/pNfhKCT.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Java 21", "Virtual Threads", "Project Loom", "Concurrencia", "Backend"]
 categoria: "tech"

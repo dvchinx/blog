@@ -1,6 +1,6 @@
 ---
 titulo: "Spring WebFlux: programación reactiva con Spring Boot"
-seoTitulo: "Spring WebFlux: guía práctica de programación reactiva en Spring Boot"
+seoTitulo: "Spring WebFlux: programación reactiva en Spring Boot"
 fecha: "2026-06-11"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

@@ -1,10 +1,10 @@
 ---
 titulo: "Kattis - Bela"
-seoTitulo: "Kattis Bela — solución en C++: puntaje de cartas con tabla de consulta"
+seoTitulo: "Kattis Bela: solución en C++ con tabla de consulta"
 fecha: "2026-08-29"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Dificultad: 1.9 · Fácil"
+descripcion: "Solución de Kattis Bela en C++: suma los puntos de cada carta con una tabla de consulta según sea o no del palo dominante. Ejemplo paso a paso."
 imagenPortada: "https://images.unsplash.com/photo-1607637508975-bf0090d7a0b4?w=800&h=500&fit=crop"
 etiquetas: ["Kattis", "Implementation", "Strings", "C++"]
 categoria: "coding"

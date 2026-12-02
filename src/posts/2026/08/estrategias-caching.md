@@ -1,10 +1,10 @@
 ---
 titulo: "Estrategias de caché: diseñar sistemas que escalan sin explotar la base de datos"
-seoTitulo: "Estrategias de caché en Java y Spring Boot: cache-aside, write-through, write-behind y stampede"
+seoTitulo: "Estrategias de caché: cache-aside, write-through y más"
 fecha: "2026-08-25"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Una guía exhaustiva sobre estrategias de caché —cache-aside, read-through, write-through, write-behind— y los problemas clásicos de invalidación, stampede y consistencia, implementados con Java y Spring Boot."
+descripcion: "Estrategias de caché en Java y Spring Boot (cache-aside, read-through, write-through y write-behind) y cómo evitar stampede e inconsistencias."
 imagenPortada: "https://i.imgur.com/pDE3lG9.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Java", "Caching", "Redis", "Architecture", "Backend", "Performance"]
 categoria: "tech"

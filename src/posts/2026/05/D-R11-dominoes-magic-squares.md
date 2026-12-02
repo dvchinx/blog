@@ -1,10 +1,10 @@
 ---
 titulo: "CCPL R11 - D. Dominoes Magic Squares"
-seoTitulo: "Solución de D. Dominoes Magic Squares (UVa 13296) | CCPL R11 | C++"
+seoTitulo: "UVa 13296 Dominoes Magic Squares: solución en C++"
 fecha: "2026-05-24"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Ejercicio D - CCPL R11 2025"
+descripcion: "Solución de UVa 13296 Dominoes Magic Squares (CCPL R11) en C++: backtracking con poda por sumas parciales para formar un cuadrado mágico 4×4."
 imagenPortada: "https://i.imgur.com/aa8uVzn.png?w=1000&h=500&fit=crop"
 etiquetas: ["CCPL", "C++", "UVa", "Backtracking", "Poda"]
 categoria: "coding"

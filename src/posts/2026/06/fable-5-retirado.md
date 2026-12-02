@@ -1,10 +1,10 @@
 ---
 titulo: "Por qué Anthropic retiró Claude Fable 5: el hackeo que cambió el debate sobre la IA"
-seoTitulo: "Claude Fable 5 retirado tras hackeo: qué ocurrió y reflexiones sobre seguridad en IA"
+seoTitulo: "Claude Fable 5 retirado tras un hackeo: qué ocurrió"
 fecha: "2026-06-14"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Cuatro días después de su lanzamiento, Anthropic retiró Claude Fable 5 de acceso general tras un incidente de seguridad coordinado. Esto es lo que sabemos y lo que implica para el futuro de la IA de frontera."
+descripcion: "Anthropic retiró Claude Fable 5 cuatro días después de su lanzamiento tras un incidente de seguridad. Qué sabemos y qué implica para la IA de frontera."
 imagenPortada: "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "Anthropic", "Claude", "Claude Fable 5", "Seguridad", "Noticias"]
 categoria: "tech"

@@ -1,6 +1,6 @@
 ---
 titulo: "Spring Boot con Apache Kafka: mensajería orientada a eventos"
-seoTitulo: "Spring Boot con Apache Kafka: guía práctica de mensajería y event streaming"
+seoTitulo: "Apache Kafka con Spring Boot: guía práctica"
 fecha: "2026-06-24"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

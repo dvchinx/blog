@@ -1,6 +1,6 @@
 ---
 titulo: "Arquitectura por Capas"
-seoTitulo: "Arquitectura por capas: separación de responsabilidades y diseño en capas"
+seoTitulo: "Arquitectura por capas: qué es y cómo diseñarla"
 fecha: "2026-04-29"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

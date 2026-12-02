@@ -1,10 +1,10 @@
 ---
 titulo: "APIs GraphQL con Spring Boot y Spring GraphQL"
-seoTitulo: "Spring GraphQL: construir APIs GraphQL con Spring Boot — esquema, resolvers, DataLoaders y testing"
+seoTitulo: "Spring GraphQL: APIs GraphQL con Spring Boot"
 fecha: "2026-09-17"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a construir APIs GraphQL con Spring Boot y Spring GraphQL: definición de esquema SDL, anotaciones de mapeo, resolución de relaciones, el problema N+1 con DataLoaders, manejo de errores y testing."
+descripcion: "APIs GraphQL con Spring Boot y Spring GraphQL: esquema SDL, anotaciones de mapeo, el problema N+1 con DataLoaders, manejo de errores y testing."
 imagenPortada: "https://i.imgur.com/UktyzLI.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "GraphQL", "Java", "API", "Backend", "Spring GraphQL"]
 categoria: "tech"

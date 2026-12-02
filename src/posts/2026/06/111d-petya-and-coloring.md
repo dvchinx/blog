@@ -4,7 +4,7 @@ seoTitulo: "Solución de 111D. Petya and Coloring (CodeForces) en Python"
 fecha: "2026-06-03"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Beta Round 85 (Div 1 Only)"
+descripcion: "Solución de Codeforces 111D Petya and Coloring en Python: cuenta las coloraciones válidas con combinatoria, inclusión-exclusión y programación dinámica."
 imagenPortada: "https://i.imgur.com/0qbo0AW.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "2300-2400 Elo", "DP", "Combinatoria", "Inclusión-Exclusión"]
 categoria: "coding"

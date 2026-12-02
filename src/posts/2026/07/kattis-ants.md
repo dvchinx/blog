@@ -1,10 +1,10 @@
 ---
 titulo: "Kattis - Ants"
-seoTitulo: "Kattis Ants — solución en Python: el truco de las hormigas que se atraviesan"
+seoTitulo: "Kattis Ants: solución en Python y el truco clave"
 fecha: "2026-07-31"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Dificultad: 2.1 Fácil"
+descripcion: "Solución de Kattis Ants en Python: si las hormigas se atraviesan en vez de rebotar, el tiempo mínimo y el máximo salen de una sola pasada."
 imagenPortada: "https://i.imgur.com/v3rMluG.png?w=800&h=600&fit=crop"
 etiquetas: ["Kattis", "Greedy", "Math"]
 categoria: "coding"

@@ -1,10 +1,10 @@
 ---
 titulo: "Codeforces 189A - Cut Ribbon"
-seoTitulo: "Solución de 189A. Cut Ribbon (CodeForces) en Python — Programación Dinámica"
+seoTitulo: "Codeforces 189A Cut Ribbon: solución con DP en Python"
 fecha: "2026-07-08"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 119 (Div. 2)"
+descripcion: "Solución de Codeforces 189A Cut Ribbon en Python: programación dinámica tipo mochila ilimitada para maximizar los trozos de longitud a, b o c."
 imagenPortada: "https://i.imgur.com/65CUoV3.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "1600 elo", "DP", "Knapsack"]
 categoria: "coding"

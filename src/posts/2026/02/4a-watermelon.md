@@ -1,10 +1,10 @@
 ---
 titulo: "4A - Watermelon"
-seoTitulo: "Watermelon (Codeforces 4A) — solución y explicación de Codeforces"
+seoTitulo: "Codeforces 4A Watermelon: solución en Python explicada"
 fecha: "2026-02-13"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Beta Round 4 (Div. 2 Only)"
+descripcion: "Solución de Codeforces 4A Watermelon en Python: por qué basta comprobar que el peso es par y mayor que 2, con el caso borde explicado y el código."
 imagenPortada: "https://i.imgur.com/YxWXlzs.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "800 elo"]
 categoria: "coding"

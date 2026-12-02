@@ -1,10 +1,10 @@
 ---
 titulo: "IA en el cierre de agosto: Anthropic gana dinero, Luna gratis, Gemini llega a mil millones y xAI no para"
-seoTitulo: "Noticias IA cierre agosto 2026: Anthropic primer beneficio Q2, GPT-5.6 Luna gratis, Gemini 1B usuarios, Grok 4.6, EU AI Act"
+seoTitulo: "Noticias IA fin de agosto 2026: Anthropic, GPT-5.6 y Gemini"
 fecha: "2026-08-27"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "La segunda mitad de agosto cierra con Anthropic reportando su primer beneficio operativo de $559M con $10.9B de ingresos en Q2, GPT-5.6 Luna convirtiéndose en el modelo gratuito predeterminado de ChatGPT tras un corte del 80% de precios, Gemini cruzando los 1.000 millones de usuarios activos mensuales y lanzando Gemini 3.7 Flash, Grok 4.6 empatando con Sol en el índice de inteligencia de Artificial Analysis, DeepSeek subiendo precios un 93%, y la Unión Europea comenzando a aplicar el Reglamento de IA el 2 de agosto."
+descripcion: "Noticias de IA de fin de agosto 2026: primer beneficio de Anthropic, GPT-5.6 Luna gratis en ChatGPT, Gemini con 1.000M de usuarios y Grok 4.6."
 imagenPortada: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Anthropic", "OpenAI", "Google", "xAI", "DeepSeek", "Regulación IA"]
 categoria: "tech"

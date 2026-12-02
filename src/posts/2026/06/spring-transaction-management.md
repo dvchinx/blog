@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Transaction Management: @Transactional a fondo"
-seoTitulo: "Spring Transaction Management: guía completa de @Transactional en Spring Boot"
+seoTitulo: "@Transactional en Spring Boot: guía de transacciones"
 fecha: "2026-06-16"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Domina la gestión de transacciones en Spring Boot: propagación, niveles de aislamiento, rollback, transacciones programáticas y errores comunes que debes evitar."
+descripcion: "Transacciones en Spring Boot con @Transactional: propagación, niveles de aislamiento, rollback, uso programático y errores comunes."
 imagenPortada: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring", "Java", "Backend", "Transacciones", "Base de datos"]
 categoria: "tech"

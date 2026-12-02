@@ -1,10 +1,10 @@
 ---
 titulo: "CCPL R11 - A. Document Analyzer"
-seoTitulo: "Solución de A. Document Analyzer (UVa 11860) | CCPL R11 | Python"
+seoTitulo: "UVa 11860 Document Analyzer: solución en Python (CCPL R11)"
 fecha: "2026-05-18"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Ejercicio A - CCPL R11 2025"
+descripcion: "Solución de UVa 11860 Document Analyzer (CCPL R11) en Python: ventana deslizante con dos punteros para el tramo mínimo con todas las palabras."
 imagenPortada: "https://i.imgur.com/OEH9VDX.png?w=1000&h=500&fit=crop"
 etiquetas: ["CCPL", "UVa", "Sliding Window"]
 categoria: "coding"

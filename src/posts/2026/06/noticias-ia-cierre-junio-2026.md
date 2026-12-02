@@ -1,10 +1,10 @@
 ---
 titulo: "IA en la recta final de junio: G7, IPOs y control de exportaciones"
-seoTitulo: "Noticias IA segunda mitad junio 2026: G7 Évian, IPO Anthropic, GPT-5.5-Cyber, Gemini Omni"
+seoTitulo: "Noticias IA fin de junio 2026: G7, IPO de Anthropic y más"
 fecha: "2026-06-26"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "La segunda mitad de junio estuvo marcada por el G7 en Évian con los CEOs de los tres grandes laboratorios de IA, las presentaciones confidenciales de S-1 de Anthropic y OpenAI ante la SEC, controles de exportación sobre Fable 5, y el lanzamiento de Gemini Omni y GPT-5.5-Cyber."
+descripcion: "Noticias de IA de fin de junio 2026: el G7 de Évian, las S-1 de Anthropic y OpenAI, controles a Fable 5, Gemini Omni y GPT-5.5-Cyber."
 imagenPortada: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Anthropic", "OpenAI", "Google", "G7"]
 categoria: "tech"

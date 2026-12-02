@@ -1,10 +1,10 @@
 ---
 titulo: "Saga Pattern: coordinando transacciones distribuidas en microservicios"
-seoTitulo: "Saga Pattern: qué es, cómo funciona y cuándo usarlo en microservicios"
+seoTitulo: "Saga Pattern en microservicios: qué es y cómo usarlo"
 fecha: "2026-07-11"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende cómo el patrón Saga resuelve el problema de las transacciones distribuidas en microservicios, con ejemplos de coreografía y orquestación, transacciones compensatorias y consejos para implementarlo correctamente."
+descripcion: "Cómo el patrón Saga resuelve las transacciones distribuidas en microservicios: coreografía frente a orquestación y transacciones compensatorias."
 imagenPortada: "https://i.imgur.com/BYhduRM.png?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Microservices", "Distributed Systems", "Saga Pattern", "Best Practices"]
 categoria: "tech"

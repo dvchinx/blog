@@ -1,10 +1,10 @@
 ---
 titulo: "Kattis - Jolly Jumpers"
-seoTitulo: "Kattis Jolly Jumpers — solución en Python: verificar diferencias consecutivas completas"
+seoTitulo: "Kattis Jolly Jumpers: solución en Python explicada"
 fecha: "2026-08-14"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Dificultad: 2.5 Media"
+descripcion: "Solución de Kattis Jolly Jumpers en Python: comprueba que las diferencias absolutas consecutivas cubren de 1 a n−1. Casos borde y código."
 imagenPortada: "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=800&h=500&fit=crop"
 etiquetas: ["Kattis", "Sets", "Math", "Sorting"]
 categoria: "coding"

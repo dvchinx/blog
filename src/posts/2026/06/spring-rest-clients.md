@@ -1,10 +1,10 @@
 ---
 titulo: "Spring REST Clients: RestTemplate, WebClient y RestClient"
-seoTitulo: "Spring REST Clients: guía práctica de RestTemplate, WebClient y RestClient en Spring Boot"
+seoTitulo: "RestTemplate vs WebClient vs RestClient en Spring Boot"
 fecha: "2026-06-18"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a consumir APIs REST en Spring Boot con RestTemplate, WebClient reactivo y el nuevo RestClient de Spring 6.1. Cuándo usar cada uno, configuración, manejo de errores y buenas prácticas."
+descripcion: "RestTemplate, WebClient o RestClient: cómo consumir APIs REST en Spring Boot, cuándo usar cada uno, configuración y manejo de errores."
 imagenPortada: "https://i.imgur.com/wCQ8A4K.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "REST", "WebClient", "RestTemplate", "RestClient", "Java", "Backend", "HTTP"]
 categoria: "tech"

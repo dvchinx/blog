@@ -1,10 +1,10 @@
 ---
 titulo: "Feature Flags: despliegue continuo sin riesgo en producción"
-seoTitulo: "Feature Flags: qué son, cómo funcionan y cuándo usarlos en producción"
+seoTitulo: "Feature flags: qué son y cuándo usarlos en producción"
 fecha: "2026-08-04"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué son los feature flags, los patrones principales para usarlos, cómo evitar los antipatrones más comunes y qué herramientas existen para gestionarlos en proyectos reales."
+descripcion: "Qué son los feature flags, patrones para usarlos, antipatrones que conviene evitar y herramientas para gestionarlos en proyectos reales."
 imagenPortada: "https://i.imgur.com/xE9hwAk.png?w=800&h=600&fit=crop"
 etiquetas: ["Architecture", "DevOps", "Best Practices", "Feature Flags", "CI/CD"]
 categoria: "tech"

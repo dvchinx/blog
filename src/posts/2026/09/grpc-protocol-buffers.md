@@ -1,10 +1,10 @@
 ---
 titulo: "gRPC y Protocol Buffers: comunicación eficiente entre microservicios"
-seoTitulo: "gRPC y Protocol Buffers: qué son, cómo funcionan y cuándo usarlos en microservicios"
+seoTitulo: "gRPC y Protocol Buffers: qué son y cuándo usarlos"
 fecha: "2026-09-19"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es gRPC, cómo funcionan los Protocol Buffers, los cuatro tipos de streaming que ofrece, y cuándo tiene sentido usarlo en lugar de REST en arquitecturas de microservicios."
+descripcion: "Qué es gRPC, cómo funcionan los Protocol Buffers, sus cuatro tipos de streaming y cuándo conviene usarlo en lugar de REST en microservicios."
 imagenPortada: "https://i.imgur.com/0gGKtzp.png?w=800&h=500&fit=crop"
 etiquetas: ["gRPC", "Protocol Buffers", "Microservices", "APIs", "Architecture", "Backend"]
 categoria: "tech"

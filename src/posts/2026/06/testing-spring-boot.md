@@ -1,10 +1,10 @@
 ---
 titulo: "Testing en Spring Boot: JUnit 5 y Mockito"
-seoTitulo: "Testing en Spring Boot: guía práctica con JUnit 5, Mockito y MockMvc"
+seoTitulo: "Testing en Spring Boot con JUnit 5, Mockito y MockMvc"
 fecha: "2026-06-05"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a escribir pruebas unitarias e de integración en Spring Boot usando JUnit 5, Mockito para mocking y MockMvc para la capa web. Cubre @WebMvcTest, @DataJpaTest y @SpringBootTest."
+descripcion: "Pruebas unitarias y de integración en Spring Boot con JUnit 5, Mockito y MockMvc: cuándo usar @WebMvcTest, @DataJpaTest y @SpringBootTest."
 imagenPortada: "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Testing", "JUnit 5", "Mockito", "MockMvc", "Java", "Backend"]
 categoria: "tech"

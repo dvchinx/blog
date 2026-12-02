@@ -1,10 +1,10 @@
 ---
 titulo: "Codeforces 474B - Worms"
-seoTitulo: "Solución de 474B. Worms (CodeForces) en Python — Sumas Prefijas y Búsqueda Binaria"
+seoTitulo: "Codeforces 474B Worms: sumas prefijas y búsqueda binaria"
 fecha: "2026-07-16"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 271 (Div. 2)"
+descripcion: "Solución de Codeforces 474B Worms en Python: sumas prefijas y búsqueda binaria para saber en qué montón está cada gusano. Explicación y código."
 imagenPortada: "https://i.imgur.com/Ad0ybZX.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "1200 elo", "Binary Search", "Prefix Sums"]
 categoria: "coding"

@@ -1,10 +1,10 @@
 ---
 titulo: "Observabilidad en microservicios: logging, métricas y trazabilidad distribuida"
-seoTitulo: "Observabilidad en microservicios: los tres pilares para operar sistemas distribuidos"
+seoTitulo: "Observabilidad en microservicios: logs, métricas y trazas"
 fecha: "2026-07-14"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es la observabilidad, por qué es imprescindible en arquitecturas de microservicios y cómo implementar sus tres pilares —logs, métricas y trazas distribuidas— para diagnosticar y entender tu sistema en producción."
+descripcion: "Qué es la observabilidad, por qué es clave en microservicios y cómo implementar sus tres pilares: logs, métricas y trazas distribuidas."
 imagenPortada: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Microservices", "Observability", "Distributed Systems", "Best Practices"]
 categoria: "tech"

@@ -1,6 +1,6 @@
-﻿---
+---
 titulo: "Arquitectura Cliente-Servidor"
-seoTitulo: "Arquitectura Cliente-Servidor: conceptos clave y comunicación entre procesos"
+seoTitulo: "Arquitectura cliente-servidor: conceptos y comunicación"
 fecha: "2026-04-26"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

@@ -1,10 +1,10 @@
 ---
 titulo: "Codeforces 1352A - Sum of Round Numbers"
-seoTitulo: "Solución 1352A Sum of Round Numbers (CodeForces) en Python — Descomposición posicional"
+seoTitulo: "Codeforces 1352A Sum of Round Numbers: solución en Python"
 fecha: "2026-07-30"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Educational Round 96 (Rated, Div. 2)"
+descripcion: "Solución de Codeforces 1352A Sum of Round Numbers en Python: descompón n por posición decimal en el mínimo de números redondos. Explicación y código."
 imagenPortada: "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "800 elo", "Math", "Greedy"]
 categoria: "coding"

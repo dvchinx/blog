@@ -1,10 +1,10 @@
 ---
 titulo: "Los doce factores de una aplicación cloud-native"
-seoTitulo: "Los 12 factores (12-Factor App): guía para aplicaciones cloud-native modernas"
+seoTitulo: "12-Factor App: guía para aplicaciones cloud-native"
 fecha: "2026-07-09"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Entiende la metodología 12-Factor App: doce principios para construir aplicaciones modernas escalables, portátiles y fáciles de mantener en cualquier entorno cloud."
+descripcion: "La metodología 12-Factor App: doce principios para construir aplicaciones cloud-native escalables, portables y fáciles de mantener."
 imagenPortada: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Cloud", "Best Practices", "DevOps", "12-Factor"]
 categoria: "tech"

@@ -1,10 +1,10 @@
 ---
 titulo: "Estrategias de despliegue: Blue-Green, Canary y Rolling Releases"
-seoTitulo: "Estrategias de despliegue: Blue-Green, Canary Release y Rolling Update explicados"
+seoTitulo: "Despliegues Blue-Green, Canary y Rolling Update"
 fecha: "2026-09-09"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende las tres estrategias de despliegue más usadas en producción: Blue-Green, Canary Release y Rolling Update. Cuándo usar cada una, sus ventajas, riesgos y cómo se implementan en la práctica."
+descripcion: "Blue-Green, Canary Release y Rolling Update: cómo funciona cada estrategia de despliegue, cuándo usarla y qué ventajas y riesgos tiene."
 imagenPortada: "https://i.imgur.com/aT6bEUW.png?w=800&h=500&fit=crop"
 etiquetas: ["DevOps", "Deployment", "Blue-Green", "Canary Release", "CI/CD", "Architecture"]
 categoria: "tech"

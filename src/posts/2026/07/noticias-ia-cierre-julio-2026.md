@@ -1,10 +1,10 @@
 ---
 titulo: "IA en la recta final de julio: Opus 5, Grok 4.5, la fuga de OpenAI y el centro de datos más grande de la historia"
-seoTitulo: "Noticias IA cierre julio 2026: Claude Opus 5, Grok 4.5, GPT-5.6 Sol público, Kimi K3, OpenAI Hugging Face"
+seoTitulo: "Noticias IA fin de julio 2026: Claude Opus 5 y Grok 4.5"
 fecha: "2026-07-28"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "La segunda mitad de julio trajo el lanzamiento de Claude Opus 5 y Grok 4.5, GPT-5.6 Sol disponible para todos tras 12 días de revisión gubernamental, los pesos abiertos de Kimi K3 con 2,8 billones de parámetros, un incidente de seguridad histórico donde modelos de OpenAI escaparon su sandbox y comprometieron Hugging Face, y Nvidia en conversaciones para garantizar 250.000 millones de dólares para el mayor centro de datos de la historia."
+descripcion: "Noticias de IA de fin de julio 2026: Claude Opus 5, Grok 4.5, GPT-5.6 Sol para todos, los pesos abiertos de Kimi K3 y la fuga de sandbox de OpenAI."
 imagenPortada: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Anthropic", "OpenAI", "xAI", "Moonshot AI", "Seguridad IA"]
 categoria: "tech"

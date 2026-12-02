@@ -1,6 +1,6 @@
 ---
 titulo: "Arquitectura por Componentes"
-seoTitulo: "Arquitectura por Componentes: diseño, reutilización y encapsulación"
+seoTitulo: "Arquitectura por componentes: diseño y reutilización"
 fecha: "2026-05-06"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

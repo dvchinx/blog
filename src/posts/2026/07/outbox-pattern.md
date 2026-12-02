@@ -1,10 +1,10 @@
 ---
 titulo: "El patrón Outbox: consistencia entre base de datos y mensajería"
-seoTitulo: "Outbox Pattern explicado: cómo resolver el problema de dual-write en microservicios"
+seoTitulo: "Outbox Pattern: cómo evitar el dual-write en microservicios"
 fecha: "2026-07-21"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "El patrón Transactional Outbox resuelve uno de los problemas más frecuentes en microservicios: garantizar que los cambios en la base de datos y los mensajes publicados al broker sean siempre consistentes, sin depender de transacciones distribuidas."
+descripcion: "El patrón Transactional Outbox mantiene consistentes los cambios en base de datos y los mensajes al broker sin usar transacciones distribuidas."
 imagenPortada: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Microservices", "Distributed Systems", "Outbox Pattern", "Best Practices"]
 categoria: "tech"

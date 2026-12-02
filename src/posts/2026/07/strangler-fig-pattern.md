@@ -1,10 +1,10 @@
 ---
 titulo: "Strangler Fig Pattern: migrando monolitos a microservicios sin reescribir todo"
-seoTitulo: "Strangler Fig Pattern: cómo migrar un monolito a microservicios de forma incremental y segura"
+seoTitulo: "Strangler Fig: migrar un monolito a microservicios"
 fecha: "2026-07-24"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende cómo el patrón Strangler Fig permite migrar un monolito legado a microservicios de forma gradual, sin reescrituras totales ni interrupciones del servicio, con ejemplos prácticos y estrategias de enrutamiento."
+descripcion: "Cómo el patrón Strangler Fig migra un monolito a microservicios de forma gradual, sin reescritura total ni cortes de servicio, con ejemplos."
 imagenPortada: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Microservices", "Migration", "Strangler Fig", "Best Practices"]
 categoria: "tech"

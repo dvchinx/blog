@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Cloud Gateway: enrutamiento y filtros para microservicios"
-seoTitulo: "Spring Cloud Gateway: guía práctica de API Gateway con Spring Boot y Spring Cloud"
+seoTitulo: "Spring Cloud Gateway: API Gateway con Spring Boot"
 fecha: "2026-07-07"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a construir un API Gateway con Spring Cloud Gateway: define rutas con predicados, aplica filtros para autenticación, limitación de tasa y transformación de cabeceras, y entiende cómo integra con Eureka para enrutamiento dinámico."
+descripcion: "API Gateway con Spring Cloud Gateway: rutas con predicados, filtros de autenticación y rate limiting, y enrutamiento dinámico con Eureka."
 imagenPortada: "https://i.imgur.com/Vqxqsgy.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring Cloud", "Microservicios", "Java", "Backend", "API Gateway"]
 categoria: "tech"

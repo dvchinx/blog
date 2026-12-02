@@ -1,6 +1,6 @@
 ---
 titulo: "Spring Events: Comunicación Desacoplada"
-seoTitulo: "Spring Events en Java: cómo usar ApplicationEventPublisher y @EventListener para comunicación desacoplada"
+seoTitulo: "Spring Events: ApplicationEventPublisher y @EventListener"
 fecha: "2026-07-19"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

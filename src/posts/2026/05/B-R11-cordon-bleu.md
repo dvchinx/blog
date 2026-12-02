@@ -1,10 +1,10 @@
 ---
 titulo: "CCPL R11 - B. Cordon Bleu"
-seoTitulo: "Solución de B. Cordon Blue (UVa 11860) | CCPL R11 | Python"
+seoTitulo: "Kattis Cordon Bleu: solución en C++ con algoritmo húngaro"
 fecha: "2026-05-20"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Ejercicio B - CCPL R11 2025"
+descripcion: "Solución de Kattis Cordon Bleu (CCPL R11) en C++: modela el reparto de botellas como una asignación mínima y resuélvela con el algoritmo húngaro."
 imagenPortada: "https://i.imgur.com/S8lf6cc.png?w=1000&h=500&fit=crop"
 etiquetas: ["CCPL", "C++", "Kattis", "Hungarian Algorithm"]
 categoria: "coding"

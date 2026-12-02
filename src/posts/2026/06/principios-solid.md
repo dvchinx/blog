@@ -1,6 +1,6 @@
 ---
 titulo: "Principios SOLID con ejemplos prácticos"
-seoTitulo: "Principios SOLID explicados: S, O, L, I, D con ejemplos prácticos paso a paso"
+seoTitulo: "Principios SOLID explicados con ejemplos prácticos"
 fecha: "2026-06-13"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

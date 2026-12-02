@@ -4,7 +4,7 @@ seoTitulo: "Team (Codeforces 231A) — solución, explicación y código"
 fecha: "2026-02-20"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 143 (Div 2)"
+descripcion: "Solución de Codeforces 231A Team en Python: cuenta los problemas en los que al menos dos de los tres amigos están seguros. Explicación y código paso a paso."
 imagenPortada: "https://i.imgur.com/IIWAVGY.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "800 elo"]
 categoria: "coding"

@@ -1,10 +1,10 @@
 ---
 titulo: "Inverse Factorial"
-seoTitulo: "Inverse Factorial — solución (Kattis) y explicación algorítmica"
+seoTitulo: "Kattis Inverse Factorial: solución en Python explicada"
 fecha: "2026-03-23"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "CCPL R2 2026 (Kattis)"
+descripcion: "Solución de Kattis Inverse Factorial en Python: recupera n a partir de los dígitos de n! usando la cantidad de dígitos y log10. Explicación y código."
 imagenPortada: "https://i.imgur.com/GBn69X9.png?w=800&h=500&fit=crop"
 etiquetas: ["CCPL", "Kattis"]
 categoria: "coding"

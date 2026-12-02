@@ -1,10 +1,10 @@
 ---
 titulo: "Arranque de septiembre en IA: Fable 5.1, Astra con freno y el Pentágono abre sus puertas"
-seoTitulo: "Noticias IA septiembre 2026: Claude Fable 5.1, OpenAI Astra umbral ciberseguridad, Pentágono GenAI.mil, Gemini 3.5 Pro, Qwen3.8"
+seoTitulo: "Noticias IA septiembre 2026: Fable 5.1, Astra y GenAI.mil"
 fecha: "2026-09-03"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Septiembre arranca con Anthropic lanzando Fable 5.1 y Mythos 5.1 el 1 de septiembre con cache reads un 75% más baratos, OpenAI preparando Astra —el primer modelo clasificado en umbral crítico de ciberseguridad— con acceso restringido, el Pentágono desplegando ChatGPT Mil y Grok para Gobierno en GenAI.mil para 3 millones de empleados, Google sin fecha aún para Gemini 3.5 Pro mientras prepara internamente Gemini 3.8 Flash, y Alibaba actualizando Qwen3.8-Max con un snapshot orientado a codificación."
+descripcion: "Noticias de IA de inicio de septiembre 2026: Fable 5.1 y Mythos 5.1, OpenAI Astra con acceso restringido, GenAI.mil del Pentágono y Qwen3.8-Max."
 imagenPortada: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Anthropic", "OpenAI", "Google", "Pentágono", "Seguridad IA", "Qwen"]
 categoria: "tech"

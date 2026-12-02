@@ -1,11 +1,11 @@
 ---
 titulo: "Noticias IA en el cierre de noviembre: Anthropic debuta en Nasdaq, Fable 5.2, GPT-6.2 y la vuelta de Jensen Huang"
 seoTitulo: "Noticias IA cierre noviembre 2026: IPO de Anthropic y GPT-6.2"
-fecha: "2026-11-30"
+fecha: "2026-11-31"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
 descripcion: "Noticias de IA del cierre de noviembre 2026: el debut de Anthropic en Nasdaq, Claude Fable 5.2, GPT-6.2, Gemini 4 Neon, la vuelta de Jensen Huang y el AI Act."
-imagenPortada: ""
+imagenPortada: "https://i.imgur.com/4T0Nc8X.jpeg"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Anthropic", "OpenAI", "Google", "Meta", "Seguridad IA", "Regulación IA"]
 categoria: "tech"
 keywords: "noticias inteligencia artificial noviembre 2026, noticias ia cierre noviembre 2026, cierre noviembre 2026 ia, anthropic ipo nasdaq ant 83 dolares, anthropic salida a bolsa primer dia, claude fable 5.2 precio, claude mythos 5.2, gpt-6.2 astra sol precio, gemini 4 neon, gemini 4 hydrogen, claude ship pr steward, meta muse reino unido, jensen huang vuelve nvidia, demanda congelar ia de frontera, openai demanda apple, ai act 2 diciembre 2026 digital omnibus, shirudo openai cisco, nueva york prohibe juguetes con chatbots"

@@ -2,18 +2,58 @@
 titulo: "Spring Transaction Management: @Transactional a fondo"
 seoTitulo: "@Transactional en Spring Boot: guía de transacciones"
 fecha: "2026-06-16"
+fechaActualizacion: "2026-12-02"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
 descripcion: "Transacciones en Spring Boot con @Transactional: propagación, niveles de aislamiento, rollback, uso programático y errores comunes."
 imagenPortada: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring", "Java", "Backend", "Transacciones", "Base de datos"]
 categoria: "tech"
-keywords: "Spring Transaction Management, @Transactional Spring Boot, propagación transacciones Spring, isolation level Spring, rollback Spring, transacciones programáticas Spring, Spring transaccional"
+keywords: "Spring Transaction Management, @Transactional Spring Boot, para qué sirve @Transactional, transacciones en Java, @EnableTransactionManagement, propagación transacciones Spring, isolation level Spring, rollback Spring, transacciones programáticas Spring, Spring transaccional"
 ---
 
 # Spring Transaction Management: @Transactional a fondo
 
 Las transacciones son el mecanismo que garantiza que un conjunto de operaciones de base de datos se ejecute de forma atómica: o todas tienen éxito, o ninguna. Spring simplifica esto con la anotación `@Transactional`, pero usarla correctamente requiere entender qué ocurre debajo: cuándo se abre y cierra una transacción, cuándo se hace rollback, y cuándo no.
+
+## ¿Para qué sirve @Transactional?
+
+`@Transactional` sirve para que todas las operaciones de base de datos de un método se ejecuten como **una sola unidad**: si el método termina bien, los cambios se confirman (commit); si lanza una excepción, se deshacen todos (rollback). Así no quedan datos a medias, como un pedido guardado sin su pago.
+
+Es la forma en que Spring aplica las propiedades **ACID** de una transacción:
+
+- **Atomicidad**: todo o nada.
+- **Consistencia**: la base de datos pasa de un estado válido a otro estado válido.
+- **Aislamiento**: las transacciones concurrentes no ven los cambios a medio hacer de las demás (con matices, según el nivel de aislamiento, que se explica más abajo).
+- **Durabilidad**: lo confirmado sobrevive a un fallo.
+
+### Cómo funciona por dentro
+
+Spring no modifica tu clase: crea un **proxy** que la envuelve. Cuando otro bean llama a un método anotado, la llamada pasa primero por ese proxy, que hace aproximadamente esto:
+
+```java
+// Lo que hace el proxy alrededor de tu método (simplificado)
+TransactionStatus tx = transactionManager.getTransaction(definicion);
+try {
+    Object resultado = metodoReal.invoke(args);   // tu código
+    transactionManager.commit(tx);
+    return resultado;
+} catch (RuntimeException | Error e) {
+    transactionManager.rollback(tx);
+    throw e;
+}
+```
+
+Esta idea explica casi todas las sorpresas de `@Transactional`: por qué no funciona al llamar a un método del mismo bean (self-invocation, en errores comunes), por qué se ignora en métodos privados y por qué las checked exceptions no provocan rollback por defecto.
+
+### ¿Qué @Transactional hay que importar?
+
+Existen dos anotaciones con el mismo nombre:
+
+- `org.springframework.transaction.annotation.Transactional`: la de Spring. Es la que deberías usar; admite `propagation`, `isolation`, `readOnly`, `timeout` y `rollbackFor`.
+- `jakarta.transaction.Transactional`: la del estándar Jakarta EE (antes `javax.transaction.Transactional`). Spring también la reconoce, pero no tiene `readOnly` ni `isolation`.
+
+Si el IDE te ofrece las dos, elige la de Spring.
 
 ## Configuración
 
@@ -427,6 +467,26 @@ public class ReportService {
 5. **No captures y silencies excepciones** dentro de un método transaccional sin marcar el rollback. La transacción se commitará con datos inconsistentes.
 6. **Conoce el nivel de aislamiento de tu base de datos** antes de asumir defaults. PostgreSQL usa `READ_COMMITTED`; MySQL puede usar `REPEATABLE_READ` según la configuración.
 7. **Prueba el comportamiento transaccional con `@DataJpaTest`** que ya levanta un contexto con transacciones y rollback automático entre tests.
+
+## Preguntas frecuentes
+
+**¿Necesito @EnableTransactionManagement en Spring Boot?**
+No. Spring Boot lo activa automáticamente cuando hay un `DataSource` o JPA en el classpath. Solo hace falta en aplicaciones Spring sin Boot.
+
+**¿En qué capa va @Transactional?**
+En la capa de servicio, que es la que coordina un caso de uso completo. Ponerla en el controlador alarga la transacción con trabajo que no es de base de datos; en el repositorio, cada llamada sería una transacción distinta. Lo explico con un ejemplo en [arquitectura por capas](/2026/04/arquitectura-capas).
+
+**¿Por qué mi @Transactional no hace rollback?**
+Las causas más habituales son tres: la excepción es checked (usa `rollbackFor`), la capturaste dentro del método sin relanzarla, o el método se llama desde el mismo bean y el proxy no intercepta la llamada.
+
+**¿@Transactional funciona en métodos privados?**
+No. El proxy solo intercepta llamadas que vienen de fuera del bean, y un método privado no se puede llamar desde fuera. Hazlo público y llámalo desde otro bean.
+
+**¿Qué diferencia hay entre @Transactional(readOnly = true) y no poner nada?**
+Con `readOnly = true`, Hibernate no hace dirty checking de las entidades cargadas y algunos drivers optimizan la conexión para lectura. Sin anotación, cada consulta del repositorio abre y cierra su propia transacción.
+
+**¿Cómo evito que dos usuarios modifiquen el mismo registro a la vez?**
+`@Transactional` por sí solo no lo impide. Para eso están el [bloqueo optimista y pesimista en JPA](/2026/11/bloqueo-optimista-pesimista-jpa).
 
 ## Conclusión
 

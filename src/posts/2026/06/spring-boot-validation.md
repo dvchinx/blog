@@ -2,13 +2,14 @@
 titulo: "Validación en Spring Boot con Bean Validation"
 seoTitulo: "Validación en Spring Boot con Bean Validation y @Valid"
 fecha: "2026-06-07"
+fechaActualizacion: "2026-12-02"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
 descripcion: "Valida entradas en Spring Boot con Bean Validation: restricciones estándar, @Valid y @Validated, mensajes personalizados y anotaciones propias."
 imagenPortada: "https://images.unsplash.com/photo-1760952851538-17a59f691efe?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Java", "Bean Validation", "Backend", "REST API", "@Valid"]
 categoria: "tech"
-keywords: "Spring Boot validation, Bean Validation, @Valid, @Validated, @NotNull, @NotBlank, validación Spring Boot, restricciones personalizadas, javax.validation, jakarta.validation"
+keywords: "Spring Boot validation, Bean Validation, @Valid, @Validated, @NotNull, @NotBlank, @NotEmpty, @Positive, spring-boot-starter-validation, validación Spring Boot, restricciones personalizadas, javax.validation, jakarta.validation"
 ---
 
 # Validación en Spring Boot con Bean Validation
@@ -17,18 +18,17 @@ Aceptar entradas sin validarlas es uno de los errores más comunes en APIs REST.
 
 Este artículo cubre desde las restricciones estándar hasta la creación de validadores personalizados, pasando por la integración con `@ControllerAdvice` para devolver errores estructurados.
 
+En resumen, validar una petición en Spring Boot requiere tres pasos:
+
+1. Añadir la dependencia `spring-boot-starter-validation`.
+2. Anotar los campos del DTO con restricciones como `@NotBlank`, `@Email` o `@Positive`.
+3. Poner `@Valid` delante del `@RequestBody` en el controlador.
+
+Si los datos no cumplen las reglas, Spring rechaza la petición con un `400 Bad Request` antes de ejecutar tu código.
+
 ## Dependencia
 
-En un proyecto Spring Boot, el starter web ya incluye Bean Validation a través de Hibernate Validator (la implementación de referencia). No necesitas agregar nada si ya tienes:
-
-```xml
-<dependency>
-    <groupId>org.springframework.boot</groupId>
-    <artifactId>spring-boot-starter-web</artifactId>
-</dependency>
-```
-
-Si trabajas sin el starter web (por ejemplo, en un proyecto de solo servicios), añade el starter de validación explícitamente:
+Bean Validation **no viene incluido en `spring-boot-starter-web`**: Spring Boot lo sacó del starter web en la versión 2.3. Hay que añadir el starter de validación, que trae Hibernate Validator (la implementación de referencia):
 
 ```xml
 <dependency>
@@ -36,6 +36,14 @@ Si trabajas sin el starter web (por ejemplo, en un proyecto de solo servicios), 
     <artifactId>spring-boot-starter-validation</artifactId>
 </dependency>
 ```
+
+Con Gradle:
+
+```groovy
+implementation 'org.springframework.boot:spring-boot-starter-validation'
+```
+
+Sin esta dependencia, las anotaciones compilan (vienen de `jakarta.validation`, que suele llegar como dependencia transitiva) pero **no se valida nada y no aparece ningún error**. Es la causa más habitual de que `@Valid` "no funcione".
 
 ## Restricciones estándar
 
@@ -56,6 +64,32 @@ Bean Validation define un conjunto de anotaciones en el paquete `jakarta.validat
 | `@Pattern(regexp)` | `String` | Coincide con la expresión regular |
 | `@Past` / `@Future` | Fechas | Fecha en el pasado / en el futuro |
 | `@PastOrPresent` / `@FutureOrPresent` | Fechas | Pasado o presente / futuro o presente |
+
+### @NotNull vs @NotEmpty vs @NotBlank
+
+Las tres se confunden a menudo. La diferencia está en qué valores aceptan:
+
+| Valor | `@NotNull` | `@NotEmpty` | `@NotBlank` |
+|---|---|---|---|
+| `null` | ❌ | ❌ | ❌ |
+| `""` | ✅ | ❌ | ❌ |
+| `"   "` | ✅ | ✅ | ❌ |
+| `"Ana"` | ✅ | ✅ | ✅ |
+
+Para textos que introduce un usuario, `@NotBlank` es casi siempre la que quieres. `@NotEmpty` tiene sentido en colecciones (una lista con al menos un elemento) y `@NotNull` en tipos que no son texto, como números, fechas u objetos.
+
+### Las restricciones aceptan null
+
+Todas las restricciones salvo `@NotNull`, `@NotEmpty` y `@NotBlank` consideran **válido un valor `null`**. Un campo con solo `@Positive` o `@Email` acepta `null` sin quejarse. Si el campo es obligatorio, combina ambas:
+
+```java
+public record CrearPedidoRequest(
+        @NotNull @Positive Integer cantidad,
+        @NotBlank @Email String emailCliente
+) {}
+```
+
+Es intencionado: así cada anotación comprueba una sola cosa y puedes tener campos opcionales que, si llegan, deben cumplir un formato.
 
 ## Validación en controladores con @Valid
 
@@ -193,6 +227,8 @@ private String extractFieldName(String propertyPath) {
     return parts[parts.length - 1];
 }
 ```
+
+Desde Spring Framework 6.1 (Spring Boot 3.2), los controladores validan estos parámetros aunque la clase no tenga `@Validated`. En ese caso la excepción es `HandlerMethodValidationException` y Spring responde `400` por su cuenta. Si mantienes `@Validated` en la clase, el comportamiento es el descrito arriba.
 
 ## Validar objetos anidados con @Valid
 
@@ -416,8 +452,22 @@ public class ProductService {
 5. **Mantén los mensajes en `ValidationMessages.properties`** para centralizar y facilitar la internacionalización.
 6. **No abuses de los grupos**: si tienes muchos grupos, evalúa si es mejor tener DTOs separados para cada operación.
 
+## Preguntas frecuentes
+
+**¿Por qué @Valid no valida nada?**
+Revisa, en este orden: que tengas la dependencia `spring-boot-starter-validation`; que `@Valid` esté delante del parámetro (`@Valid @RequestBody`); que los objetos anidados también lleven `@Valid`; y, si validas parámetros de URL (`@PathVariable`, `@RequestParam`) en una versión anterior a Spring Boot 3.2, que la clase del controlador tenga `@Validated`.
+
+**¿Qué diferencia hay entre @Valid y @Validated?**
+`@Valid` es la anotación estándar y es la que necesitas para el `@RequestBody` y para objetos anidados. `@Validated` es de Spring: añade grupos de validación y activa la validación de parámetros en cualquier bean.
+
+**¿Qué error devuelve Spring cuando falla la validación?**
+Si falla el cuerpo (`@Valid @RequestBody`), Spring lanza `MethodArgumentNotValidException` y responde `400 Bad Request`. Si fallan parámetros de URL en un controlador con `@Validated`, lanza `ConstraintViolationException`, que sin un handler propio termina en un `500`. Para devolver siempre un JSON con los errores de cada campo, captura ambas en un `@ControllerAdvice`, como se explica en [manejo de excepciones en Spring Boot](/2026/06/spring-exception-handling).
+
+**¿Dónde deben ir las validaciones de negocio?**
+Las de formato (obligatorio, rango, email) en el DTO, en la frontera de la aplicación. Las que dependen de datos (que el email no esté registrado, que haya stock) en la capa de servicio o en el dominio. Lo explico con un ejemplo en [arquitectura por capas](/2026/04/arquitectura-capas).
+
 ## Conclusión
 
 Bean Validation convierte reglas de negocio en anotaciones declarativas que viven junto al modelo de datos. Con `@Valid` en los controladores, un `@ControllerAdvice` para capturar los errores y validadores personalizados para las reglas específicas del dominio, se obtiene una capa de validación robusta y mantenible sin código repetitivo.
 
-El siguiente paso natural es combinar esta validación con el manejo centralizado de excepciones para garantizar que la API siempre devuelva respuestas de error coherentes y descriptivas.
+El siguiente paso natural es combinar esta validación con el [manejo centralizado de excepciones](/2026/06/spring-exception-handling) para garantizar que la API siempre devuelva respuestas de error coherentes y descriptivas.

@@ -153,7 +153,7 @@ Organizar los contratos en subcarpetas por consumidor (`contracts/order-service/
 
 ### La clase base
 
-Los tests que genera el plugin heredan de la clase base configurada. Su única responsabilidad es preparar el contexto: registrar el controlador en RestAssured y fijar el estado que el contrato presupone. Aquí conviene mockear la capa de servicio o de repositorio, **no** el controlador, para que el test ejercite la serialización real:
+Los tests que genera el plugin heredan de la clase base configurada. Su única responsabilidad es preparar el contexto: registrar el controlador en RestAssured y fijar el estado que el contrato presupone. Aquí conviene mockear la [capa de servicio](/2026/04/arquitectura-capas) o de repositorio, **no** el controlador, para que el test ejercite la serialización real:
 
 ```java
 package com.acme.payments.contract;

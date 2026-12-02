@@ -809,7 +809,7 @@ public class SecurityExceptionHandler extends DataFetcherExceptionResolverAdapte
 
 **Usa DataLoaders para todas las relaciones.** Cualquier campo de tipo objeto o lista que requiera una consulta adicional es un candidato para DataLoader. Sin él, el rendimiento con colecciones medianas se degrada rápidamente. Aplica DataLoader como regla por defecto, no como optimización posterior.
 
-**Valida los inputs antes de alcanzar la capa de servicio.** Los argumentos de mutaciones deben validarse en el resolver con `@Valid` y anotaciones de Bean Validation. Devuelve errores claros y específicos en el campo `extensions` para que el cliente pueda reaccionar programáticamente.
+**Valida los inputs antes de alcanzar la [capa de servicio](/2026/04/arquitectura-capas).** Los argumentos de mutaciones deben validarse en el resolver con `@Valid` y anotaciones de Bean Validation. Devuelve errores claros y específicos en el campo `extensions` para que el cliente pueda reaccionar programáticamente.
 
 **No expongas el esquema de dominio directamente.** Define DTOs específicos para GraphQL en lugar de devolver entidades JPA directamente. Esto desacopla el contrato de la API del modelo de persistencia y evita problemas con lazy loading de Hibernate.
 

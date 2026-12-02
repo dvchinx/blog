@@ -304,7 +304,7 @@ La concurrencia máxima útil está limitada por el número de particiones del t
 
 ## Transacciones con Kafka
 
-Kafka soporta transacciones: producir mensajes y consumir offsets de forma atómica. Spring Kafka lo expone a través de `@Transactional` cuando el productor tiene el `transactional-id` configurado:
+Kafka soporta transacciones: producir mensajes y consumir offsets de forma atómica. Spring Kafka lo expone a través de [`@Transactional`](/2026/06/spring-transaction-management) cuando el productor tiene el `transactional-id` configurado:
 
 ```yaml
 spring:

@@ -343,7 +343,7 @@ public class OrderProcessor {
 }
 ```
 
-La clave es que la verificación y el procesamiento ocurren dentro de la misma transacción (`@Transactional`). Si la transacción falla, ningún cambio se persiste y el mensaje puede procesarse de nuevo. Si tiene éxito, el registro en `processed_orders` garantiza que el próximo intento sea un no-op.
+La clave es que la verificación y el procesamiento ocurren dentro de la misma transacción ([`@Transactional`](/2026/06/spring-transaction-management)). Si la transacción falla, ningún cambio se persiste y el mensaje puede procesarse de nuevo. Si tiene éxito, el registro en `processed_orders` garantiza que el próximo intento sea un no-op.
 
 ### Deduplicación por hash del contenido
 

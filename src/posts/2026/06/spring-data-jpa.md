@@ -185,7 +185,7 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
 
 `JOIN FETCH` en el último ejemplo fuerza la carga de la categoría en la misma consulta, resolviendo el problema N+1 cuando sabes que necesitarás esa relación.
 
-Para operaciones de modificación, añade `@Modifying` y `@Transactional`:
+Para operaciones de modificación, añade `@Modifying` y [`@Transactional`](/2026/06/spring-transaction-management):
 
 ```java
 @Modifying
@@ -346,7 +346,7 @@ Habilita `show-sql: true` en desarrollo para detectar estos patrones a tiempo.
 
 1. **Usa `FetchType.LAZY` por defecto** en todas las relaciones. Carga eager solo cuando realmente lo necesites.
 2. **Evita `ddl-auto: update` en producción**. Usa Flyway o Liquibase para migraciones controladas.
-3. **Mantén las transacciones en la capa de servicio**, no en los repositorios ni en los controladores.
+3. **Mantén las transacciones en la [capa de servicio](/2026/04/arquitectura-capas)**, no en los repositorios ni en los controladores.
 4. **Usa proyecciones y DTOs** para queries de lectura: reduces el payload y evitas exponer entidades de dominio directamente en la API.
 5. **No expongas entidades JPA en los endpoints** directamente. El ciclo de vida de Hibernate puede causar serialización inesperada o excepciones `LazyInitializationException`.
 6. **Activa el log de SQL solo en desarrollo** (`show-sql: true`). En producción introduce ruido innecesario en los logs.

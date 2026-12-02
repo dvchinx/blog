@@ -314,6 +314,6 @@ La solución es extraer el método a otro bean, o inyectar el propio bean para f
 
 ## Cuándo usar AOP
 
-AOP es la herramienta correcta para responsabilidades que son genuinamente transversales: logging, métricas, auditoría, manejo de transacciones (que Spring ya gestiona internamente con `@Transactional`), reintentos, [rate limiting](/2026/08/rate-limiting-apis) por anotación. Si la funcionalidad es específica de un módulo concreto, el código explícito sigue siendo más legible.
+AOP es la herramienta correcta para responsabilidades que son genuinamente transversales: logging, métricas, auditoría, manejo de transacciones (que Spring ya gestiona internamente con [`@Transactional`](/2026/06/spring-transaction-management)), reintentos, [rate limiting](/2026/08/rate-limiting-apis) por anotación. Si la funcionalidad es específica de un módulo concreto, el código explícito sigue siendo más legible.
 
 Mantén los aspectos simples y bien enfocados. Un aspecto que hace demasiadas cosas se convierte en un punto de falla difícil de depurar.

@@ -408,7 +408,7 @@ Las etapas más usadas del pipeline son:
 
 **Diseña el esquema orientado a las queries.** En MongoDB el esquema se diseña pensando en cómo se consultan los datos, no en la normalización. Si siempre lees un producto con su categoría, incrustar la categoría en el documento de producto es más eficiente que usar `@DBRef`.
 
-**Evita `@DBRef` cuando puedas.** Las referencias `@DBRef` requieren una segunda consulta para cargar el documento referenciado. En muchos casos, incrustar los datos relevantes o guardar solo el ID y resolver la referencia en la capa de servicio es más eficiente.
+**Evita `@DBRef` cuando puedas.** Las referencias `@DBRef` requieren una segunda consulta para cargar el documento referenciado. En muchos casos, incrustar los datos relevantes o guardar solo el ID y resolver la referencia en la [capa de servicio](/2026/04/arquitectura-capas) es más eficiente.
 
 **No abuses de `auto-index-creation`** en producción. La creación automática de índices al arrancar puede causar problemas si las colecciones son grandes. Gestiona los índices como parte del proceso de despliegue.
 

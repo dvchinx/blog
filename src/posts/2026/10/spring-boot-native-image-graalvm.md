@@ -27,7 +27,7 @@ Ese análisis estático tiene una consecuencia que explica casi todos los proble
 
 ## Cómo funciona: Spring AOT + GraalVM native-image
 
-Spring es, por diseño, un framework muy dinámico: escanea el classpath, evalúa condiciones de autoconfiguración, crea proxies CGLIB para `@Transactional` o `@Configuration` y usa reflexión para inyectar dependencias. Nada de eso encaja con un análisis estático. Por eso, antes de que GraalVM entre en juego, Spring Boot ejecuta su propio paso de compilación: el **procesamiento AOT** (goal `process-aot` en Maven, tarea `processAot` en Gradle).
+Spring es, por diseño, un framework muy dinámico: escanea el classpath, evalúa condiciones de autoconfiguración, crea proxies CGLIB para [`@Transactional`](/2026/06/spring-transaction-management) o `@Configuration` y usa reflexión para inyectar dependencias. Nada de eso encaja con un análisis estático. Por eso, antes de que GraalVM entre en juego, Spring Boot ejecuta su propio paso de compilación: el **procesamiento AOT** (goal `process-aot` en Maven, tarea `processAot` en Gradle).
 
 ![Pipeline de compilación de una Spring Boot native image: el código Java de Spring Boot pasa por Spring AOT (process-aot), que genera código fuente, hints JSON y proxies; después GraalVM native-image hace el análisis estático y produce un ejecutable nativo sin JVM, todo en tiempo de compilación](/diagrams/2026/10/spring-boot-native-image-graalvm/pipeline-spring-aot-graalvm-native-image.png)
 

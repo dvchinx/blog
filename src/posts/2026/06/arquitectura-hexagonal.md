@@ -19,7 +19,7 @@ A pesar de que el nombre "hexagonal" puede sonar arbitrario, el hexágono solo r
 
 ## El problema que resuelve
 
-En una arquitectura tradicional por capas, la dirección de dependencias fluye de la UI hacia la base de datos: la presentación depende de la lógica de negocio, y la lógica de negocio depende de la capa de datos. Esto genera un problema conocido: si quieres probar la lógica de negocio, necesitas la base de datos. Si quieres cambiar PostgreSQL por MongoDB, tienes que tocar código de negocio.
+En una [arquitectura tradicional por capas](/2026/04/arquitectura-capas), la dirección de dependencias fluye de la UI hacia la base de datos: la presentación depende de la lógica de negocio, y la lógica de negocio depende de la capa de datos. Esto genera un problema conocido: si quieres probar la lógica de negocio, necesitas la base de datos. Si quieres cambiar PostgreSQL por MongoDB, tienes que tocar código de negocio.
 
 La Arquitectura Hexagonal invierte ese flujo. El dominio no depende de nada. Los detalles técnicos dependen del dominio. Esta inversión es exactamente el quinto principio [SOLID](/2026/06/principios-solid) (Dependency Inversion) aplicado de forma sistemática a toda la arquitectura.
 

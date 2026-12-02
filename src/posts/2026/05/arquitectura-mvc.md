@@ -79,7 +79,7 @@ Incluso cuando un framework no se vende como "MVC puro", muchos conceptos siguen
 
 ## MVC y su relación con otras arquitecturas
 
-MVC no compite necesariamente con arquitecturas como capas, [monolito](/2026/04/arquitectura-monolitica) o [microservicios](/2026/01/microservicios-spring-boot). De hecho, puede convivir con ellas:
+MVC no compite necesariamente con arquitecturas como [capas](/2026/04/arquitectura-capas), [monolito](/2026/04/arquitectura-monolitica) o [microservicios](/2026/01/microservicios-spring-boot). De hecho, puede convivir con ellas:
 
 - Un **monolito** puede estructurarse internamente con MVC.
 - Un sistema por **capas** puede usar MVC en la capa de presentación.

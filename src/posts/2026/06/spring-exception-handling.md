@@ -173,7 +173,7 @@ Spring evalúa los manejadores de más específico a más general. Si lanzas una
 
 ## Validación de entrada con Bean Validation
 
-Cuando usas `@Valid` o `@Validated` en los controladores, Spring lanza `MethodArgumentNotValidException` para cuerpos inválidos y `ConstraintViolationException` para parámetros de path o query inválidos. Es importante manejarlos explícitamente para devolver los errores de validación de forma estructurada:
+Cuando usas [`@Valid`](/2026/06/spring-boot-validation) o `@Validated` en los controladores, Spring lanza `MethodArgumentNotValidException` para cuerpos inválidos y `ConstraintViolationException` para parámetros de path o query inválidos. Es importante manejarlos explícitamente para devolver los errores de validación de forma estructurada:
 
 ```java
 @ExceptionHandler(MethodArgumentNotValidException.class)

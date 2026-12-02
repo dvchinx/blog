@@ -13,9 +13,9 @@ keywords: "Spring Cloud Gateway, API Gateway Spring Boot, enrutamiento microserv
 
 # Spring Cloud Gateway: enrutamiento y filtros para microservicios
 
-En una arquitectura de microservicios, los clientes no deberían conocer la ubicación ni la existencia de cada servicio individual. Un API Gateway actúa como punto de entrada único: recibe todas las peticiones, las enruta al servicio correcto y puede aplicar lógica transversal —autenticación, limitación de tasa, registro— sin que cada servicio tenga que implementarla por su cuenta.
+En una arquitectura de [microservicios](/2026/01/microservicios-spring-boot), los clientes no deberían conocer la ubicación ni la existencia de cada servicio individual. Un [API Gateway](/2026/06/patrones-microservicios) actúa como punto de entrada único: recibe todas las peticiones, las enruta al servicio correcto y puede aplicar lógica transversal —autenticación, limitación de tasa, registro— sin que cada servicio tenga que implementarla por su cuenta.
 
-Spring Cloud Gateway es la solución reactiva de Spring para este rol. Está construido sobre Spring WebFlux y Reactor Netty, lo que significa que maneja las peticiones de forma no bloqueante y puede procesar miles de conexiones concurrentes con pocos hilos.
+Spring Cloud Gateway es la solución reactiva de Spring para este rol. Está construido sobre Spring [WebFlux](/2026/06/spring-webflux) y Reactor Netty, lo que significa que maneja las peticiones de forma no bloqueante y puede procesar miles de conexiones concurrentes con pocos hilos.
 
 ## Arquitectura del Gateway
 

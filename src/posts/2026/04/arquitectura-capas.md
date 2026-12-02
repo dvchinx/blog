@@ -96,8 +96,8 @@ Es especialmente útil en aplicaciones empresariales, APIs, sistemas internos y 
 
 La arquitectura por capas no compite necesariamente con otros estilos. De hecho, puede convivir con varios de ellos.
 
-- En un **monolito**, la aplicación puede estar organizada por capas.
-- En una solución de **microservicios**, cada servicio puede internamente seguir una estructura por capas.
+- En un **[monolito](/2026/04/arquitectura-monolitica)**, la aplicación puede estar organizada por capas.
+- En una solución de **[microservicios](/2026/01/microservicios-spring-boot)**, cada servicio puede internamente seguir una estructura por capas.
 - En algunos casos, puede combinarse con enfoques como **Clean Architecture** o **Hexagonal Architecture**.
 
 La diferencia principal está en cuánto separas el dominio de los detalles técnicos y cómo controlas el flujo de dependencias.

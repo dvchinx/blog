@@ -13,7 +13,7 @@ keywords: "spring modulith, monolito modular spring boot, spring modulith módul
 
 # Monolitos modulares con Spring Modulith
 
-La narrativa habitual en arquitectura de software presenta los microservicios como el destino natural de cualquier aplicación seria y el monolito como algo a superar. La realidad del día a día cuenta otra historia: equipos pequeños que no pueden asumir la complejidad operativa de decenas de servicios desplegados por separado, aplicaciones donde la latencia de red entre servicios es un problema real, o dominios de negocio que aún no están lo suficientemente estables como para trazar fronteras duraderas entre servicios.
+La narrativa habitual en arquitectura de software presenta los [microservicios](/2026/01/microservicios-spring-boot) como el destino natural de cualquier aplicación seria y el [monolito](/2026/04/arquitectura-monolitica) como algo a superar. La realidad del día a día cuenta otra historia: equipos pequeños que no pueden asumir la complejidad operativa de decenas de servicios desplegados por separado, aplicaciones donde la latencia de red entre servicios es un problema real, o dominios de negocio que aún no están lo suficientemente estables como para trazar fronteras duraderas entre servicios.
 
 El **monolito modular** es la alternativa pragmática: una única unidad de despliegue con fronteras internas bien definidas, enforced por código, no solo por convención. **Spring Modulith** lleva esa idea al ecosistema de Spring Boot. Proporciona las herramientas para declarar módulos, restringir qué puede ver cada uno, comunicarlos mediante eventos con persistencia transaccional y verificar automáticamente en los tests que las reglas de dependencia se cumplen.
 
@@ -281,7 +281,7 @@ Los archivos se generan en `target/spring-modulith-docs/`. Son especialmente út
 
 Spring Modulith no es la respuesta a todos los problemas de arquitectura. Es la herramienta adecuada cuando:
 
-- El equipo es pequeño y no puede asumir la complejidad operativa de microservicios (múltiples despliegues, service mesh, observabilidad distribuida, etc.).
+- El equipo es pequeño y no puede asumir la complejidad operativa de microservicios (múltiples despliegues, [service mesh](/2026/09/service-mesh), observabilidad distribuida, etc.).
 - El dominio de negocio aún está evolucionando y las fronteras entre contextos no son estables.
 - Hay requisitos de consistencia transaccional entre operaciones que en microservicios requerirían sagas complejas.
 - El rendimiento de llamadas entre servicios es una preocupación real.

@@ -185,3 +185,7 @@ while i < n and j < m:
 print(ans)
 ```
 </details>
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. Ordenar y comparar vecinos también resuelve [1399A - Remove Smallest](/2026/07/1399a-remove-smallest).

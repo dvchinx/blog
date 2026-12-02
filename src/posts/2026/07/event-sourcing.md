@@ -225,7 +225,7 @@ Los snapshots se crean típicamente en background de forma periódica o cuando e
 
 ## Event Sourcing y CQRS: la combinación natural
 
-Event Sourcing y CQRS se complementan de forma muy directa. El Event Store es la fuente de verdad para los comandos (escrituras). Las proyecciones son vistas materializadas construidas a partir de los eventos, optimizadas para las consultas (lecturas).
+Event Sourcing y [CQRS](/2026/06/cqrs-arquitectura) se complementan de forma muy directa. El Event Store es la fuente de verdad para los comandos (escrituras). Las proyecciones son vistas materializadas construidas a partir de los eventos, optimizadas para las consultas (lecturas).
 
 Cuando se persiste un nuevo evento en el Event Store, un proceso asíncrono lo consume y actualiza las proyecciones relevantes:
 
@@ -295,4 +295,4 @@ Por otro lado, si el sistema es un CRUD relativamente simple donde el historial 
 
 Lo más poderoso de Event Sourcing no es técnico: es que convierte el historial del sistema en un activo. Los datos de eventos pueden alimentar modelos de análisis, detectar patrones de comportamiento, generar auditorías automáticas y responder preguntas que todavía no se han hecho. Con un sistema CRUD tradicional, cuando necesitas el historial y no lo guardaste, ya es demasiado tarde.
 
-La combinación de Event Sourcing con CQRS y DDD, conceptos que ya hemos visto en el blog, forma una base sólida para sistemas que necesitan ser trazables, escalables y evolucionables a medida que el negocio crece.
+La combinación de Event Sourcing con CQRS y [DDD](/2026/06/domain-driven-design), conceptos que ya hemos visto en el blog, forma una base sólida para sistemas que necesitan ser trazables, escalables y evolucionables a medida que el negocio crece.

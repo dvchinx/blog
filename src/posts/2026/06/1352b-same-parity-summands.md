@@ -166,3 +166,7 @@ for _ in range(t):
         print("NO")
 ```
 </details>
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. La paridad también decide [4A - Watermelon](/2026/02/4a-watermelon), uno de los problemas más clásicos de Codeforces.

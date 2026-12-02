@@ -89,7 +89,7 @@ El endpoint `/actuator/health` devuelve el estado agregado de la aplicación. Po
 - **DiskSpaceHealthIndicator**: espacio disponible en disco
 - **DataSourceHealthIndicator**: conectividad con la base de datos
 - **RedisHealthIndicator**: si Redis está configurado
-- Otros indicadores para RabbitMQ, MongoDB, Elasticsearch, etc.
+- Otros indicadores para [RabbitMQ](/2026/07/spring-amqp-rabbitmq), [MongoDB](/2026/07/spring-data-mongodb), Elasticsearch, etc.
 
 La respuesta básica:
 
@@ -134,7 +134,7 @@ Con eso la respuesta incluye el estado de cada dependencia:
 }
 ```
 
-El estado general es `DOWN` si cualquier componente individual está en `DOWN`. Esto es lo que usa un load balancer o un orchestrador como Kubernetes para determinar si debe enviar tráfico a la instancia.
+El estado general es `DOWN` si cualquier componente individual está en `DOWN`. Esto es lo que usa un load balancer o un orchestrador como [Kubernetes](/2026/10/spring-boot-kubernetes) para determinar si debe enviar tráfico a la instancia.
 
 ### Health check personalizado
 

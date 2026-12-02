@@ -382,7 +382,7 @@ public Product findById(Long id) { ... }
 
 ## Monitoreo con Spring Boot Actuator
 
-Si tienes Spring Boot Actuator en el proyecto, el endpoint `/actuator/caches` expone las cachés configuradas y permite limpiarlas:
+Si tienes [Spring Boot Actuator](/2026/06/spring-boot-actuator) en el proyecto, el endpoint `/actuator/caches` expone las cachés configuradas y permite limpiarlas:
 
 ```bash
 # Listar todos los cachés

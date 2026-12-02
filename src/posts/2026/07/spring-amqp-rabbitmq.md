@@ -405,7 +405,7 @@ class PedidoConsumerTest {
 }
 ```
 
-Para pruebas de integración con un RabbitMQ real, usa Testcontainers:
+Para pruebas de integración con un RabbitMQ real, usa [Testcontainers](/2026/07/spring-testcontainers):
 
 ```java
 @SpringBootTest
@@ -458,4 +458,4 @@ class PedidoIntegrationTest {
 
 Spring AMQP con RabbitMQ ofrece un modelo de mensajería asíncrona maduro que desacopla productores de consumidores y absorbe picos de carga sin perder mensajes. La configuración esencial —exchanges, queues, bindings, serialización JSON y dead-letter queues— requiere poco código con Spring Boot.
 
-Los puntos que más impactan en producción son la política de reintentos (para evitar bucles infinitos ante errores transitorios) y la idempotencia del consumidor (para tolerar entregas duplicadas). Con ambos resueltos, RabbitMQ se convierte en una pieza confiable para comunicación asíncrona dentro o entre servicios.
+Los puntos que más impactan en producción son la política de reintentos (para evitar bucles infinitos ante errores transitorios) y la [idempotencia](/2026/08/idempotencia-apis-sistemas-distribuidos) del consumidor (para tolerar entregas duplicadas). Con ambos resueltos, RabbitMQ se convierte en una pieza confiable para comunicación asíncrona dentro o entre servicios.

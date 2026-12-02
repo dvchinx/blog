@@ -204,7 +204,7 @@ Los feature flags no son la respuesta a todos los problemas de despliegue.
 
 Los **cambios de esquema de base de datos** son el caso más claro donde los flags no ayudan directamente. Añadir una columna nullable o crear una nueva tabla es seguro y puede desplegarse sin flag. Pero cambiar el tipo de una columna o eliminar una columna requiere una secuencia de migraciones cuidadosamente coordinada con los despliegues, independientemente de si hay flags de por medio.
 
-Las **interfaces de red** entre servicios también requieren atención especial. Si dos microservicios se comunican y cambias el contrato de la API, necesitas un proceso de versionado o un despliegue coordinado, no solo un flag.
+Las **interfaces de red** entre servicios también requieren atención especial. Si dos [microservicios](/2026/01/microservicios-spring-boot) se comunican y cambias el contrato de la API, necesitas un proceso de versionado o un despliegue coordinado, no solo un flag.
 
 Y por supuesto, un flag no sustituye a los tests. Un flag desactivado no es una forma de esconder código sin probar. El código detrás de un flag desactivado sigue necesitando cobertura de tests para garantizar que funcionará cuando se active.
 

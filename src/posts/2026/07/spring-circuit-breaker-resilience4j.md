@@ -13,9 +13,9 @@ keywords: "circuit breaker Spring Boot, Resilience4J Spring, tolerancia a fallos
 
 # Circuit Breaker en Spring Boot con Resilience4J
 
-En una arquitectura de microservicios, los servicios se comunican entre sí constantemente. Si un servicio dependiente empieza a responder lento o a fallar, esas solicitudes en tus propios hilos se acumulan esperando una respuesta que nunca llega —o que llega tarde— agotando recursos y propagando la degradación a lo largo de la cadena. El patrón **Circuit Breaker** actúa como un fusible eléctrico: detecta cuándo un servicio externo está en problemas y deja de enviarle solicitudes por un tiempo, permitiendo que el sistema se recupere en lugar de hundirse junto a él.
+En una arquitectura de [microservicios](/2026/01/microservicios-spring-boot), los servicios se comunican entre sí constantemente. Si un servicio dependiente empieza a responder lento o a fallar, esas solicitudes en tus propios hilos se acumulan esperando una respuesta que nunca llega —o que llega tarde— agotando recursos y propagando la degradación a lo largo de la cadena. El patrón **Circuit Breaker** actúa como un fusible eléctrico: detecta cuándo un servicio externo está en problemas y deja de enviarle solicitudes por un tiempo, permitiendo que el sistema se recupere en lugar de hundirse junto a él.
 
-[Resilience4J](https://resilience4j.readme.io/) es la librería de tolerancia a fallos más popular en el ecosistema Spring. Funciona mediante decoradores funcionales sobre clases estándar de Java (suppliers, functions, runnables), sin necesitar proxies ni AOP en su núcleo, aunque también ofrece integración con Spring AOP para usarla con anotaciones.
+[Resilience4J](https://resilience4j.readme.io/) es la librería de tolerancia a fallos más popular en el ecosistema Spring. Funciona mediante decoradores funcionales sobre clases estándar de Java (suppliers, functions, runnables), sin necesitar proxies ni AOP en su núcleo, aunque también ofrece integración con [Spring AOP](/2026/06/spring-aop) para usarla con anotaciones.
 
 ## Dependencias
 
@@ -293,7 +293,7 @@ private PagoResponse pagoFallback(PagoRequest request, BulkheadFullException ex)
 
 ## TimeLimiter: timeout declarativo
 
-El TimeLimiter de Resilience4J aplica un timeout a operaciones asíncronas (que retornan `CompletableFuture`). Para llamadas síncronas, es más natural configurar el timeout directamente en el cliente HTTP (RestClient, WebClient, FeignClient):
+El TimeLimiter de Resilience4J aplica un timeout a operaciones asíncronas (que retornan `CompletableFuture`). Para llamadas síncronas, es más natural configurar el timeout directamente en el cliente HTTP ([RestClient](/2026/06/spring-rest-clients), WebClient, FeignClient):
 
 ```yaml
 resilience4j:

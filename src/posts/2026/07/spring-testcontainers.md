@@ -13,7 +13,7 @@ keywords: "testcontainers spring boot, tests de integración, spring boot docker
 
 # Testcontainers con Spring Boot: integración real sin mocks
 
-Los tests de integración tienen un problema clásico: para probar que tu código funciona con PostgreSQL, Redis o Kafka, necesitas esas dependencias disponibles durante los tests. Las soluciones habituales son insatisfactorias. Los mocks de bases de datos no replican el comportamiento real del motor (diferencias de tipos, transacciones, índices). H2 en modo compatibilidad con PostgreSQL falla cuando usas características específicas del dialecto. Un servidor externo de CI compartido introduce acoplamiento y dependencias de red.
+Los tests de integración tienen un problema clásico: para probar que tu código funciona con PostgreSQL, Redis o [Kafka](/2026/06/spring-kafka), necesitas esas dependencias disponibles durante los tests. Las soluciones habituales son insatisfactorias. Los mocks de bases de datos no replican el comportamiento real del motor (diferencias de tipos, transacciones, índices). H2 en modo compatibilidad con PostgreSQL falla cuando usas características específicas del dialecto. Un servidor externo de CI compartido introduce acoplamiento y dependencias de red.
 
 **Testcontainers** resuelve esto arrancando contenedores Docker reales durante los tests. Tu suite de integración habla con una instancia real de PostgreSQL —la misma imagen que correrás en producción— y al terminar el contenedor desaparece sin dejar estado. Sin configuración externa, sin servidores compartidos, sin mocks.
 
@@ -114,7 +114,7 @@ class PedidoRepositoryTest {
 
 `@Container` le dice a Testcontainers que gestione el ciclo de vida del contenedor. `static` es clave: el contenedor se crea una sola vez por clase de test, no por cada método. `@ServiceConnection` inspecciona el tipo de contenedor (`PostgreSQLContainer`) y configura automáticamente el `DataSource` de Spring apuntando al puerto dinámico que Docker asignó.
 
-Cuando el test termina, JUnit 5 destruye el contenedor automáticamente. El estado de la base de datos no persiste entre ejecuciones de test.
+Cuando el test termina, [JUnit 5](/2026/06/testing-spring-boot) destruye el contenedor automáticamente. El estado de la base de datos no persiste entre ejecuciones de test.
 
 ## Patrón con `@DynamicPropertySource` (Spring Boot 2.x y anteriores)
 

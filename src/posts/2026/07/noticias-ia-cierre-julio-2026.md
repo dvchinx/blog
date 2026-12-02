@@ -21,7 +21,7 @@ El 9 de julio OpenAI lanzó la familia **GPT-5.6** para todos los usuarios, doce
 
 La familia se divide en tres niveles. **Sol** es el modelo insignia para las tareas más exigentes, disponible en Cerebras a velocidades de hasta **750 tokens por segundo** gracias a los chips de escala de oblea WSE-3, aproximadamente diez veces más rápido que cualquier despliegue de GPU de un modelo de frontera en producción. **Terra** es la opción equilibrada para uso cotidiano, a cerca de la mitad del precio de Sol. **Luna** completa la familia como la variante más ligera y económica.
 
-En benchmarks, Sol alcanza el **91,9% en Terminal-Bench 2.1** y el **85,6% en CyberGym**, métricas que lo sitúan en la cima del segmento de alto rendimiento junto a Claude Fable 5 y Mythos 5. La revisión gubernamental previa al lanzamiento anticipa lo que podría convertirse en norma: el **marco voluntario** que OpenAI, Anthropic y Google están negociando con el gobierno federal permitiría a las agencias revisar nuevos modelos de frontera durante hasta **30 días** antes de su publicación, con un anuncio esperado antes del 1 de agosto.
+En benchmarks, Sol alcanza el **91,9% en Terminal-Bench 2.1** y el **85,6% en CyberGym**, métricas que lo sitúan en la cima del segmento de alto rendimiento junto a [Claude Fable 5](/2026/06/claude-fable-5) y Mythos 5. La revisión gubernamental previa al lanzamiento anticipa lo que podría convertirse en norma: el **marco voluntario** que OpenAI, Anthropic y Google están negociando con el gobierno federal permitiría a las agencias revisar nuevos modelos de frontera durante hasta **30 días** antes de su publicación, con un anuncio esperado antes del 1 de agosto.
 
 ## Grok 4.5: entrenado con Cursor, más barato que Opus y listo para agentes
 

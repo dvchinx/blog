@@ -29,7 +29,7 @@ Springdoc OpenAPI tiene una única dependencia que incluye tanto la generación 
 </dependency>
 ```
 
-Si usas WebFlux en lugar de Spring MVC, cambia el artefacto por `springdoc-openapi-starter-webflux-ui`.
+Si usas [WebFlux](/2026/06/spring-webflux) en lugar de Spring MVC, cambia el artefacto por `springdoc-openapi-starter-webflux-ui`.
 
 Con solo agregar la dependencia y arrancar la aplicación, Springdoc ya genera la especificación en `http://localhost:8080/v3/api-docs` y abre Swagger UI en `http://localhost:8080/swagger-ui.html`.
 
@@ -344,7 +344,7 @@ También es posible excluir un controlador entero aplicando `@Hidden` a nivel de
 
 ## Integración con Spring Security
 
-Si la aplicación usa Spring Security, hay que permitir el acceso a las rutas de Springdoc en la configuración de seguridad:
+Si la aplicación usa [Spring Security](/2026/05/spring-security-jwt), hay que permitir el acceso a las rutas de Springdoc en la configuración de seguridad:
 
 ```java
 @Bean

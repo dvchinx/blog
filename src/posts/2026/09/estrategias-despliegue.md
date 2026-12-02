@@ -101,7 +101,7 @@ Fase final (100% del tráfico tras validación):
 
 El proceso típico de un Canary Release:
 
-1. Desplegar la nueva versión en un subconjunto de instancias (por ejemplo, el 5% de los pods en Kubernetes).
+1. Desplegar la nueva versión en un subconjunto de instancias (por ejemplo, el 5% de los pods en [Kubernetes](/2026/10/spring-boot-kubernetes)).
 2. Monitorizar métricas clave: tasa de errores, latencia, tasa de conversión, logs de excepciones.
 3. Si las métricas son correctas, aumentar gradualmente el porcentaje: 5% → 25% → 50% → 100%.
 4. Si aparece una anomalía, retirar el canary sin afectar al resto de usuarios.

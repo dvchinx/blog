@@ -25,7 +25,7 @@ Spring Events es el sistema de eventos interno de Spring Framework. Funciona con
 - **Publicador**: Cualquier bean que use `ApplicationEventPublisher` para emitir el evento.
 - **Listener**: Un método anotado con `@EventListener` (o un bean que implemente `ApplicationListener<T>`) que reacciona al evento.
 
-Todo ocurre dentro de la misma JVM. Spring Events no es un message broker como Kafka; es comunicación en proceso, no entre servicios. Su valor está en desacoplar capas y responsabilidades dentro de una misma aplicación.
+Todo ocurre dentro de la misma JVM. Spring Events no es un message broker como [Kafka](/2026/06/spring-kafka); es comunicación en proceso, no entre servicios. Su valor está en desacoplar capas y responsabilidades dentro de una misma aplicación.
 
 ## Creando un evento personalizado
 
@@ -301,7 +301,7 @@ public void onUsuarioCorporativo(UsuarioRegistradoEvent event) {
 - Las consecuencias son opcionales y podrían añadirse o quitarse sin modificar el publicador.
 
 **Evítalos cuando:**
-- Necesitas comunicación entre microservicios (usa Kafka, RabbitMQ o similar).
+- Necesitas comunicación entre [microservicios](/2026/01/microservicios-spring-boot) (usa Kafka, [RabbitMQ](/2026/07/spring-amqp-rabbitmq) o similar).
 - El listener necesita devolver un resultado al publicador (rompe el desacoplamiento; úsa un servicio directo).
 - El flujo de negocio depende del orden exacto de ejecución de múltiples listeners (el orden no está garantizado sin `@Order`).
 

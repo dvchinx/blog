@@ -117,7 +117,7 @@ Añadir `FraudDetectionObserver` no toca `OrderService` ni ningún otro observad
 
 Java incluye `java.util.Observer` y `java.util.Observable` desde sus primeras versiones (aunque están deprecados en Java 9+). En la práctica moderna:
 
-- **Spring Events**: `ApplicationEventPublisher` + `@EventListener` son la implementación preferida en Spring Boot.
+- **[Spring Events](/2026/07/spring-events)**: `ApplicationEventPublisher` + `@EventListener` son la implementación preferida en Spring Boot.
 - **Reactive Streams**: RxJava y Project Reactor generalizan Observer con soporte para backpressure y operadores funcionales.
 - **PropertyChangeListener** en JavaBeans sigue este patrón para propiedades observables.
 

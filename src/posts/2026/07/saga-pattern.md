@@ -13,7 +13,7 @@ keywords: "saga pattern, transacciones distribuidas, microservicios, coreografí
 
 # Saga Pattern: coordinando transacciones distribuidas en microservicios
 
-Uno de los problemas más difíciles que aparecen al dividir un sistema en microservicios es el de las **transacciones que cruzan múltiples servicios**. En una arquitectura monolítica, una operación que modifica varias tablas puede envolverse en una única transacción ACID y confiar en que la base de datos deshará todo si algo falla. En microservicios, cada servicio tiene su propia base de datos y no existe ningún coordinador de transacciones compartido que pueda garantizar atomicidad entre ellos.
+Uno de los problemas más difíciles que aparecen al dividir un sistema en [microservicios](/2026/01/microservicios-spring-boot) es el de las **transacciones que cruzan múltiples servicios**. En una [arquitectura monolítica](/2026/04/arquitectura-monolitica), una operación que modifica varias tablas puede envolverse en una única transacción ACID y confiar en que la base de datos deshará todo si algo falla. En microservicios, cada servicio tiene su propia base de datos y no existe ningún coordinador de transacciones compartido que pueda garantizar atomicidad entre ellos.
 
 El protocolo clásico para transacciones distribuidas —Two-Phase Commit (2PC)— existe como solución técnica, pero introduce un coordinador centralizado que se convierte en un cuello de botella y en un punto único de fallo. En la práctica, 2PC es frágil, lento y difícilmente compatible con la escala horizontal que buscan los microservicios.
 
@@ -161,7 +161,7 @@ public class OrderSaga {
 }
 ```
 
-Este ejemplo es síncrono y simplificado. En producción, los pasos suelen ser asíncronos (mensajes en Kafka o RabbitMQ) y el estado de la saga se persiste en una base de datos para poder retomarlo si el orquestador falla a mitad del flujo.
+Este ejemplo es síncrono y simplificado. En producción, los pasos suelen ser asíncronos (mensajes en Kafka o [RabbitMQ](/2026/07/spring-amqp-rabbitmq)) y el estado de la saga se persiste en una base de datos para poder retomarlo si el orquestador falla a mitad del flujo.
 
 Para implementaciones serias se recomienda usar un motor de sagas dedicado como **Temporal**, **Axon Framework**, o el soporte de sagas en **Apache Camel**. Estos frameworks gestionan automáticamente la persistencia del estado, los reintentos y el historial de ejecución.
 

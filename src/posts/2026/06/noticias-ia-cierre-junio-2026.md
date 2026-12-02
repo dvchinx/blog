@@ -25,7 +25,7 @@ El resultado práctico del encuentro fue menos concreto: Estados Unidos bloqueó
 
 ## Controles de exportación sobre Fable 5 y Mythos 5
 
-Pocos días después del G7, el gobierno de EE. UU. impuso controles de exportación sobre los modelos **Claude Fable 5** y **Mythos 5** de Anthropic, invocando razones de seguridad nacional. Anthropic desactivó el acceso a ambos modelos para usuarios fuera de los Estados Unidos.
+Pocos días después del G7, el gobierno de EE. UU. impuso controles de exportación sobre los modelos **[Claude Fable 5](/2026/06/claude-fable-5)** y **Mythos 5** de Anthropic, invocando razones de seguridad nacional. Anthropic desactivó el acceso a ambos modelos para usuarios fuera de los Estados Unidos.
 
 La medida llega apenas dos semanas después del [lanzamiento y posterior retirada de Fable 5](/2026/06/fable-5-retirado) por razones de seguridad internas. El contexto es significativo: Fable 5 fue el primer modelo de la clase Mythos disponible para el público general, y su retirada fue anunciada como respuesta a un incidente de seguridad coordinado. Los controles de exportación añaden una capa geopolítica a lo que ya era un episodio técnicamente complejo.
 

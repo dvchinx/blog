@@ -13,9 +13,9 @@ keywords: "patrones de microservicios, circuit breaker spring boot, saga pattern
 
 # Patrones de Microservicios: Circuit Breaker, Saga y API Gateway
 
-Dividir una aplicación en microservicios resuelve varios problemas de escalabilidad y despliegue independiente, pero introduce una categoría completamente nueva de desafíos: los servicios se comunican por red, los fallos son inevitables y coordinar operaciones que antes eran una sola transacción de base de datos ahora implica múltiples sistemas autónomos.
+Dividir una aplicación en [microservicios](/2026/01/microservicios-spring-boot) resuelve varios problemas de escalabilidad y despliegue independiente, pero introduce una categoría completamente nueva de desafíos: los servicios se comunican por red, los fallos son inevitables y coordinar operaciones que antes eran una sola transacción de base de datos ahora implica múltiples sistemas autónomos.
 
-Para manejar esta complejidad, la industria ha desarrollado un conjunto de patrones recurrentes. Este artículo cubre tres de los más fundamentales: **Circuit Breaker** para gestionar fallos de servicios dependientes, **Saga** para transacciones distribuidas y **API Gateway** para centralizar el acceso desde el exterior.
+Para manejar esta complejidad, la industria ha desarrollado un conjunto de patrones recurrentes. Este artículo cubre tres de los más fundamentales: **[Circuit Breaker](/2026/07/spring-circuit-breaker-resilience4j)** para gestionar fallos de servicios dependientes, **Saga** para transacciones distribuidas y **API Gateway** para centralizar el acceso desde el exterior.
 
 ## Circuit Breaker
 
@@ -43,7 +43,7 @@ Solicitudes → [ Circuit Breaker ] → Servicio B
 
 ### Implementación con Spring Boot y Resilience4j
 
-En Spring Boot, **Resilience4j** es la biblioteca estándar para implementar este patrón. Se integra con Spring Boot mediante anotaciones y expone métricas automáticamente a través de Spring Boot Actuator.
+En Spring Boot, **Resilience4j** es la biblioteca estándar para implementar este patrón. Se integra con Spring Boot mediante anotaciones y expone métricas automáticamente a través de [Spring Boot Actuator](/2026/06/spring-boot-actuator).
 
 La dependencia en `pom.xml`:
 

@@ -283,3 +283,7 @@ for tc in range(1, t + 1):
     print(f"Document {tc}: {best_l + 1} {best_r + 1}")
 ```
 </details>
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. Para practicar más dos punteros, [489B - BerSU Ball](/2026/06/489b-bersu-ball) los combina con ordenamiento y greedy.

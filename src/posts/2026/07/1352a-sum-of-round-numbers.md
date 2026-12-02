@@ -162,3 +162,7 @@ for _ in range(t):
 <br/>
 
 > You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. Otro problema que juega con la representación de un número es [Reversed Binary Numbers](/2026/08/kattis-reversed-binary-numbers).

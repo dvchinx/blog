@@ -117,3 +117,7 @@ else:
     print("YES")
 ```
 </details>
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. La misma intuición del centro de un tablero resuelve [263A - Beautiful Matrix](/2026/09/263a-beautiful-matrix).

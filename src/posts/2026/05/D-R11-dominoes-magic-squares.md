@@ -623,3 +623,7 @@ int main() {
 }
 ```
 </details>
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. Del mismo concurso, [C. Counting Chaos](/2026/05/C-R11-counting-chaos) se resuelve con precomputación y búsqueda binaria.

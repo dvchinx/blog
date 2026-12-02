@@ -24,7 +24,7 @@ Spring Session reemplaza el `HttpSession` estándar de Servlet con una implement
 El mecanismo de interceptación varía según el entorno:
 
 - En aplicaciones Servlet tradicionales y Spring MVC se registra un `SessionRepositoryFilter` que envuelve la request original.
-- En Spring WebFlux se usa `WebSessionStore` con el mismo propósito.
+- En Spring [WebFlux](/2026/06/spring-webflux) se usa `WebSessionStore` con el mismo propósito.
 
 Desde el punto de vista del código de aplicación —controladores, servicios, filtros de seguridad— el cambio es invisible.
 
@@ -159,7 +159,7 @@ Con esta configuración, los atributos de sesión se almacenan como JSON en Redi
 
 ## Integración con Spring Security
 
-Spring Session y Spring Security se integran de forma natural. Spring Security almacena el contexto de autenticación (`SecurityContext`) en la sesión, y Spring Session lo persiste automáticamente en Redis. No se requiere configuración adicional para que funcione.
+Spring Session y [Spring Security](/2026/05/spring-security-jwt) se integran de forma natural. Spring Security almacena el contexto de autenticación (`SecurityContext`) en la sesión, y Spring Session lo persiste automáticamente en Redis. No se requiere configuración adicional para que funcione.
 
 ```java
 @Configuration
@@ -310,7 +310,7 @@ Para que los eventos de expiración funcionen con Redis, Spring Session necesita
 
 ## Monitorización con Spring Boot Actuator
 
-Si Actuator está en el classpath, Spring Session expone métricas sobre el número de sesiones activas y el tiempo de respuesta del store. Las métricas aparecen bajo `session.*` en el endpoint `/actuator/metrics`. Para ver el número de sesiones activas:
+Si [Actuator](/2026/06/spring-boot-actuator) está en el classpath, Spring Session expone métricas sobre el número de sesiones activas y el tiempo de respuesta del store. Las métricas aparecen bajo `session.*` en el endpoint `/actuator/metrics`. Para ver el número de sesiones activas:
 
 ```
 GET /actuator/metrics/session.active.count

@@ -485,7 +485,7 @@ public class GraphQLExceptionHandler extends DataFetcherExceptionResolverAdapter
 
 ### Errores de validación
 
-Para campos marcados con Bean Validation (`@Valid`, `@NotBlank`, etc.) en los inputs, Spring GraphQL los captura y transforma automáticamente en errores GraphQL cuando se configura correctamente:
+Para campos marcados con [Bean Validation](/2026/06/spring-boot-validation) (`@Valid`, `@NotBlank`, etc.) en los inputs, Spring GraphQL los captura y transforma automáticamente en errores GraphQL cuando se configura correctamente:
 
 ```java
 public record CrearLibroInput(
@@ -764,7 +764,7 @@ spring:
 
 ## Seguridad
 
-Spring Security se integra con Spring GraphQL de forma transparente. Puedes usar `@PreAuthorize` en los métodos de los controladores:
+[Spring Security](/2026/05/spring-security-jwt) se integra con Spring GraphQL de forma transparente. Puedes usar `@PreAuthorize` en los métodos de los controladores:
 
 ```java
 @Controller

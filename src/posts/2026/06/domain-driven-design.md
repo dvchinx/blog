@@ -139,7 +139,7 @@ public interface PedidoRepository {
 }
 ```
 
-La implementación concreta vive en la capa de infraestructura — fuera del dominio. Este es exactamente el mismo principio que usa la arquitectura hexagonal con los puertos y adaptadores.
+La implementación concreta vive en la capa de infraestructura — fuera del dominio. Este es exactamente el mismo principio que usa la [arquitectura hexagonal](/2026/06/arquitectura-hexagonal) con los puertos y adaptadores.
 
 ## Cuándo usar DDD
 
@@ -147,7 +147,7 @@ DDD no es la respuesta correcta para todos los proyectos. Su valor aparece cuand
 
 Para un CRUD simple, aplicar DDD completo es sobreespecificación. Pero incluso en proyectos pequeños, algunos de sus conceptos son útiles: el lenguaje ubicuo hace que el código sea más fácil de leer, y los value objects eliminan clases enteras de bugs relacionados con validación y comparación.
 
-La conexión con otros patrones que ya hemos visto en el blog es directa: la arquitectura hexagonal define cómo separar el dominio de la infraestructura; CQRS define cómo separar las lecturas de las escrituras; DDD define cómo estructurar el dominio mismo. Los tres se complementan bien cuando el problema lo amerita.
+La conexión con otros patrones que ya hemos visto en el blog es directa: la arquitectura hexagonal define cómo separar el dominio de la infraestructura; [CQRS](/2026/06/cqrs-arquitectura) define cómo separar las lecturas de las escrituras; DDD define cómo estructurar el dominio mismo. Los tres se complementan bien cuando el problema lo amerita.
 
 ## El modelo de dominio como corazón del sistema
 

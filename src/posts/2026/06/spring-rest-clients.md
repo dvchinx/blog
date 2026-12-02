@@ -282,7 +282,7 @@ public class WebClientConfig {
 }
 ```
 
-Inyectar `WebClient.Builder` (no `WebClient` directamente) permite que Spring Boot aplique la auto-configuración de métricas y observabilidad.
+Inyectar `WebClient.Builder` (no `WebClient` directamente) permite que Spring Boot aplique la auto-configuración de métricas y [observabilidad](/2026/07/observabilidad-microservicios).
 
 ### Operaciones reactivas
 

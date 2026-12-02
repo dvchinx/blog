@@ -285,7 +285,7 @@ Las APIs REST no son el único lugar donde la idempotencia importa. En sistemas 
 
 ### El modelo de entrega at-least-once
 
-La mayoría de los brokers de mensajes (Kafka, RabbitMQ, SQS) garantizan entrega **at-least-once**: un mensaje será entregado al consumidor al menos una vez, pero potencialmente más de una si el broker no recibe la confirmación de procesamiento antes de su timeout.
+La mayoría de los brokers de mensajes ([Kafka](/2026/06/spring-kafka), [RabbitMQ](/2026/07/spring-amqp-rabbitmq), SQS) garantizan entrega **at-least-once**: un mensaje será entregado al consumidor al menos una vez, pero potencialmente más de una si el broker no recibe la confirmación de procesamiento antes de su timeout.
 
 El escenario típico:
 
@@ -473,7 +473,7 @@ PUT /accounts/42/balance
 
 ### Condiciones en las operaciones de base de datos
 
-Las operaciones "crear si no existe" son inherentemente idempotentes. En Spring Data JPA, un `save()` con restricción `UNIQUE` combinado con manejo del `DataIntegrityViolationException` es suficiente:
+Las operaciones "crear si no existe" son inherentemente idempotentes. En [Spring Data JPA](/2026/06/spring-data-jpa), un `save()` con restricción `UNIQUE` combinado con manejo del `DataIntegrityViolationException` es suficiente:
 
 ```java
 @Entity

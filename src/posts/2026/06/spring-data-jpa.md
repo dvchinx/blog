@@ -50,7 +50,7 @@ spring:
         format_sql: true
 ```
 
-`ddl-auto: update` hace que Hibernate sincronice el esquema con las entidades al arrancar. En producción es preferible usar `validate` y gestionar migraciones con Flyway o Liquibase.
+`ddl-auto: update` hace que Hibernate sincronice el esquema con las entidades al arrancar. En producción es preferible usar `validate` y gestionar migraciones con [Flyway](/2026/08/spring-flyway) o Liquibase.
 
 ## Entidades
 

@@ -91,3 +91,7 @@ for line in sys.stdin:
 <br/>
 
 >  You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. Para seguir con programación dinámica, [189A - Cut Ribbon](/2026/07/189a-cut-ribbon) es un buen siguiente paso.

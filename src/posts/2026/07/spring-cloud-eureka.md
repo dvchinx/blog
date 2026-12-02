@@ -13,7 +13,7 @@ keywords: "Spring Cloud Eureka, service discovery, registro de servicios, Eureka
 
 # Spring Cloud Eureka: descubrimiento de servicios en microservicios
 
-En una arquitectura de microservicios, cada servicio necesita comunicarse con otros. El problema es que en un entorno dinámico —donde los servicios escalan horizontal­mente, se reinician o se mueven entre nodos— no puedes codificar direcciones IP fijas. Necesitas un mecanismo que permita a los servicios encontrarse entre sí sin conocer de antemano su ubicación.
+En una arquitectura de [microservicios](/2026/01/microservicios-spring-boot), cada servicio necesita comunicarse con otros. El problema es que en un entorno dinámico —donde los servicios escalan horizontal­mente, se reinician o se mueven entre nodos— no puedes codificar direcciones IP fijas. Necesitas un mecanismo que permita a los servicios encontrarse entre sí sin conocer de antemano su ubicación.
 
 Eso es exactamente lo que hace **Spring Cloud Eureka**: proporciona un registro central donde cada servicio publica su nombre y su dirección, y donde cualquier otro servicio puede consultar esa información para establecer comunicación.
 
@@ -171,7 +171,7 @@ Al registrarse, el cliente envía:
 - **Service ID**: el valor de `spring.application.name` (en mayúsculas en el registro).
 - **Instance ID**: identificador único de la instancia (por defecto `hostname:app-name:port`).
 - **Host y puerto**: la dirección donde escucha el servicio.
-- **URL de health check**: por defecto `/actuator/health` si Actuator está en el classpath.
+- **URL de health check**: por defecto `/actuator/health` si [Actuator](/2026/06/spring-boot-actuator) está en el classpath.
 - **Metadatos**: pares clave-valor personalizados que otros servicios pueden leer.
 
 Puedes personalizar el instance ID para que sea más legible en entornos Docker:

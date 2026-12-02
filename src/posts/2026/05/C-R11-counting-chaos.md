@@ -325,3 +325,7 @@ for _ in range(n):
         print(print_time(palindromic_times[i]))
 ```
 </details>
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. La búsqueda binaria sobre datos precalculados vuelve a aparecer en [474B - Worms](/2026/07/474b-worms).

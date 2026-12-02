@@ -117,3 +117,7 @@ cols  = (m + a - 1) // a   # losas necesarias para cubrir el ancho m
 print(filas * cols)
 ```
 </details>
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. Otro problema que se resuelve con aritmética simple es [1352A - Sum of Round Numbers](/2026/07/1352a-sum-of-round-numbers).

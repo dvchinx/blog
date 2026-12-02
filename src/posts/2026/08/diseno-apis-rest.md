@@ -107,7 +107,7 @@ Content-Type: application/json
 
 **DELETE** elimina el recurso identificado. También es idempotente: eliminar algo que ya no existe debería devolver 404, o 204 si prefieres no distinguir entre "nunca existió" y "ya fue borrado".
 
-La idempotencia de PUT, PATCH y DELETE tiene implicaciones prácticas importantes: permite que los clientes reintenten solicitudes de red sin miedo a duplicar efectos, algo crítico en sistemas distribuidos donde los timeouts son inevitables.
+La [idempotencia](/2026/08/idempotencia-apis-sistemas-distribuidos) de PUT, PATCH y DELETE tiene implicaciones prácticas importantes: permite que los clientes reintenten solicitudes de red sin miedo a duplicar efectos, algo crítico en sistemas distribuidos donde los timeouts son inevitables.
 
 ## Códigos de estado HTTP
 
@@ -242,7 +242,7 @@ Los URIs son consistentes, los métodos expresan la intención y cualquier desar
 
 ## Versionado
 
-El versionado de APIs es un tema que merece artículo propio —y lo tiene en este blog—, pero el principio fundamental es: versiona desde el primer día, aunque solo tengas una versión. La convención más extendida es incluir la versión en la URI:
+El [versionado de APIs](/2026/07/api-versioning) es un tema que merece artículo propio —y lo tiene en este blog—, pero el principio fundamental es: versiona desde el primer día, aunque solo tengas una versión. La convención más extendida es incluir la versión en la URI:
 
 ```
 GET /v1/pedidos

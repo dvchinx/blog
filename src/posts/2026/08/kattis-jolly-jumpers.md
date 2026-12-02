@@ -154,3 +154,7 @@ for line in sys.stdin:
 <br/>
 
 > You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. Usar una estructura para registrar lo que ya apareció es la idea de [4C - Registration System](/2026/09/4c-registration-system).

@@ -19,7 +19,7 @@ Entender las estrategias de caché no es solo saber usar `@Cacheable` de Spring.
 
 ## Dependencias
 
-Para los ejemplos de este artículo necesitas las dependencias de Spring Data Redis y Jackson para serialización:
+Para los ejemplos de este artículo necesitas las dependencias de [Spring Data Redis](/2026/06/spring-data-redis) y Jackson para serialización:
 
 ```xml
 <dependency>
@@ -825,7 +825,7 @@ public class CacheWarmer {
 }
 ```
 
-El warming es especialmente importante en arquitecturas de microservicios donde los pods se escalan frecuentemente. Un pod que arranca con 0 entradas en caché bajo tráfico de producción puede causar degradación hasta que el hit ratio se estabilice.
+El warming es especialmente importante en arquitecturas de [microservicios](/2026/01/microservicios-spring-boot) donde los pods se escalan frecuentemente. Un pod que arranca con 0 entradas en caché bajo tráfico de producción puede causar degradación hasta que el hit ratio se estabilice.
 
 ## Caché multi-nivel: L1 en proceso, L2 en Redis
 

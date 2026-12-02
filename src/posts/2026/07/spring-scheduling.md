@@ -207,7 +207,7 @@ public ThreadPoolTaskScheduler taskScheduler() {
 
 ## Tareas programadas en entornos con múltiples instancias
 
-Aquí está el problema más importante que suele ignorarse al empezar: **cuando despliegas tu aplicación con más de una instancia (horizontal scaling, Kubernetes con múltiples réplicas), cada instancia ejecutará sus propias tareas de forma independiente**.
+Aquí está el problema más importante que suele ignorarse al empezar: **cuando despliegas tu aplicación con más de una instancia (horizontal scaling, [Kubernetes](/2026/10/spring-boot-kubernetes) con múltiples réplicas), cada instancia ejecutará sus propias tareas de forma independiente**.
 
 Si tienes tres réplicas, una tarea cron que genera un reporte diario se ejecutará tres veces. Si la tarea inserta registros en una base de datos, los insertará tres veces. Esto puede ser catastrófico.
 
@@ -313,7 +313,7 @@ public void limpiarSesionesExpiradas() {
 }
 ```
 
-El servicio se prueba de forma ordinaria con Mockito, sin necesidad de scheduling:
+El servicio se prueba de forma ordinaria con [Mockito](/2026/06/testing-spring-boot), sin necesidad de scheduling:
 
 ```java
 @ExtendWith(MockitoExtension.class)

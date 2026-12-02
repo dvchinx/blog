@@ -25,7 +25,7 @@ Un componente es una unidad de software que combina estado, comportamiento y pre
 - **Acoplamiento bajo**: las dependencias entre componentes deben minimizarse y mediarse mediante contratos claros.
 - **Reutilización**: componentes diseñados correctamente pueden usarse en distintos contextos.
 - **Composición**: aplicaciones complejas se construyen componiendo piezas simples.
-- **Observabilidad y testabilidad**: componentes deben ser fáciles de probar y monitorizar.
+- **[Observabilidad](/2026/07/observabilidad-microservicios) y testabilidad**: componentes deben ser fáciles de probar y monitorizar.
 
 ## Ventajas
 
@@ -37,7 +37,7 @@ Un componente es una unidad de software que combina estado, comportamiento y pre
 ## Ejemplos prácticos
 
 - Frontend (React/Vue/Svelte): piezas como `Header`, `PostList` o `PostView` que gestionan su propio estado y reciben propiedades para configurarse.
-- Backend: módulos que exponen una interfaz (por ejemplo, repositorios de datos, servicios de negocio) o microservicios que implementan una función del dominio.
+- Backend: módulos que exponen una interfaz (por ejemplo, repositorios de datos, servicios de negocio) o [microservicios](/2026/01/microservicios-spring-boot) que implementan una función del dominio.
 - Diseño UI: librerías de componentes (design systems) que unifican estilo y accesibilidad entre productos.
 
 ## Buenas prácticas

@@ -168,3 +168,7 @@ int main() {
 <br/>
 
 > Eres bienvenido a compartir tu solución en otro lenguaje de programación.
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. El centro del tablero también es la clave de [112B - Petya and Square](/2026/05/112b-petya-and-square).

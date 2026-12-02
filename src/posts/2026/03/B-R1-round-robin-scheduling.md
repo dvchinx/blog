@@ -116,3 +116,7 @@ for time in completion_time:
 <br/>
 
 >  You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. Ordenar antes de procesar también es la clave de [1399A - Remove Smallest](/2026/07/1399a-remove-smallest).

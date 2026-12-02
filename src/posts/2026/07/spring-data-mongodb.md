@@ -13,7 +13,7 @@ keywords: "Spring Data MongoDB, Spring Boot MongoDB, MongoRepository, @Document,
 
 # Spring Data MongoDB: persistencia NoSQL con Spring Boot
 
-Cuando los datos no encajan bien en tablas relacionales —estructuras variables, documentos anidados, arrays de longitud arbitraria o esquemas que evolucionan con frecuencia— MongoDB ofrece una alternativa natural. Spring Data MongoDB lleva la misma filosofía de Spring Data JPA al mundo de los documentos: repositorios sin implementación manual, queries derivadas del nombre del método y acceso de bajo nivel cuando lo necesitas.
+Cuando los datos no encajan bien en tablas relacionales —estructuras variables, documentos anidados, arrays de longitud arbitraria o esquemas que evolucionan con frecuencia— MongoDB ofrece una alternativa natural. Spring Data MongoDB lleva la misma filosofía de [Spring Data JPA](/2026/06/spring-data-jpa) al mundo de los documentos: repositorios sin implementación manual, queries derivadas del nombre del método y acceso de bajo nivel cuando lo necesitas.
 
 Este artículo cubre desde la configuración inicial hasta las consultas avanzadas con `MongoTemplate` y aggregation pipelines.
 

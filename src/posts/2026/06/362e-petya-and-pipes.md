@@ -4,7 +4,7 @@ seoTitulo: "Solución de 362E. Petya and Pipes (CodeForces) en Python"
 fecha: "2026-06-11"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 212 (Div 2)"
+descripcion: "Solución de Codeforces 362E Petya and Pipes en Python: maximiza el flujo ampliando tuberías con flujo de costo mínimo (MCMF). Modelado y código."
 imagenPortada: "https://i.imgur.com/NLAiXiQ.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "2300 Elo", "Flujo de Costo Mínimo", "MCMF", "Grafos", "SPFA"]
 categoria: "coding"
@@ -360,3 +360,7 @@ if __name__ == "__main__":
     main()
 ```
 </details>
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. Un problema de asignación mínima, muy relacionado con el flujo de costo mínimo, es [Cordon Bleu](/2026/05/B-R11-cordon-bleu).

@@ -1,10 +1,10 @@
 ---
 titulo: "Manejo de excepciones en Spring Boot con @ControllerAdvice"
-seoTitulo: "Manejo de excepciones en Spring Boot: @ControllerAdvice, @ExceptionHandler y respuestas de error consistentes"
+seoTitulo: "Manejo de excepciones en Spring Boot con @ControllerAdvice"
 fecha: "2026-06-06"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a centralizar el manejo de excepciones en Spring Boot usando @ControllerAdvice y @ExceptionHandler. Cubre excepciones de dominio, validación de entrada, errores HTTP personalizados y estructura de respuestas de error consistente."
+descripcion: "Centraliza las excepciones en Spring Boot con @ControllerAdvice y @ExceptionHandler: errores de dominio, validación y respuestas de error consistentes."
 imagenPortada: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Java", "Backend", "Excepciones", "REST API", "@ControllerAdvice"]
 categoria: "tech"

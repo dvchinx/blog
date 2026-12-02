@@ -4,7 +4,7 @@ seoTitulo: "Solución de 112B. Petya and Square (CodeForces) en Python"
 fecha: "2026-05-25"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Beta Round 85 (Div 2 Only)"
+descripcion: "Solución de Codeforces 112B Petya and Square en Python: la respuesta es NO solo si la celda marcada está en el bloque central 2×2. Explicación y código."
 imagenPortada: "https://i.imgur.com/AHkk8Dq.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "1200 elo", "Matemáticas", "Implementación"]
 categoria: "coding"
@@ -117,3 +117,7 @@ else:
     print("YES")
 ```
 </details>
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. La misma intuición del centro de un tablero resuelve [263A - Beautiful Matrix](/2026/09/263a-beautiful-matrix).

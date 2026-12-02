@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Data Redis: más allá de la caché"
-seoTitulo: "Spring Data Redis: RedisTemplate, pub/sub, sorted sets y bloqueos distribuidos en Spring Boot"
+seoTitulo: "Spring Data Redis: RedisTemplate, pub/sub y locks"
 fecha: "2026-06-30"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a usar Spring Data Redis más allá de @Cacheable: operaciones directas con RedisTemplate, sorted sets, pub/sub, bloqueos distribuidos y repositorios Redis."
+descripcion: "Spring Data Redis más allá de @Cacheable: RedisTemplate, sorted sets, pub/sub, bloqueos distribuidos y repositorios Redis en Spring Boot."
 imagenPortada: "https://i.imgur.com/B9LJ6jO.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Redis", "Java", "Backend", "Caché", "Pub/Sub", "Distributed Systems"]
 categoria: "tech"
@@ -216,7 +216,7 @@ Los hashes son especialmente útiles para datos de usuario o sesión donde difer
 
 ## Sorted Sets: rankings y leaderboards
 
-Un sorted set asocia cada miembro con una puntuación (`score`) numérica y mantiene los elementos ordenados. Es la estructura perfecta para leaderboards, colas de prioridad y rate limiting deslizante.
+Un sorted set asocia cada miembro con una puntuación (`score`) numérica y mantiene los elementos ordenados. Es la estructura perfecta para leaderboards, colas de prioridad y [rate limiting](/2026/08/rate-limiting-apis) deslizante.
 
 ```java
 @Service
@@ -300,7 +300,7 @@ A diferencia de un contador simple con TTL fijo, la ventana deslizante elimina p
 
 ## Pub/Sub: mensajería ligera entre servicios
 
-Redis pub/sub permite publicar mensajes en canales y recibir notificaciones en tiempo real. A diferencia de Kafka, no hay persistencia: si no hay consumidores conectados cuando llega el mensaje, se pierde. Úsalo para notificaciones efímeras, invalidación de caché coordinada o eventos de estado.
+Redis pub/sub permite publicar mensajes en canales y recibir notificaciones en tiempo real. A diferencia de [Kafka](/2026/06/spring-kafka), no hay persistencia: si no hay consumidores conectados cuando llega el mensaje, se pierde. Úsalo para notificaciones efímeras, invalidación de caché coordinada o eventos de estado.
 
 ### Publicar mensajes
 
@@ -568,7 +568,7 @@ class LeaderboardServiceTest {
 }
 ```
 
-Testcontainers arranca un contenedor Redis real durante los tests y lo destruye al finalizar. Los tests son deterministas porque cada ejecución parte de un Redis limpio.
+[Testcontainers](/2026/07/spring-testcontainers) arranca un contenedor Redis real durante los tests y lo destruye al finalizar. Los tests son deterministas porque cada ejecución parte de un Redis limpio.
 
 ## Buenas prácticas
 

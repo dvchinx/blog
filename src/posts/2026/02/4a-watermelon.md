@@ -1,10 +1,10 @@
 ---
 titulo: "4A - Watermelon"
-seoTitulo: "Watermelon (Codeforces 4A) — solución y explicación de Codeforces"
+seoTitulo: "Codeforces 4A Watermelon: solución en Python explicada"
 fecha: "2026-02-13"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Beta Round 4 (Div. 2 Only)"
+descripcion: "Solución de Codeforces 4A Watermelon en Python: por qué basta comprobar que el peso es par y mayor que 2, con el caso borde explicado y el código."
 imagenPortada: "https://i.imgur.com/YxWXlzs.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "800 elo"]
 categoria: "coding"
@@ -56,3 +56,7 @@ else:
 <br/>
 
 >  You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. Si te gustó razonar con la paridad, [1352B - Same Parity Summands](/2026/06/1352b-same-parity-summands) lleva la misma idea un paso más allá.

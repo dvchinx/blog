@@ -1,10 +1,10 @@
 ---
 titulo: "Spring AMQP con RabbitMQ: mensajería asíncrona en Java"
-seoTitulo: "Spring AMQP con RabbitMQ: guía práctica de mensajería asíncrona en Spring Boot"
+seoTitulo: "RabbitMQ con Spring Boot y Spring AMQP: guía práctica"
 fecha: "2026-07-23"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a integrar RabbitMQ en Spring Boot con Spring AMQP: configura exchanges, queues y bindings, envía mensajes con RabbitTemplate y consúmelos con @RabbitListener, con manejo de errores y dead-letter queues."
+descripcion: "RabbitMQ en Spring Boot con Spring AMQP: exchanges, queues y bindings, envío con RabbitTemplate, consumo con @RabbitListener y dead-letter queues."
 imagenPortada: "https://i.imgur.com/J1U9rba.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "RabbitMQ", "Java", "Mensajería", "AMQP", "Backend"]
 categoria: "tech"
@@ -405,7 +405,7 @@ class PedidoConsumerTest {
 }
 ```
 
-Para pruebas de integración con un RabbitMQ real, usa Testcontainers:
+Para pruebas de integración con un RabbitMQ real, usa [Testcontainers](/2026/07/spring-testcontainers):
 
 ```java
 @SpringBootTest
@@ -458,4 +458,4 @@ class PedidoIntegrationTest {
 
 Spring AMQP con RabbitMQ ofrece un modelo de mensajería asíncrona maduro que desacopla productores de consumidores y absorbe picos de carga sin perder mensajes. La configuración esencial —exchanges, queues, bindings, serialización JSON y dead-letter queues— requiere poco código con Spring Boot.
 
-Los puntos que más impactan en producción son la política de reintentos (para evitar bucles infinitos ante errores transitorios) y la idempotencia del consumidor (para tolerar entregas duplicadas). Con ambos resueltos, RabbitMQ se convierte en una pieza confiable para comunicación asíncrona dentro o entre servicios.
+Los puntos que más impactan en producción son la política de reintentos (para evitar bucles infinitos ante errores transitorios) y la [idempotencia](/2026/08/idempotencia-apis-sistemas-distribuidos) del consumidor (para tolerar entregas duplicadas). Con ambos resueltos, RabbitMQ se convierte en una pieza confiable para comunicación asíncrona dentro o entre servicios.

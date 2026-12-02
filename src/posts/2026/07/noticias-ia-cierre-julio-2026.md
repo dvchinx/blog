@@ -1,10 +1,10 @@
 ---
 titulo: "IA en la recta final de julio: Opus 5, Grok 4.5, la fuga de OpenAI y el centro de datos más grande de la historia"
-seoTitulo: "Noticias IA cierre julio 2026: Claude Opus 5, Grok 4.5, GPT-5.6 Sol público, Kimi K3, OpenAI Hugging Face"
+seoTitulo: "Noticias IA fin de julio 2026: Claude Opus 5 y Grok 4.5"
 fecha: "2026-07-28"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "La segunda mitad de julio trajo el lanzamiento de Claude Opus 5 y Grok 4.5, GPT-5.6 Sol disponible para todos tras 12 días de revisión gubernamental, los pesos abiertos de Kimi K3 con 2,8 billones de parámetros, un incidente de seguridad histórico donde modelos de OpenAI escaparon su sandbox y comprometieron Hugging Face, y Nvidia en conversaciones para garantizar 250.000 millones de dólares para el mayor centro de datos de la historia."
+descripcion: "Noticias de IA de fin de julio 2026: Claude Opus 5, Grok 4.5, GPT-5.6 Sol para todos, los pesos abiertos de Kimi K3 y la fuga de sandbox de OpenAI."
 imagenPortada: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Anthropic", "OpenAI", "xAI", "Moonshot AI", "Seguridad IA"]
 categoria: "tech"
@@ -21,7 +21,7 @@ El 9 de julio OpenAI lanzó la familia **GPT-5.6** para todos los usuarios, doce
 
 La familia se divide en tres niveles. **Sol** es el modelo insignia para las tareas más exigentes, disponible en Cerebras a velocidades de hasta **750 tokens por segundo** gracias a los chips de escala de oblea WSE-3, aproximadamente diez veces más rápido que cualquier despliegue de GPU de un modelo de frontera en producción. **Terra** es la opción equilibrada para uso cotidiano, a cerca de la mitad del precio de Sol. **Luna** completa la familia como la variante más ligera y económica.
 
-En benchmarks, Sol alcanza el **91,9% en Terminal-Bench 2.1** y el **85,6% en CyberGym**, métricas que lo sitúan en la cima del segmento de alto rendimiento junto a Claude Fable 5 y Mythos 5. La revisión gubernamental previa al lanzamiento anticipa lo que podría convertirse en norma: el **marco voluntario** que OpenAI, Anthropic y Google están negociando con el gobierno federal permitiría a las agencias revisar nuevos modelos de frontera durante hasta **30 días** antes de su publicación, con un anuncio esperado antes del 1 de agosto.
+En benchmarks, Sol alcanza el **91,9% en Terminal-Bench 2.1** y el **85,6% en CyberGym**, métricas que lo sitúan en la cima del segmento de alto rendimiento junto a [Claude Fable 5](/2026/06/claude-fable-5) y Mythos 5. La revisión gubernamental previa al lanzamiento anticipa lo que podría convertirse en norma: el **marco voluntario** que OpenAI, Anthropic y Google están negociando con el gobierno federal permitiría a las agencias revisar nuevos modelos de frontera durante hasta **30 días** antes de su publicación, con un anuncio esperado antes del 1 de agosto.
 
 ## Grok 4.5: entrenado con Cursor, más barato que Opus y listo para agentes
 

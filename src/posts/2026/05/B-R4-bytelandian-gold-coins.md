@@ -1,10 +1,10 @@
 ---
 titulo: "CCPL R4 - B. Bytelandian Gold Coins"
-seoTitulo: "Bytelandian Gold Coins — solución B (CCPL R4) y análisis de programación dinámica"
+seoTitulo: "Bytelandian Gold Coins: solución con DP en Python"
 fecha: "2026-05-12"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Ejercicio B - CCPL R4 2026"
+descripcion: "Solución de Bytelandian Gold Coins (CCPL R4) en Python: programación dinámica con memoización para decidir si cambiar la moneda o venderla."
 imagenPortada: "https://i.imgur.com/TZe28SI.png?w=1000&h=500&fit=crop"
 etiquetas: ["CCPL"]
 categoria: "coding"
@@ -91,3 +91,7 @@ for line in sys.stdin:
 <br/>
 
 >  You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. Para seguir con programación dinámica, [189A - Cut Ribbon](/2026/07/189a-cut-ribbon) es un buen siguiente paso.

@@ -1,10 +1,10 @@
 ---
 titulo: "Reintentos declarativos en Spring Boot con Spring Retry"
-seoTitulo: "Spring Retry: @Retryable, @Recover, RetryTemplate y backoff en Spring Boot"
+seoTitulo: "Spring Retry: @Retryable, @Recover y backoff"
 fecha: "2026-08-23"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a manejar fallos transitorios en Spring Boot con Spring Retry: anotaciones @Retryable y @Recover, backoff exponencial con jitter, RetryTemplate programático y cuándo preferirlo sobre un Circuit Breaker."
+descripcion: "Fallos transitorios en Spring Boot con Spring Retry: @Retryable, @Recover, backoff exponencial con jitter, RetryTemplate y cuándo usar Circuit Breaker."
 imagenPortada: "https://i.imgur.com/q58nOu9.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring Retry", "Java", "Resiliencia", "Backend"]
 categoria: "tech"
@@ -347,9 +347,9 @@ La regla práctica: usa **Spring Retry** cuando el fallo es ocasional y el reint
 
 ## Consideraciones de producción
 
-**Cuidado con los efectos secundarios.** Solo reintenta operaciones que sean idempotentes o que no tengan efectos secundarios visibles. Reintentar una llamada que envía un email o carga a una tarjeta puede resultar en duplicados. Si la operación no es idempotente por diseño, implementa idempotencia en el receptor antes de añadir reintentos en el emisor.
+**Cuidado con los efectos secundarios.** Solo reintenta operaciones que sean idempotentes o que no tengan efectos secundarios visibles. Reintentar una llamada que envía un email o carga a una tarjeta puede resultar en duplicados. Si la operación no es idempotente por diseño, implementa [idempotencia](/2026/08/idempotencia-apis-sistemas-distribuidos) en el receptor antes de añadir reintentos en el emisor.
 
-**Calcula el tiempo máximo de espera.** Con `maxAttempts = 5` y un backoff exponencial de 500 ms, multiplicador 2, el tiempo total antes de fallar puede superar los 15 segundos. Asegúrate de que ese tiempo es compatible con los timeouts de tus clientes (HTTP, gRPC, etc.). Un cliente con timeout de 5 s nunca verá el resultado de 4 reintentos.
+**Calcula el tiempo máximo de espera.** Con `maxAttempts = 5` y un backoff exponencial de 500 ms, multiplicador 2, el tiempo total antes de fallar puede superar los 15 segundos. Asegúrate de que ese tiempo es compatible con los timeouts de tus clientes (HTTP, [gRPC](/2026/09/grpc-protocol-buffers), etc.). Un cliente con timeout de 5 s nunca verá el resultado de 4 reintentos.
 
 **Monitoriza los reintentos.** Cada reintento es una señal de degradación. Expón el contador de reintentos como métrica (puedes hacerlo con `RetryListener` y Micrometer) y crea alertas cuando supere un umbral. Un aumento sostenido de reintentos suele preceder a un fallo completo del servicio destino.
 

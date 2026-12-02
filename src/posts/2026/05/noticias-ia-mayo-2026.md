@@ -1,10 +1,10 @@
 ---
 titulo: "Lo más importante en IA: mayo de 2026"
-seoTitulo: "Noticias de inteligencia artificial mayo 2026: Google I/O, Anthropic y OpenAI"
+seoTitulo: "Noticias de IA mayo 2026: Google I/O, Anthropic y OpenAI"
 fecha: "2026-05-31"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Google transforma su buscador con Gemini 3.5 Flash, Anthropic firma alianzas millonarias con PwC y KPMG, y OpenAI lanza GPT-5.5. Un mes cargado de movimientos en el mundo de la IA."
+descripcion: "Noticias de IA de mayo 2026: Google lleva Gemini 3.5 Flash al buscador, Anthropic se alía con PwC y KPMG y OpenAI lanza GPT-5.5."
 imagenPortada: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Google", "Anthropic", "OpenAI"]
 categoria: "tech"

@@ -1,10 +1,10 @@
 ---
 titulo: "Validación en Spring Boot con Bean Validation"
-seoTitulo: "Validación en Spring Boot: Bean Validation, @Valid, @Validated y restricciones personalizadas"
+seoTitulo: "Validación en Spring Boot con Bean Validation y @Valid"
 fecha: "2026-06-07"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a validar entradas en Spring Boot usando la API de Bean Validation: restricciones estándar, validación en controladores y servicios, mensajes personalizados y cómo crear tus propias anotaciones de validación."
+descripcion: "Valida entradas en Spring Boot con Bean Validation: restricciones estándar, @Valid y @Validated, mensajes personalizados y anotaciones propias."
 imagenPortada: "https://images.unsplash.com/photo-1760952851538-17a59f691efe?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Java", "Bean Validation", "Backend", "REST API", "@Valid"]
 categoria: "tech"

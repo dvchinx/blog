@@ -1,10 +1,10 @@
 ---
 titulo: "Spring AOP: aspectos para código limpio y transversal"
-seoTitulo: "Spring AOP: guía práctica de Programación Orientada a Aspectos en Spring Boot"
+seoTitulo: "Spring AOP: programación orientada a aspectos en Spring"
 fecha: "2026-06-10"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a usar Spring AOP para separar responsabilidades transversales como logging, auditoría y métricas del código de negocio. Cubre pointcuts, advices, @Around, @Before, @AfterReturning y casos de uso reales."
+descripcion: "Spring AOP en Spring Boot: separa logging, auditoría y métricas del código de negocio con pointcuts y advices como @Around y @Before."
 imagenPortada: "https://images.unsplash.com/photo-1542831371-32f555c86880?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "AOP", "Java", "Backend", "Aspectos", "Logging"]
 categoria: "tech"
@@ -314,6 +314,6 @@ La solución es extraer el método a otro bean, o inyectar el propio bean para f
 
 ## Cuándo usar AOP
 
-AOP es la herramienta correcta para responsabilidades que son genuinamente transversales: logging, métricas, auditoría, manejo de transacciones (que Spring ya gestiona internamente con `@Transactional`), reintentos, rate limiting por anotación. Si la funcionalidad es específica de un módulo concreto, el código explícito sigue siendo más legible.
+AOP es la herramienta correcta para responsabilidades que son genuinamente transversales: logging, métricas, auditoría, manejo de transacciones (que Spring ya gestiona internamente con `@Transactional`), reintentos, [rate limiting](/2026/08/rate-limiting-apis) por anotación. Si la funcionalidad es específica de un módulo concreto, el código explícito sigue siendo más legible.
 
 Mantén los aspectos simples y bien enfocados. Un aspecto que hace demasiadas cosas se convierte en un punto de falla difícil de depurar.

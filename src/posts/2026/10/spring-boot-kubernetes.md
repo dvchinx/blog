@@ -1,6 +1,6 @@
 ---
 titulo: "Spring Boot en Kubernetes: guía para desplegar microservicios listos para producción"
-seoTitulo: "Spring Boot en Kubernetes: probes, recursos y apagado ordenado"
+seoTitulo: "Spring Boot en Kubernetes: probes, recursos y apagado"
 fecha: "2026-10-08"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

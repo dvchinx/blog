@@ -4,7 +4,7 @@ seoTitulo: "Solución de 489B. BerSU Ball (CodeForces) en Python"
 fecha: "2026-06-19"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 277.5 (Div 2)"
+descripcion: "Solución de Codeforces 489B BerSU Ball en Python: ordena las habilidades y empareja con dos punteros de forma greedy. Por qué es óptimo, con código."
 imagenPortada: "https://i.imgur.com/ActbvTT.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "1200 Elo", "Greedy", "Dos punteros", "Ordenamiento"]
 categoria: "coding"
@@ -185,3 +185,7 @@ while i < n and j < m:
 print(ans)
 ```
 </details>
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. Ordenar y comparar vecinos también resuelve [1399A - Remove Smallest](/2026/07/1399a-remove-smallest).

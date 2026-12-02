@@ -4,7 +4,7 @@ seoTitulo: "Solución de 1A. Theatre Square (CodeForces) en Python"
 fecha: "2026-06-17"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "El problema más icónico de CodeForces — pavimentar una plaza con losas cuadradas."
+descripcion: "Solución de Codeforces 1A Theatre Square en Python: cuántas losas a×a cubren una plaza n×m con división redondeada hacia arriba. Explicación y código."
 imagenPortada: "https://i.imgur.com/WMSC9wH.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "1000 elo", "Matemáticas", "Implementación"]
 categoria: "coding"
@@ -117,3 +117,7 @@ cols  = (m + a - 1) // a   # losas necesarias para cubrir el ancho m
 print(filas * cols)
 ```
 </details>
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. Otro problema que se resuelve con aritmética simple es [1352A - Sum of Round Numbers](/2026/07/1352a-sum-of-round-numbers).

@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Data MongoDB: persistencia NoSQL con Spring Boot"
-seoTitulo: "Spring Data MongoDB en Spring Boot: guía práctica de persistencia NoSQL con documentos"
+seoTitulo: "Spring Data MongoDB en Spring Boot: guía práctica"
 fecha: "2026-07-22"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a usar Spring Data MongoDB en Spring Boot: modela documentos con @Document, crea repositorios sin boilerplate, escribe queries derivadas y personalizadas con MongoTemplate, y gestiona índices para consultas eficientes."
+descripcion: "Spring Data MongoDB en Spring Boot: documentos con @Document, repositorios, queries derivadas, MongoTemplate e índices para consultas eficientes."
 imagenPortada: "https://i.imgur.com/4XhZeUs.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "MongoDB", "Spring Data", "Java", "Backend", "NoSQL"]
 categoria: "tech"
@@ -13,7 +13,7 @@ keywords: "Spring Data MongoDB, Spring Boot MongoDB, MongoRepository, @Document,
 
 # Spring Data MongoDB: persistencia NoSQL con Spring Boot
 
-Cuando los datos no encajan bien en tablas relacionales —estructuras variables, documentos anidados, arrays de longitud arbitraria o esquemas que evolucionan con frecuencia— MongoDB ofrece una alternativa natural. Spring Data MongoDB lleva la misma filosofía de Spring Data JPA al mundo de los documentos: repositorios sin implementación manual, queries derivadas del nombre del método y acceso de bajo nivel cuando lo necesitas.
+Cuando los datos no encajan bien en tablas relacionales —estructuras variables, documentos anidados, arrays de longitud arbitraria o esquemas que evolucionan con frecuencia— MongoDB ofrece una alternativa natural. Spring Data MongoDB lleva la misma filosofía de [Spring Data JPA](/2026/06/spring-data-jpa) al mundo de los documentos: repositorios sin implementación manual, queries derivadas del nombre del método y acceso de bajo nivel cuando lo necesitas.
 
 Este artículo cubre desde la configuración inicial hasta las consultas avanzadas con `MongoTemplate` y aggregation pipelines.
 

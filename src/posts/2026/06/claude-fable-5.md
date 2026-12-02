@@ -1,10 +1,10 @@
 ---
 titulo: "Claude Fable 5: el modelo más poderoso de Anthropic ya es de acceso público"
-seoTitulo: "Claude Fable 5: qué es, capacidades, benchmarks, precio y disponibilidad"
+seoTitulo: "Claude Fable 5: capacidades, benchmarks y precio"
 fecha: "2026-06-12"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Anthropic lanzó Claude Fable 5 el 9 de junio de 2026: el primer modelo de clase Mythos disponible para el público general. Supera a todos los modelos anteriores en benchmarks de ingeniería de software, visión y razonamiento científico, con nuevos clasificadores de seguridad para su lanzamiento responsable."
+descripcion: "Claude Fable 5, lanzado el 9 de junio de 2026: qué es, sus capacidades, benchmarks de código, visión y razonamiento, precio y disponibilidad."
 imagenPortada: "https://cdn.analyticsvidhya.com/wp-content/uploads/2026/06/I-Tested-Claude-Fable-5_-Can-Anthropics-Newest-AI-Deliver-on-the-Hype_.webp?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "Anthropic", "Claude", "Claude Fable 5", "LLM", "Noticias"]
 categoria: "tech"

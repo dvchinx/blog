@@ -1,10 +1,10 @@
 ---
 titulo: "Strangler Fig Pattern: migrando monolitos a microservicios sin reescribir todo"
-seoTitulo: "Strangler Fig Pattern: cómo migrar un monolito a microservicios de forma incremental y segura"
+seoTitulo: "Strangler Fig: migrar un monolito a microservicios"
 fecha: "2026-07-24"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende cómo el patrón Strangler Fig permite migrar un monolito legado a microservicios de forma gradual, sin reescrituras totales ni interrupciones del servicio, con ejemplos prácticos y estrategias de enrutamiento."
+descripcion: "Cómo el patrón Strangler Fig migra un monolito a microservicios de forma gradual, sin reescritura total ni cortes de servicio, con ejemplos."
 imagenPortada: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Microservices", "Migration", "Strangler Fig", "Best Practices"]
 categoria: "tech"
@@ -17,11 +17,11 @@ La deuda técnica acumulada en un sistema legado llega a un punto en que el equi
 
 El **Strangler Fig Pattern** propone una estrategia diferente: migrar el sistema legado de forma **incremental**, pieza por pieza, hasta que el nuevo sistema ha sustituido completamente al antiguo sin que el usuario haya notado ninguna interrupción. El nombre viene de la higuera estranguladora (*Ficus aurea*), una planta tropical que crece sobre un árbol huésped, lo envuelve lentamente durante años y eventualmente lo reemplaza cuando el árbol original muere. El nuevo sistema crece alrededor del legado hasta reemplazarlo.
 
-Martin Fowler describió este patrón en 2004, pero su relevancia ha crecido enormemente en la era de los microservicios, donde el camino más común no es construir microservicios desde cero sino extraerlos de monolitos existentes.
+Martin Fowler describió este patrón en 2004, pero su relevancia ha crecido enormemente en la era de los [microservicios](/2026/01/microservicios-spring-boot), donde el camino más común no es construir microservicios desde cero sino extraerlos de monolitos existentes.
 
 ## El problema que resuelve
 
-Imagina una aplicación de comercio electrónico construida hace ocho años como un monolito. Gestiona pedidos, inventario, usuarios, pagos y logística en un único proceso desplegable. Con el tiempo, el equipo ha crecido, el código se ha enredado y cada cambio en una parte del sistema crea efectos inesperados en otras. Desplegar un cambio pequeño requiere testear el sistema completo.
+Imagina una aplicación de comercio electrónico construida hace ocho años como un [monolito](/2026/04/arquitectura-monolitica). Gestiona pedidos, inventario, usuarios, pagos y logística en un único proceso desplegable. Con el tiempo, el equipo ha crecido, el código se ha enredado y cada cambio en una parte del sistema crea efectos inesperados en otras. Desplegar un cambio pequeño requiere testear el sistema completo.
 
 La organización quiere migrar a microservicios, pero el monolito procesa decenas de miles de pedidos al día. Apagarlo por semanas para reescribirlo no es una opción. Tampoco lo es mantener dos sistemas completos en paralelo indefinidamente.
 
@@ -45,7 +45,7 @@ La elección del primer módulo importa mucho: si la primera migración es un de
 
 ### 2. Interceptar el tráfico con una fachada
 
-Una vez elegido el módulo, se introduce una **fachada** — normalmente un API Gateway o un proxy inverso — que se sitúa delante del monolito y del nuevo servicio. En este punto, el 100 % del tráfico sigue pasando al monolito; la fachada es transparente.
+Una vez elegido el módulo, se introduce una **fachada** — normalmente un [API Gateway](/2026/06/patrones-microservicios) o un proxy inverso — que se sitúa delante del monolito y del nuevo servicio. En este punto, el 100 % del tráfico sigue pasando al monolito; la fachada es transparente.
 
 ```
   Cliente

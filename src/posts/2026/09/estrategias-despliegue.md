@@ -1,10 +1,10 @@
 ---
 titulo: "Estrategias de despliegue: Blue-Green, Canary y Rolling Releases"
-seoTitulo: "Estrategias de despliegue: Blue-Green, Canary Release y Rolling Update explicados"
+seoTitulo: "Despliegues Blue-Green, Canary y Rolling Update"
 fecha: "2026-09-09"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende las tres estrategias de despliegue más usadas en producción: Blue-Green, Canary Release y Rolling Update. Cuándo usar cada una, sus ventajas, riesgos y cómo se implementan en la práctica."
+descripcion: "Blue-Green, Canary Release y Rolling Update: cómo funciona cada estrategia de despliegue, cuándo usarla y qué ventajas y riesgos tiene."
 imagenPortada: "https://i.imgur.com/aT6bEUW.png?w=800&h=500&fit=crop"
 etiquetas: ["DevOps", "Deployment", "Blue-Green", "Canary Release", "CI/CD", "Architecture"]
 categoria: "tech"
@@ -101,7 +101,7 @@ Fase final (100% del tráfico tras validación):
 
 El proceso típico de un Canary Release:
 
-1. Desplegar la nueva versión en un subconjunto de instancias (por ejemplo, el 5% de los pods en Kubernetes).
+1. Desplegar la nueva versión en un subconjunto de instancias (por ejemplo, el 5% de los pods en [Kubernetes](/2026/10/spring-boot-kubernetes)).
 2. Monitorizar métricas clave: tasa de errores, latencia, tasa de conversión, logs de excepciones.
 3. Si las métricas son correctas, aumentar gradualmente el porcentaje: 5% → 25% → 50% → 100%.
 4. Si aparece una anomalía, retirar el canary sin afectar al resto de usuarios.

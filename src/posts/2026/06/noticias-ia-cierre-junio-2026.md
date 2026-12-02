@@ -1,10 +1,10 @@
 ---
 titulo: "IA en la recta final de junio: G7, IPOs y control de exportaciones"
-seoTitulo: "Noticias IA segunda mitad junio 2026: G7 Évian, IPO Anthropic, GPT-5.5-Cyber, Gemini Omni"
+seoTitulo: "Noticias IA fin de junio 2026: G7, IPO de Anthropic y más"
 fecha: "2026-06-26"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "La segunda mitad de junio estuvo marcada por el G7 en Évian con los CEOs de los tres grandes laboratorios de IA, las presentaciones confidenciales de S-1 de Anthropic y OpenAI ante la SEC, controles de exportación sobre Fable 5, y el lanzamiento de Gemini Omni y GPT-5.5-Cyber."
+descripcion: "Noticias de IA de fin de junio 2026: el G7 de Évian, las S-1 de Anthropic y OpenAI, controles a Fable 5, Gemini Omni y GPT-5.5-Cyber."
 imagenPortada: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Anthropic", "OpenAI", "Google", "G7"]
 categoria: "tech"
@@ -25,7 +25,7 @@ El resultado práctico del encuentro fue menos concreto: Estados Unidos bloqueó
 
 ## Controles de exportación sobre Fable 5 y Mythos 5
 
-Pocos días después del G7, el gobierno de EE. UU. impuso controles de exportación sobre los modelos **Claude Fable 5** y **Mythos 5** de Anthropic, invocando razones de seguridad nacional. Anthropic desactivó el acceso a ambos modelos para usuarios fuera de los Estados Unidos.
+Pocos días después del G7, el gobierno de EE. UU. impuso controles de exportación sobre los modelos **[Claude Fable 5](/2026/06/claude-fable-5)** y **Mythos 5** de Anthropic, invocando razones de seguridad nacional. Anthropic desactivó el acceso a ambos modelos para usuarios fuera de los Estados Unidos.
 
 La medida llega apenas dos semanas después del [lanzamiento y posterior retirada de Fable 5](/2026/06/fable-5-retirado) por razones de seguridad internas. El contexto es significativo: Fable 5 fue el primer modelo de la clase Mythos disponible para el público general, y su retirada fue anunciada como respuesta a un incidente de seguridad coordinado. Los controles de exportación añaden una capa geopolítica a lo que ya era un episodio técnicamente complejo.
 

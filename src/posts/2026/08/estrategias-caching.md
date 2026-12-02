@@ -1,10 +1,10 @@
 ---
 titulo: "Estrategias de caché: diseñar sistemas que escalan sin explotar la base de datos"
-seoTitulo: "Estrategias de caché en Java y Spring Boot: cache-aside, write-through, write-behind y stampede"
+seoTitulo: "Estrategias de caché: cache-aside, write-through y más"
 fecha: "2026-08-25"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Una guía exhaustiva sobre estrategias de caché —cache-aside, read-through, write-through, write-behind— y los problemas clásicos de invalidación, stampede y consistencia, implementados con Java y Spring Boot."
+descripcion: "Estrategias de caché en Java y Spring Boot (cache-aside, read-through, write-through y write-behind) y cómo evitar stampede e inconsistencias."
 imagenPortada: "https://i.imgur.com/pDE3lG9.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Java", "Caching", "Redis", "Architecture", "Backend", "Performance"]
 categoria: "tech"
@@ -19,7 +19,7 @@ Entender las estrategias de caché no es solo saber usar `@Cacheable` de Spring.
 
 ## Dependencias
 
-Para los ejemplos de este artículo necesitas las dependencias de Spring Data Redis y Jackson para serialización:
+Para los ejemplos de este artículo necesitas las dependencias de [Spring Data Redis](/2026/06/spring-data-redis) y Jackson para serialización:
 
 ```xml
 <dependency>
@@ -825,7 +825,7 @@ public class CacheWarmer {
 }
 ```
 
-El warming es especialmente importante en arquitecturas de microservicios donde los pods se escalan frecuentemente. Un pod que arranca con 0 entradas en caché bajo tráfico de producción puede causar degradación hasta que el hit ratio se estabilice.
+El warming es especialmente importante en arquitecturas de [microservicios](/2026/01/microservicios-spring-boot) donde los pods se escalan frecuentemente. Un pod que arranca con 0 entradas en caché bajo tráfico de producción puede causar degradación hasta que el hit ratio se estabilice.
 
 ## Caché multi-nivel: L1 en proceso, L2 en Redis
 

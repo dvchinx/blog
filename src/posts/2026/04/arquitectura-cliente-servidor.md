@@ -1,6 +1,6 @@
-﻿---
+---
 titulo: "Arquitectura Cliente-Servidor"
-seoTitulo: "Arquitectura Cliente-Servidor: conceptos clave y comunicación entre procesos"
+seoTitulo: "Arquitectura cliente-servidor: conceptos y comunicación"
 fecha: "2026-04-26"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
@@ -15,7 +15,7 @@ keywords: "arquitectura cliente-servidor, cliente servidor, sistemas distribuido
 
 La arquitectura cliente-servidor es uno de los modelos fundamentales en el desarrollo de software y redes. Desde aplicaciones web hasta sistemas empresariales, este enfoque permite organizar responsabilidades de forma clara: el cliente solicita recursos y el servidor los procesa y responde.
 
-Aunque existen arquitecturas más recientes como microservicios o serverless, el patrón cliente-servidor sigue siendo la base de la mayoría de soluciones digitales actuales.
+Aunque existen arquitecturas más recientes como [microservicios](/2026/01/microservicios-spring-boot) o serverless, el patrón cliente-servidor sigue siendo la base de la mayoría de soluciones digitales actuales.
 
 ## ¿Qué es la arquitectura cliente-servidor?
 
@@ -77,7 +77,7 @@ Este flujo se repite para cada operación relevante dentro de la aplicación.
 1. **Diseña APIs claras y versionadas** para evitar rupturas entre cliente y servidor.
 2. **Aplica seguridad por capas**: autenticación, autorización, cifrado y validación.
 3. **Usa caché estratégicamente** para reducir latencia y carga en la base de datos.
-4. **Implementa observabilidad** con logs estructurados, métricas y trazas.
+4. **Implementa [observabilidad](/2026/07/observabilidad-microservicios)** con logs estructurados, métricas y trazas.
 5. **Prepara escalado horizontal** cuando la demanda no pueda resolverse con un solo nodo.
 6. **Define límites de dominio** para evitar que el servidor se convierta en un bloque monolítico sin control.
 

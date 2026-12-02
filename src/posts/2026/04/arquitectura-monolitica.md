@@ -1,6 +1,6 @@
 ---
 titulo: "Arquitectura Monolitica"
-seoTitulo: "Arquitectura monolítica: características, ventajas y cuándo usarla"
+seoTitulo: "Arquitectura monolítica: ventajas y cuándo usarla"
 fecha: "2026-04-24"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
@@ -13,7 +13,7 @@ keywords: "arquitectura monolítica, monolito, diseño de software, escalabilida
 
 # Arquitectura Monolítica
 
-La arquitectura monolítica es uno de los enfoques más tradicionales para construir aplicaciones. Aunque en los últimos años han ganado popularidad modelos como los microservicios, el monolito sigue siendo una opción válida y muy efectiva en muchos escenarios.
+La arquitectura monolítica es uno de los enfoques más tradicionales para construir aplicaciones. Aunque en los últimos años han ganado popularidad modelos como los [microservicios](/2026/01/microservicios-spring-boot), el monolito sigue siendo una opción válida y muy efectiva en muchos escenarios.
 
 ## ¿Qué es una Arquitectura Monolítica?
 
@@ -51,7 +51,7 @@ Aunque sea una sola aplicación, conviene diseñarla con límites claros:
 1. **Modulariza por dominio**: Separa funcionalidades en módulos internos bien definidos.
 2. **Define contratos internos**: Evita accesos cruzados desordenados entre capas.
 3. **Automatiza pruebas**: Unitarias, integración y regresión para reducir riesgo en despliegues.
-4. **Observabilidad desde el inicio**: Logs estructurados, métricas y trazabilidad.
+4. **[Observabilidad](/2026/07/observabilidad-microservicios) desde el inicio**: Logs estructurados, métricas y trazabilidad.
 5. **Prepara una evolución gradual**: Diseña para poder extraer módulos a futuro si el negocio lo requiere.
 
 ## Monolito vs Microservicios
@@ -69,4 +69,4 @@ La clave está en evaluar:
 
 La arquitectura monolítica no está obsoleta. Sigue siendo una estrategia sólida para construir software con foco en simplicidad, rapidez y control operativo.
 
-Antes de fragmentar un sistema en microservicios, vale la pena construir un monolito modular y maduro. Muchas veces, esa decisión reduce costos, acelera entregas y evita complejidad innecesaria.
+Antes de fragmentar un sistema en microservicios, vale la pena construir un [monolito modular](/2026/09/spring-modulith) y maduro. Muchas veces, esa decisión reduce costos, acelera entregas y evita complejidad innecesaria.

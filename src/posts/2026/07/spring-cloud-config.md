@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Cloud Config: configuración centralizada para microservicios"
-seoTitulo: "Spring Cloud Config: guía práctica de configuración centralizada en Spring Boot"
+seoTitulo: "Spring Cloud Config: configuración centralizada"
 fecha: "2026-07-05"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a usar Spring Cloud Config Server y Config Client para gestionar la configuración de múltiples microservicios desde un repositorio Git centralizado, con soporte para perfiles, refresco en caliente y propiedades cifradas."
+descripcion: "Spring Cloud Config: centraliza en Git la configuración de tus microservicios, con perfiles, refresco en caliente y propiedades cifradas."
 imagenPortada: "https://i.imgur.com/qVzfPJp.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring Cloud", "Microservicios", "Java", "Backend", "Configuración"]
 categoria: "tech"
@@ -13,7 +13,7 @@ keywords: "Spring Cloud Config, Config Server, Config Client, configuración cen
 
 # Spring Cloud Config: configuración centralizada para microservicios
 
-Cuando tienes un solo servicio, un `application.yml` alcanza. Cuando tienes diez microservicios desplegados en tres entornos distintos, mantener la configuración sincronizada se vuelve un problema real: valores duplicados, secretos sueltos en repositorios de código, cambios que requieren redeploy y propiedades que divergen silenciosamente entre instancias.
+Cuando tienes un solo servicio, un `application.yml` alcanza. Cuando tienes diez [microservicios](/2026/01/microservicios-spring-boot) desplegados en tres entornos distintos, mantener la configuración sincronizada se vuelve un problema real: valores duplicados, secretos sueltos en repositorios de código, cambios que requieren redeploy y propiedades que divergen silenciosamente entre instancias.
 
 Spring Cloud Config resuelve ese problema con dos piezas: un **Config Server** que actúa como fuente única de verdad de la configuración, y un **Config Client** integrado en cada microservicio que consulta al servidor al arrancar. El backend por defecto es un repositorio Git, lo que da historial de cambios, revisiones y rollback sin esfuerzo extra.
 
@@ -260,7 +260,7 @@ public class OrderProperties {
 
 Por defecto, las propiedades se leen una vez al arrancar. Si cambias un valor en el repositorio Git, el servicio no lo verá hasta que reinicies.
 
-`@RefreshScope` resuelve eso: marca un bean para que se recree cuando se invoca el endpoint `/actuator/refresh`. Con Spring Boot Actuator en el classpath (que ya está si usas el starter web), el endpoint queda disponible automáticamente cuando lo expones en la configuración compartida (`management.endpoints.web.exposure.include: refresh`).
+`@RefreshScope` resuelve eso: marca un bean para que se recree cuando se invoca el endpoint `/actuator/refresh`. Con [Spring Boot Actuator](/2026/06/spring-boot-actuator) en el classpath (que ya está si usas el starter web), el endpoint queda disponible automáticamente cuando lo expones en la configuración compartida (`management.endpoints.web.exposure.include: refresh`).
 
 ```java
 @Service
@@ -288,7 +288,7 @@ El endpoint devuelve la lista de propiedades que cambiaron:
 ["pricing.discount-rate"]
 ```
 
-En un entorno con múltiples instancias del mismo servicio necesitas llamar a `/actuator/refresh` en cada instancia. Para automatizar eso en escala, Spring Cloud Bus (con Kafka o RabbitMQ como transporte) permite hacer broadcast del evento de refresco a todas las instancias con una sola llamada.
+En un entorno con múltiples instancias del mismo servicio necesitas llamar a `/actuator/refresh` en cada instancia. Para automatizar eso en escala, Spring Cloud Bus (con Kafka o [RabbitMQ](/2026/07/spring-amqp-rabbitmq) como transporte) permite hacer broadcast del evento de refresco a todas las instancias con una sola llamada.
 
 ## Propiedades cifradas
 

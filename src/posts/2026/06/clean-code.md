@@ -1,10 +1,10 @@
 ---
 titulo: "Clean Code: principios para escribir código que se entiende"
-seoTitulo: "Clean Code: principios y técnicas para escribir código limpio y mantenible"
+seoTitulo: "Clean Code: principios para escribir código limpio"
 fecha: "2026-06-23"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende los principios de Clean Code: cómo nombrar bien, escribir funciones cortas, eliminar comentarios innecesarios y estructurar el código para que sea fácil de leer y mantener."
+descripcion: "Principios de Clean Code: buenos nombres, funciones cortas, menos comentarios y una estructura que hace el código fácil de leer y mantener."
 imagenPortada: "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800&h=500&fit=crop"
 etiquetas: ["Clean Code", "Best Practices", "Architecture", "Software", "Programming"]
 categoria: "tech"

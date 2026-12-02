@@ -1,10 +1,10 @@
 ---
 titulo: "Rate limiting: estrategias para proteger tus APIs bajo carga"
-seoTitulo: "Rate Limiting en APIs: algoritmos, patrones y estrategias para controlar el tráfico"
+seoTitulo: "Rate limiting en APIs: algoritmos y estrategias"
 fecha: "2026-08-21"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es el rate limiting, cómo funcionan los algoritmos principales —token bucket, leaky bucket, fixed window y sliding window—, cuándo usar cada uno y cómo implementarlos con Redis en sistemas distribuidos."
+descripcion: "Qué es el rate limiting, cómo funcionan token bucket, leaky bucket, fixed window y sliding window, y cómo implementarlos con Redis."
 imagenPortada: "https://i.imgur.com/qhQkNY5.png?w=800&h=600&fit=crop"
 etiquetas: ["Architecture", "APIs", "Best Practices", "Reliability", "Distributed Systems"]
 categoria: "tech"

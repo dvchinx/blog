@@ -338,6 +338,16 @@ export function setCategorySeo(categoriaCode, { noindex = false } = {}) {
 
 // ─── Post page SEO ────────────────────────────────────────────────────────────
 
+// Google corta el título del resultado hacia los 60 caracteres: el nombre del
+// blog solo se añade cuando cabe, para no gastar ese espacio en la marca.
+const MAX_SEARCH_TITLE_LENGTH = 60
+
+export function buildPostTitle(metadata) {
+  const base = metadata.seoTitulo || metadata.titulo
+  const withSite = `${base} | ${SITE_NAME}`
+  return withSite.length <= MAX_SEARCH_TITLE_LENGTH ? withSite : base
+}
+
 /**
  * Pure computation of all SEO data for a post — no DOM access.
  * Shared between the client (setPostSeo) and the build-time prerender script.
@@ -345,7 +355,10 @@ export function setCategorySeo(categoriaCode, { noindex = false } = {}) {
 export function buildPostSeoData(post) {
   const { metadata, content } = post
 
-  const title = `${metadata.titulo} | ${SITE_NAME}`
+  // <title> usa seoTitulo (pensado para buscadores); las tarjetas sociales,
+  // sin ese límite de longitud, muestran el título editorial del post.
+  const title = buildPostTitle(metadata)
+  const socialTitle = metadata.titulo
   const description =
     metadata.descripcion || 'Artículo técnico de programación y tecnología.'
   const canonical = getPostUrl(metadata.path)
@@ -417,6 +430,7 @@ export function buildPostSeoData(post) {
 
   return {
     title,
+    socialTitle,
     description,
     canonical,
     image,
@@ -437,6 +451,7 @@ export function setPostSeo(post) {
   const { metadata } = post
   const {
     title,
+    socialTitle,
     description,
     canonical,
     image,
@@ -460,7 +475,7 @@ export function setPostSeo(post) {
   // Open Graph — article
   upsertMeta('meta[property="og:type"]', { property: 'og:type', content: 'article' })
   upsertMeta('meta[property="og:site_name"]', { property: 'og:site_name', content: SITE_NAME })
-  upsertMeta('meta[property="og:title"]', { property: 'og:title', content: title })
+  upsertMeta('meta[property="og:title"]', { property: 'og:title', content: socialTitle })
   upsertMeta('meta[property="og:description"]', { property: 'og:description', content: description })
   upsertMeta('meta[property="og:url"]', { property: 'og:url', content: canonical })
   upsertMeta('meta[property="og:image"]', { property: 'og:image', content: image })
@@ -492,7 +507,7 @@ export function setPostSeo(post) {
 
   // Twitter
   upsertMeta('meta[name="twitter:card"]', { name: 'twitter:card', content: 'summary_large_image' })
-  upsertMeta('meta[name="twitter:title"]', { name: 'twitter:title', content: title })
+  upsertMeta('meta[name="twitter:title"]', { name: 'twitter:title', content: socialTitle })
   upsertMeta('meta[name="twitter:description"]', { name: 'twitter:description', content: description })
   upsertMeta('meta[name="twitter:image"]', { name: 'twitter:image', content: image })
   upsertMeta('meta[name="twitter:image:alt"]', {

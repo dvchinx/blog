@@ -1,10 +1,10 @@
 ---
 titulo: "Arquitectura Hexagonal: Ports and Adapters en la práctica"
-seoTitulo: "Arquitectura Hexagonal explicada: Ports and Adapters con ejemplos en Java paso a paso"
+seoTitulo: "Arquitectura hexagonal: ports and adapters en Java"
 fecha: "2026-06-15"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es la Arquitectura Hexagonal (Ports and Adapters), por qué separa la lógica de negocio de los detalles técnicos y cómo implementarla en Java con un ejemplo concreto."
+descripcion: "Qué es la arquitectura hexagonal (Ports and Adapters), por qué separa el dominio de los detalles técnicos y cómo implementarla en Java con un ejemplo."
 imagenPortada: "https://images.unsplash.com/photo-1626285094816-39f688104ce0?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Hexagonal", "Clean Architecture", "Java", "Backend", "Best Practices"]
 categoria: "tech"
@@ -21,7 +21,7 @@ A pesar de que el nombre "hexagonal" puede sonar arbitrario, el hexágono solo r
 
 En una arquitectura tradicional por capas, la dirección de dependencias fluye de la UI hacia la base de datos: la presentación depende de la lógica de negocio, y la lógica de negocio depende de la capa de datos. Esto genera un problema conocido: si quieres probar la lógica de negocio, necesitas la base de datos. Si quieres cambiar PostgreSQL por MongoDB, tienes que tocar código de negocio.
 
-La Arquitectura Hexagonal invierte ese flujo. El dominio no depende de nada. Los detalles técnicos dependen del dominio. Esta inversión es exactamente el quinto principio SOLID (Dependency Inversion) aplicado de forma sistemática a toda la arquitectura.
+La Arquitectura Hexagonal invierte ese flujo. El dominio no depende de nada. Los detalles técnicos dependen del dominio. Esta inversión es exactamente el quinto principio [SOLID](/2026/06/principios-solid) (Dependency Inversion) aplicado de forma sistemática a toda la arquitectura.
 
 ## Las tres capas
 
@@ -37,7 +37,7 @@ La arquitectura se organiza en tres anillos concéntricos. Las dependencias solo
 
 Un **puerto** es una interfaz Java que define un contrato. Hay dos tipos:
 
-- **Puertos de entrada** (*driving ports*): definen cómo el mundo exterior puede invocar a la aplicación. Por ejemplo, la interfaz `OrdenService` con el método `crearOrden()`. El adaptador de entrada que la implementa puede ser un controlador REST, un consumer de Kafka o un job de Quartz.
+- **Puertos de entrada** (*driving ports*): definen cómo el mundo exterior puede invocar a la aplicación. Por ejemplo, la interfaz `OrdenService` con el método `crearOrden()`. El adaptador de entrada que la implementa puede ser un controlador REST, un consumer de [Kafka](/2026/06/spring-kafka) o un job de Quartz.
 
 - **Puertos de salida** (*driven ports*): definen qué necesita la aplicación del mundo exterior. Por ejemplo, la interfaz `OrdenRepository` con el método `guardar()`. El adaptador de salida que la implementa puede ser un repositorio JPA, un cliente S3 o un mock en los tests.
 
@@ -288,7 +288,7 @@ Sin base de datos. Sin Spring. Sin setup complejo. El test se ejecuta en miliseg
 
 La Arquitectura Hexagonal tiene un costo de entrada: más clases, más capas, más mappers. No es la opción correcta para todos los proyectos.
 
-Tiene sentido cuando la lógica de negocio es compleja y cambia con frecuencia, cuando el proyecto necesita ser probado exhaustivamente, cuando se anticipa un cambio de tecnología (cambiar la base de datos, agregar soporte para eventos, migrar de REST a gRPC), o cuando trabajan varios equipos en paralelo que necesitan fronteras claras.
+Tiene sentido cuando la lógica de negocio es compleja y cambia con frecuencia, cuando el proyecto necesita ser probado exhaustivamente, cuando se anticipa un cambio de tecnología (cambiar la base de datos, agregar soporte para eventos, migrar de REST a [gRPC](/2026/09/grpc-protocol-buffers)), o cuando trabajan varios equipos en paralelo que necesitan fronteras claras.
 
 En prototipos, MVPs o scripts de uso interno, el costo de la estructura formal rara vez se justifica.
 

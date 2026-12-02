@@ -1,10 +1,10 @@
 ---
 titulo: "CCPL R11 - B. Cordon Bleu"
-seoTitulo: "Solución de B. Cordon Blue (UVa 11860) | CCPL R11 | Python"
+seoTitulo: "Kattis Cordon Bleu: solución en C++ con algoritmo húngaro"
 fecha: "2026-05-20"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Ejercicio B - CCPL R11 2025"
+descripcion: "Solución de Kattis Cordon Bleu (CCPL R11) en C++: modela el reparto de botellas como una asignación mínima y resuélvela con el algoritmo húngaro."
 imagenPortada: "https://i.imgur.com/S8lf6cc.png?w=1000&h=500&fit=crop"
 etiquetas: ["CCPL", "C++", "Kattis", "Hungarian Algorithm"]
 categoria: "coding"
@@ -590,3 +590,7 @@ int main() {
 }
 ```
 </details>
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. La asignación mínima está muy cerca del flujo de costo mínimo, que se usa en [362E - Petya and Pipes](/2026/06/362e-petya-and-pipes).

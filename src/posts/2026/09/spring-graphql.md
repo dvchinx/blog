@@ -1,10 +1,10 @@
 ---
 titulo: "APIs GraphQL con Spring Boot y Spring GraphQL"
-seoTitulo: "Spring GraphQL: construir APIs GraphQL con Spring Boot — esquema, resolvers, DataLoaders y testing"
+seoTitulo: "Spring GraphQL: APIs GraphQL con Spring Boot"
 fecha: "2026-09-17"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a construir APIs GraphQL con Spring Boot y Spring GraphQL: definición de esquema SDL, anotaciones de mapeo, resolución de relaciones, el problema N+1 con DataLoaders, manejo de errores y testing."
+descripcion: "APIs GraphQL con Spring Boot y Spring GraphQL: esquema SDL, anotaciones de mapeo, el problema N+1 con DataLoaders, manejo de errores y testing."
 imagenPortada: "https://i.imgur.com/UktyzLI.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "GraphQL", "Java", "API", "Backend", "Spring GraphQL"]
 categoria: "tech"
@@ -485,7 +485,7 @@ public class GraphQLExceptionHandler extends DataFetcherExceptionResolverAdapter
 
 ### Errores de validación
 
-Para campos marcados con Bean Validation (`@Valid`, `@NotBlank`, etc.) en los inputs, Spring GraphQL los captura y transforma automáticamente en errores GraphQL cuando se configura correctamente:
+Para campos marcados con [Bean Validation](/2026/06/spring-boot-validation) (`@Valid`, `@NotBlank`, etc.) en los inputs, Spring GraphQL los captura y transforma automáticamente en errores GraphQL cuando se configura correctamente:
 
 ```java
 public record CrearLibroInput(
@@ -764,7 +764,7 @@ spring:
 
 ## Seguridad
 
-Spring Security se integra con Spring GraphQL de forma transparente. Puedes usar `@PreAuthorize` en los métodos de los controladores:
+[Spring Security](/2026/05/spring-security-jwt) se integra con Spring GraphQL de forma transparente. Puedes usar `@PreAuthorize` en los métodos de los controladores:
 
 ```java
 @Controller

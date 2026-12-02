@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Cloud Gateway: enrutamiento y filtros para microservicios"
-seoTitulo: "Spring Cloud Gateway: guía práctica de API Gateway con Spring Boot y Spring Cloud"
+seoTitulo: "Spring Cloud Gateway: API Gateway con Spring Boot"
 fecha: "2026-07-07"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a construir un API Gateway con Spring Cloud Gateway: define rutas con predicados, aplica filtros para autenticación, limitación de tasa y transformación de cabeceras, y entiende cómo integra con Eureka para enrutamiento dinámico."
+descripcion: "API Gateway con Spring Cloud Gateway: rutas con predicados, filtros de autenticación y rate limiting, y enrutamiento dinámico con Eureka."
 imagenPortada: "https://i.imgur.com/Vqxqsgy.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring Cloud", "Microservicios", "Java", "Backend", "API Gateway"]
 categoria: "tech"
@@ -13,9 +13,9 @@ keywords: "Spring Cloud Gateway, API Gateway Spring Boot, enrutamiento microserv
 
 # Spring Cloud Gateway: enrutamiento y filtros para microservicios
 
-En una arquitectura de microservicios, los clientes no deberían conocer la ubicación ni la existencia de cada servicio individual. Un API Gateway actúa como punto de entrada único: recibe todas las peticiones, las enruta al servicio correcto y puede aplicar lógica transversal —autenticación, limitación de tasa, registro— sin que cada servicio tenga que implementarla por su cuenta.
+En una arquitectura de [microservicios](/2026/01/microservicios-spring-boot), los clientes no deberían conocer la ubicación ni la existencia de cada servicio individual. Un [API Gateway](/2026/06/patrones-microservicios) actúa como punto de entrada único: recibe todas las peticiones, las enruta al servicio correcto y puede aplicar lógica transversal —autenticación, limitación de tasa, registro— sin que cada servicio tenga que implementarla por su cuenta.
 
-Spring Cloud Gateway es la solución reactiva de Spring para este rol. Está construido sobre Spring WebFlux y Reactor Netty, lo que significa que maneja las peticiones de forma no bloqueante y puede procesar miles de conexiones concurrentes con pocos hilos.
+Spring Cloud Gateway es la solución reactiva de Spring para este rol. Está construido sobre Spring [WebFlux](/2026/06/spring-webflux) y Reactor Netty, lo que significa que maneja las peticiones de forma no bloqueante y puede procesar miles de conexiones concurrentes con pocos hilos.
 
 ## Arquitectura del Gateway
 

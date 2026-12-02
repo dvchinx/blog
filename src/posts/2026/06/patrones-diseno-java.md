@@ -1,10 +1,10 @@
 ---
 titulo: "Patrones de Diseño en Java: Builder, Factory Method y Strategy"
-seoTitulo: "Patrones de Diseño en Java: Builder, Factory Method y Strategy explicados con ejemplos"
+seoTitulo: "Patrones de diseño en Java: Builder, Factory y Strategy"
 fecha: "2026-06-04"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a aplicar tres patrones de diseño esenciales en Java: Builder para construcción de objetos complejos, Factory Method para delegar la creación, y Strategy para comportamientos intercambiables."
+descripcion: "Patrones Builder, Factory Method y Strategy en Java: qué problema resuelve cada uno y cómo aplicarlos con ejemplos de código."
 imagenPortada: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=500&fit=crop"
 etiquetas: ["Java", "Patrones de Diseño", "Design Patterns", "Backend", "POO"]
 categoria: "tech"

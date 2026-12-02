@@ -1,10 +1,10 @@
 ---
 titulo: "El patrón Outbox: consistencia entre base de datos y mensajería"
-seoTitulo: "Outbox Pattern explicado: cómo resolver el problema de dual-write en microservicios"
+seoTitulo: "Outbox Pattern: cómo evitar el dual-write en microservicios"
 fecha: "2026-07-21"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "El patrón Transactional Outbox resuelve uno de los problemas más frecuentes en microservicios: garantizar que los cambios en la base de datos y los mensajes publicados al broker sean siempre consistentes, sin depender de transacciones distribuidas."
+descripcion: "El patrón Transactional Outbox mantiene consistentes los cambios en base de datos y los mensajes al broker sin usar transacciones distribuidas."
 imagenPortada: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Microservices", "Distributed Systems", "Outbox Pattern", "Best Practices"]
 categoria: "tech"
@@ -13,7 +13,7 @@ keywords: "outbox pattern, transactional outbox, dual write problem, microservic
 
 # El patrón Outbox: consistencia entre base de datos y mensajería
 
-En los sistemas de microservicios orientados a eventos existe un problema que aparece antes de lo que se espera: necesitas modificar la base de datos **y** publicar un mensaje al broker, y ambas cosas deben ocurrir juntas o no ocurrir ninguna.
+En los sistemas de [microservicios](/2026/01/microservicios-spring-boot) orientados a eventos existe un problema que aparece antes de lo que se espera: necesitas modificar la base de datos **y** publicar un mensaje al broker, y ambas cosas deben ocurrir juntas o no ocurrir ninguna.
 
 Si publicas primero al broker y luego falla la escritura en base de datos, tienes un evento publicado que no corresponde a ningún cambio real. Si escribes primero en base de datos y luego falla la publicación, tienes un cambio de estado que nadie conoce. Este problema se llama **dual-write**, y no hay forma de resolverlo con dos llamadas independientes.
 
@@ -21,7 +21,7 @@ El patrón Outbox resuelve esto sin transacciones distribuidas ni coordinación 
 
 ## El problema del dual-write en detalle
 
-Imagina un servicio de pedidos. Cuando se confirma un pedido, hay que actualizar su estado en la base de datos **y** publicar un evento `PedidoConfirmado` en Kafka para que el servicio de inventario pueda reservar los productos.
+Imagina un servicio de pedidos. Cuando se confirma un pedido, hay que actualizar su estado en la base de datos **y** publicar un evento `PedidoConfirmado` en [Kafka](/2026/06/spring-kafka) para que el servicio de inventario pueda reservar los productos.
 
 El código ingenuo se ve así:
 
@@ -302,7 +302,7 @@ El patrón Outbox es casi siempre la solución correcta cuando necesitas consist
 
 El patrón Outbox es necesario siempre que una operación de negocio deba producir tanto un cambio de estado **como** un evento observable por otros servicios, y la consistencia entre ambos sea un requisito real.
 
-Es especialmente relevante en sistemas que combinan el patrón Saga (donde la coordinación entre microservicios depende de eventos fiables), Event Sourcing (donde los eventos son la fuente de verdad) o cualquier arquitectura donde la pérdida silenciosa de un evento tenga consecuencias en el negocio.
+Es especialmente relevante en sistemas que combinan el patrón Saga (donde la coordinación entre microservicios depende de eventos fiables), [Event Sourcing](/2026/07/event-sourcing) (donde los eventos son la fuente de verdad) o cualquier arquitectura donde la pérdida silenciosa de un evento tenga consecuencias en el negocio.
 
 Por otro lado, si la publicación al broker es simplemente informativa y la pérdida ocasional de un evento es aceptable, el dual-write simple puede ser suficiente. La complejidad adicional del Outbox solo se justifica cuando la garantía de entrega importa de verdad.
 

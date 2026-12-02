@@ -1,10 +1,10 @@
 ---
 titulo: "Codeforces 263A - Beautiful Matrix"
-seoTitulo: "Codeforces 263A Beautiful Matrix — solución en C++: distancia Manhattan al centro"
+seoTitulo: "Codeforces 263A Beautiful Matrix: solución en C++"
 fecha: "2026-09-15"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 161 (Div. 2)"
+descripcion: "Solución de Codeforces 263A Beautiful Matrix en C++: la respuesta es la distancia Manhattan del 1 al centro de la matriz 5×5. Explicación y código."
 imagenPortada: "https://i.imgur.com/dJvgH6b.png?w=800&h=500&fit=crop"
 etiquetas: ["Codeforces", "Math", "Implementation"]
 categoria: "coding"
@@ -168,3 +168,7 @@ int main() {
 <br/>
 
 > Eres bienvenido a compartir tu solución en otro lenguaje de programación.
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. El centro del tablero también es la clave de [112B - Petya and Square](/2026/05/112b-petya-and-square).

@@ -1,10 +1,10 @@
 ---
 titulo: "Observabilidad en microservicios: logging, métricas y trazabilidad distribuida"
-seoTitulo: "Observabilidad en microservicios: los tres pilares para operar sistemas distribuidos"
+seoTitulo: "Observabilidad en microservicios: logs, métricas y trazas"
 fecha: "2026-07-14"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es la observabilidad, por qué es imprescindible en arquitecturas de microservicios y cómo implementar sus tres pilares —logs, métricas y trazas distribuidas— para diagnosticar y entender tu sistema en producción."
+descripcion: "Qué es la observabilidad, por qué es clave en microservicios y cómo implementar sus tres pilares: logs, métricas y trazas distribuidas."
 imagenPortada: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Microservices", "Observability", "Distributed Systems", "Best Practices"]
 categoria: "tech"
@@ -13,7 +13,7 @@ keywords: "observabilidad, microservicios, logging, métricas, trazabilidad dist
 
 # Observabilidad en microservicios: logging, métricas y trazabilidad distribuida
 
-En un monolito, cuando algo falla, el proceso de diagnóstico es relativamente directo: hay un único proceso, un único log, un único stack trace. Con microservicios, una sola operación de negocio puede cruzar diez servicios distintos, generar cientos de eventos y fallar en el octavo paso de una cadena que el equipo de turno nunca ha visto completa.
+En un [monolito](/2026/04/arquitectura-monolitica), cuando algo falla, el proceso de diagnóstico es relativamente directo: hay un único proceso, un único log, un único stack trace. Con [microservicios](/2026/01/microservicios-spring-boot), una sola operación de negocio puede cruzar diez servicios distintos, generar cientos de eventos y fallar en el octavo paso de una cadena que el equipo de turno nunca ha visto completa.
 
 La **observabilidad** es la capacidad de entender el estado interno de un sistema a partir de sus señales externas. No se trata únicamente de monitorear que los servicios estén vivos; se trata de poder responder preguntas sobre el comportamiento del sistema sin necesidad de añadir instrumentación nueva cada vez que aparece una pregunta nueva.
 
@@ -52,7 +52,7 @@ Cada campo es indexable. Puedes consultar "todos los errores del usuario `usr_98
 
 ### Correlation ID: el hilo que une los logs de múltiples servicios
 
-La técnica más importante para que los logs sean útiles en arquitecturas distribuidas es el **Correlation ID** (también llamado Trace ID o Request ID). Es un identificador único que se genera al inicio de cada operación —generalmente en el API Gateway o en el primer servicio que recibe la solicitud— y se propaga a todos los servicios involucrados en esa operación, habitualmente a través de cabeceras HTTP:
+La técnica más importante para que los logs sean útiles en arquitecturas distribuidas es el **Correlation ID** (también llamado Trace ID o Request ID). Es un identificador único que se genera al inicio de cada operación —generalmente en el [API Gateway](/2026/06/patrones-microservicios) o en el primer servicio que recibe la solicitud— y se propaga a todos los servicios involucrados en esa operación, habitualmente a través de cabeceras HTTP:
 
 ```
 X-Correlation-Id: 4bf92f3577b34da6

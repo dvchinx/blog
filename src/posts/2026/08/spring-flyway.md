@@ -1,10 +1,10 @@
 ---
 titulo: "Migraciones de base de datos con Flyway en Spring Boot"
-seoTitulo: "Flyway con Spring Boot: guía completa de migraciones de base de datos"
+seoTitulo: "Flyway con Spring Boot: migraciones de base de datos"
 fecha: "2026-08-05"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a gestionar el esquema de base de datos con Flyway en Spring Boot: convenciones de nomenclatura, migraciones repetibles, baseline para bases existentes, callbacks y estrategias para equipos y producción."
+descripcion: "Migraciones de base de datos con Flyway en Spring Boot: nomenclatura, migraciones repetibles, baseline, callbacks y estrategias para producción."
 imagenPortada: "https://i.imgur.com/DT0u7nj.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Flyway", "Base de datos", "Migraciones", "Java", "PostgreSQL"]
 categoria: "tech"

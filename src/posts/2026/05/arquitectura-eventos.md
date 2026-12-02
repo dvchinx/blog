@@ -1,6 +1,6 @@
 ---
 titulo: "Arquitectura Orientada a Eventos (EDA)"
-seoTitulo: "Arquitectura orientada a eventos (EDA): qué es, ventajas y patrones"
+seoTitulo: "Arquitectura orientada a eventos (EDA): qué es y patrones"
 fecha: "2026-05-28"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
@@ -31,7 +31,7 @@ Componentes clave:
 
 - **Productor (Publisher)**: emite eventos.
 - **Consumidor (Subscriber)**: escucha y reacciona a eventos.
-- **Event Bus / Message Broker**: canal central que gestiona el flujo de eventos (RabbitMQ, Apache Kafka, AWS SNS/SQS, etc.).
+- **Event Bus / Message Broker**: canal central que gestiona el flujo de eventos ([RabbitMQ](/2026/07/spring-amqp-rabbitmq), Apache [Kafka](/2026/06/spring-kafka), AWS SNS/SQS, etc.).
 - **Evento**: la notificación que contiene información sobre lo que sucedió.
 
 ## Flujo típico de eventos
@@ -70,7 +70,7 @@ Cada servicio reacciona de forma independiente, sin que el servicio de Pedidos c
 - **Dificultad para rastrear flujos**: el flujo no es lineal como en llamadas síncronas.
 - **Sobrecarga operacional**: requiere monitoreo, manejo de fallos y reintentitos.
 - **Testing más complejo**: probar sistemas asincronos es más desafiante.
-- **Deduplicación y idempotencia**: necesitas garantizar que procesar un evento dos veces no cause problemas.
+- **Deduplicación y [idempotencia](/2026/08/idempotencia-apis-sistemas-distribuidos)**: necesitas garantizar que procesar un evento dos veces no cause problemas.
 
 ## Cuándo conviene usar arquitectura orientada a eventos
 

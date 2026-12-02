@@ -55,7 +55,7 @@ public class UserController {
 
 ### Service Discovery
 
-Usa **Eureka** para que los servicios se encuentren entre sí:
+Usa **[Eureka](/2026/07/spring-cloud-eureka)** para que los servicios se encuentren entre sí:
 
 ```yaml
 eureka:
@@ -66,7 +66,7 @@ eureka:
 
 ### API Gateway
 
-**Spring Cloud Gateway** actúa como punto de entrada único:
+**[Spring Cloud Gateway](/2026/07/spring-cloud-gateway)** actúa como punto de entrada único:
 
 ```yaml
 spring:
@@ -86,7 +86,7 @@ Centraliza la configuración de todos los microservicios.
 ## Desafíos
 
 - **Complejidad operacional**: Más servicios = más infraestructura
-- **Comunicación entre servicios**: Necesitas patrones como Circuit Breaker
+- **Comunicación entre servicios**: Necesitas patrones como [Circuit Breaker](/2026/07/spring-circuit-breaker-resilience4j)
 - **Datos distribuidos**: Mantener consistencia es complejo
 
 ## Mejores Prácticas

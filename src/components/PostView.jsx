@@ -11,6 +11,21 @@ import { optimizeImage } from '../utils/images'
 import NewsletterForm from './NewsletterForm'
 import NotFound from './NotFound'
 
+// react-markdown pasa el nodo hast como prop `node`: no debe llegar al HTML
+function domProps(props) {
+  const rest = { ...props }
+  delete rest.node
+  return rest
+}
+
+// Solo los enlaces a otros sitios abren pestaña nueva; los internos y las
+// anclas navegan en la misma, como cualquier enlace del blog.
+function linkProps(props) {
+  const rest = domProps(props)
+  const external = /^https?:\/\//.test(rest.href || '') && !rest.href.startsWith('https://blog.jesusflorez.cloud/')
+  return external ? { ...rest, target: '_blank', rel: 'noopener noreferrer' } : rest
+}
+
 function PostView() {
   const { year, month, slug } = useParams()
   const entry = findPost(year, month, slug)
@@ -133,10 +148,11 @@ function PostView() {
           rehypePlugins={[rehypeRaw]}
           components={{
             pre: ({ children }) => <>{children}</>,
-            h1: ({...props}) => <h2 {...props} />,
-            h2: ({...props}) => <h3 {...props} />,
-            h3: ({...props}) => <h4 {...props} />,
-            code: ({inline, className, children, ...props}) => {
+            h1: (props) => <h2 {...domProps(props)} />,
+            h2: (props) => <h3 {...domProps(props)} />,
+            h3: (props) => <h4 {...domProps(props)} />,
+            code: ({inline, className, children, ...rest}) => {
+              const props = domProps(rest)
               const code = String(children).replace(/\n$/, '')
               const hasLineBreaks = code.includes('\n')
               
@@ -173,8 +189,8 @@ function PostView() {
                 </SyntaxHighlighter>
               )
             },
-            a: ({...props}) => <a target="_blank" rel="noopener noreferrer" {...props} />,
-            img: ({...props}) => <img loading="lazy" {...props} />
+            a: (props) => <a {...linkProps(props)} />,
+            img: (props) => <img loading="lazy" {...domProps(props)} />
           }}
         >
           {post.content}

@@ -1,10 +1,10 @@
 ---
 titulo: "158A - Next Round"
-seoTitulo: "Next Round (Codeforces 158A) — solución, explicación y código en Python/JS"
+seoTitulo: "Codeforces 158A Next Round: solución en Python"
 fecha: "2026-02-27"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "VK Cup 2012 Qualification Round 1"
+descripcion: "Solución de Codeforces 158A Next Round en Python: cuenta quién tiene puntuación positiva y mayor o igual a la del k-ésimo, con el código explicado."
 imagenPortada: "https://i.imgur.com/PYYiXRA.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "800 elo"]
 categoria: "coding"
@@ -95,3 +95,7 @@ print(advancers)
 <br/>
 
 >  You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. Otro problema de contar directamente sobre la entrada es [231A - Team](/2026/02/231a-team).

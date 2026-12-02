@@ -1,10 +1,10 @@
 ---
 titulo: "Codeforces 4C - Registration System"
-seoTitulo: "Codeforces 4C Registration System — solución en C++: detectar usuarios duplicados con hash map"
+seoTitulo: "Codeforces 4C Registration System: solución en C++"
 fecha: "2026-09-05"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Dificultad: 1300 Media"
+descripcion: "Solución de Codeforces 4C Registration System en C++: un hash map cuenta cada nombre y genera name1, name2… para los repetidos. Explicación y código."
 imagenPortada: "https://i.imgur.com/szwOx0d.png?w=800&h=500&fit=crop"
 etiquetas: ["Codeforces", "HashMap", "Strings", "Implementation"]
 categoria: "coding"
@@ -164,3 +164,7 @@ int main() {
 <br/>
 
 > You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. Un conjunto para comprobar qué valores aparecieron resuelve [Jolly Jumpers](/2026/08/kattis-jolly-jumpers).

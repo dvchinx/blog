@@ -1,10 +1,10 @@
 ---
 titulo: "Codeforces 1399A - Remove Smallest"
-seoTitulo: "Solución de 1399A. Remove Smallest (CodeForces) en Python — Greedy y Ordenamiento"
+seoTitulo: "Codeforces 1399A Remove Smallest: solución greedy en Python"
 fecha: "2026-07-12"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 665 (Div. 2)"
+descripcion: "Solución de Codeforces 1399A Remove Smallest en Python: ordena el arreglo y comprueba que los vecinos difieran como mucho en 1. Código explicado."
 imagenPortada: "https://images.unsplash.com/photo-1509475826633-fed577a2c71b?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "800 elo", "Greedy", "Sorting"]
 categoria: "coding"
@@ -153,3 +153,7 @@ for _ in range(t):
 <br/>
 
 > You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. Ordenamiento y greedy vuelven a combinarse, con dos punteros, en [489B - BerSU Ball](/2026/06/489b-bersu-ball).

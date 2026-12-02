@@ -96,11 +96,11 @@ function applyHead(html, seo) {
   out = setTagContent(out, 'name="description"', seo.description)
   if (seo.keywords) out = setTagContent(out, 'name="keywords"', seo.keywords)
   out = setTagContent(out, 'property="og:type"', seo.ogType || 'website')
-  out = setTagContent(out, 'property="og:title"', seo.title)
+  out = setTagContent(out, 'property="og:title"', seo.socialTitle || seo.title)
   out = setTagContent(out, 'property="og:description"', seo.description)
   out = setTagContent(out, 'property="og:url"', seo.canonical)
   out = setTagContent(out, 'property="og:image"', seo.image || DEFAULT_OG_IMAGE)
-  out = setTagContent(out, 'name="twitter:title"', seo.title)
+  out = setTagContent(out, 'name="twitter:title"', seo.socialTitle || seo.title)
   out = setTagContent(out, 'name="twitter:description"', seo.description)
   out = setTagContent(out, 'name="twitter:image"', seo.image || DEFAULT_OG_IMAGE)
 
@@ -152,12 +152,27 @@ function writePage(routePath, html) {
 
 // ─── Markdown → static article HTML (mirrors PostView's renderer) ───────────
 
+// react-markdown pasa el nodo hast como prop `node`: no debe llegar al HTML
+function domProps(props) {
+  const rest = { ...props }
+  delete rest.node
+  return rest
+}
+
+// Solo los enlaces a otros sitios abren pestaña nueva; los internos y las
+// anclas navegan en la misma, como cualquier enlace del blog.
+function linkProps(props) {
+  const rest = domProps(props)
+  const external = /^https?:\/\//.test(rest.href || '') && !rest.href.startsWith('https://blog.jesusflorez.cloud/')
+  return external ? { ...rest, target: '_blank', rel: 'noopener noreferrer' } : rest
+}
+
 function renderArticleHtml(markdown) {
   const components = {
     pre: (props) => e(React.Fragment, null, props.children),
-    h1: (props) => e('h2', props),
-    h2: (props) => e('h3', props),
-    h3: (props) => e('h4', props),
+    h1: (props) => e('h2', domProps(props)),
+    h2: (props) => e('h3', domProps(props)),
+    h3: (props) => e('h4', domProps(props)),
     code: ({ inline, className, children }) => {
       const code = String(children).replace(/\n$/, '')
       const hasLineBreaks = code.includes('\n')
@@ -171,8 +186,8 @@ function renderArticleHtml(markdown) {
         code
       )
     },
-    a: (props) => e('a', { ...props, target: '_blank', rel: 'noopener noreferrer' }),
-    img: (props) => e('img', { ...props, loading: 'lazy' })
+    a: (props) => e('a', linkProps(props)),
+    img: (props) => e('img', { ...domProps(props), loading: 'lazy' })
   }
 
   return renderToStaticMarkup(
@@ -432,6 +447,7 @@ function buildPostPage(post) {
 
   const seo = {
     title: seoData.title,
+    socialTitle: seoData.socialTitle,
     description: seoData.description,
     canonical: seoData.canonical,
     image: seoData.image,

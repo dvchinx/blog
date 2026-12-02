@@ -1,10 +1,10 @@
 ---
 titulo: "Virtual Threads en Spring Boot: concurrencia sin el coste de los hilos de plataforma"
-seoTitulo: "Virtual Threads en Spring Boot 3.2+ — concurrencia con Project Loom, configuración y trampas comunes"
+seoTitulo: "Virtual Threads en Spring Boot 3.2+: guía y trampas"
 fecha: "2026-09-24"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Cómo activar y aprovechar los Virtual Threads de Java 21 (Project Loom) en Spring Boot 3.2+: configuración, impacto en Tomcat y en pools JDBC, el problema del pinning con synchronized, y cuándo NO usarlos."
+descripcion: "Virtual Threads de Java 21 en Spring Boot 3.2+: cómo activarlos, su impacto en Tomcat y JDBC, el pinning con synchronized y cuándo no usarlos."
 imagenPortada: "https://i.imgur.com/pNfhKCT.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Java 21", "Virtual Threads", "Project Loom", "Concurrencia", "Backend"]
 categoria: "tech"
@@ -13,7 +13,7 @@ keywords: "virtual threads spring boot, project loom spring, spring boot virtual
 
 # Virtual Threads en Spring Boot: concurrencia sin el coste de los hilos de plataforma
 
-Durante años, el techo de la concurrencia en aplicaciones Spring basadas en el modelo "thread-per-request" fue el propio sistema operativo. Cada hilo de plataforma reserva megas de stack, y el planificador del SO empieza a sufrir mucho antes de llegar a los miles de hilos concurrentes. La respuesta habitual fue programación reactiva con WebFlux: más rendimiento bajo carga, a cambio de un modelo de programación más difícil de escribir, depurar y razonar.
+Durante años, el techo de la concurrencia en aplicaciones Spring basadas en el modelo "thread-per-request" fue el propio sistema operativo. Cada hilo de plataforma reserva megas de stack, y el planificador del SO empieza a sufrir mucho antes de llegar a los miles de hilos concurrentes. La respuesta habitual fue programación reactiva con [WebFlux](/2026/06/spring-webflux): más rendimiento bajo carga, a cambio de un modelo de programación más difícil de escribir, depurar y razonar.
 
 Los **Virtual Threads**, introducidos como característica estable en Java 21 bajo Project Loom, cambian esa ecuación. Son hilos gestionados por la JVM, no por el sistema operativo: extremadamente ligeros (se pueden crear millones), y que se "desmontan" del hilo de plataforma subyacente (el *carrier thread*) cada vez que bloquean en una operación de I/O, liberándolo para atender otra tarea. El resultado es que el código bloqueante de siempre —el que ya sabes escribir— puede escalar como si fuera reactivo, sin serlo.
 
@@ -32,7 +32,7 @@ Spring Boot 3.2 integró soporte de primera clase para Virtual Threads. Este art
 
 ## Activarlos: una sola propiedad
 
-Spring Boot expone un único flag que activa Virtual Threads en todos los puntos donde el framework gestiona hilos por ti: el conector de Tomcat (o Jetty/Undertow), el `TaskExecutor` por defecto, `@Async`, y los listeners de `@Scheduled` y de mensajería (Kafka, RabbitMQ).
+Spring Boot expone un único flag que activa Virtual Threads en todos los puntos donde el framework gestiona hilos por ti: el conector de Tomcat (o Jetty/Undertow), el `TaskExecutor` por defecto, `@Async`, y los listeners de `@Scheduled` y de mensajería ([Kafka](/2026/06/spring-kafka), [RabbitMQ](/2026/07/spring-amqp-rabbitmq)).
 
 ```yaml
 # application.yml

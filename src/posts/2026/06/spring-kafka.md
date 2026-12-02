@@ -1,6 +1,6 @@
 ---
 titulo: "Spring Boot con Apache Kafka: mensajería orientada a eventos"
-seoTitulo: "Spring Boot con Apache Kafka: guía práctica de mensajería y event streaming"
+seoTitulo: "Apache Kafka con Spring Boot: guía práctica"
 fecha: "2026-06-24"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
@@ -13,7 +13,7 @@ keywords: "Spring Boot Kafka, Apache Kafka Java, spring-kafka, productor Kafka S
 
 # Spring Boot con Apache Kafka: mensajería orientada a eventos
 
-Las arquitecturas modernas de microservicios necesitan una forma fiable de que los servicios se comuniquen sin acoplarse directamente entre sí. Apache Kafka se ha convertido en el estándar de facto para ese problema: un broker de mensajería distribuido, de alto rendimiento y con persistencia duradera que actúa como columna vertebral del flujo de eventos entre servicios.
+Las arquitecturas modernas de [microservicios](/2026/01/microservicios-spring-boot) necesitan una forma fiable de que los servicios se comuniquen sin acoplarse directamente entre sí. Apache Kafka se ha convertido en el estándar de facto para ese problema: un broker de mensajería distribuido, de alto rendimiento y con persistencia duradera que actúa como columna vertebral del flujo de eventos entre servicios.
 
 Spring Boot tiene soporte de primera clase para Kafka a través del módulo **spring-kafka**, que envuelve el cliente Java oficial de Kafka en abstracciones idiomáticas de Spring: configuración basada en propiedades, plantillas para producir mensajes y anotaciones para consumirlos.
 
@@ -376,7 +376,7 @@ class OrderEventConsumerTest {
 
 `@EmbeddedKafka` arranca un broker Kafka en memoria durante el test. La propiedad `${spring.embedded.kafka.brokers}` se resuelve automáticamente a la dirección del broker embebido.
 
-Para tests unitarios del productor o del consumidor aislados, puedes usar mocks estándar de Mockito sin necesidad de Kafka.
+Para tests unitarios del productor o del consumidor aislados, puedes usar mocks estándar de [Mockito](/2026/06/testing-spring-boot) sin necesidad de Kafka.
 
 ## Monitoreo
 
@@ -404,6 +404,6 @@ El **consumer lag** es la métrica más importante para la salud de un sistema b
 
 ## Conclusión
 
-Spring Boot hace que integrar Kafka sea sorprendentemente sencillo: unas pocas propiedades, `KafkaTemplate` para producir y `@KafkaListener` para consumir. La complejidad real está en el diseño de los eventos, el manejo de errores y la gestión de la idempotencia, que son desafíos propios de la arquitectura orientada a eventos independientemente del framework.
+Spring Boot hace que integrar Kafka sea sorprendentemente sencillo: unas pocas propiedades, `KafkaTemplate` para producir y `@KafkaListener` para consumir. La complejidad real está en el diseño de los eventos, el manejo de errores y la gestión de la [idempotencia](/2026/08/idempotencia-apis-sistemas-distribuidos), que son desafíos propios de la arquitectura orientada a eventos independientemente del framework.
 
 Kafka brilla en escenarios donde necesitas desacoplamiento entre servicios, procesamiento asíncrono de alta volumetría o un log de eventos durable que múltiples consumidores puedan leer de forma independiente. Para comunicación síncrona punto a punto entre microservicios, un cliente REST sigue siendo la opción más simple y directa.

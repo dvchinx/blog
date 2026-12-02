@@ -1,6 +1,6 @@
 ---
 titulo: "Tipos Primitivos vs Wrappers: Diferencias Clave"
-seoTitulo: "Tipos primitivos vs wrappers en Java: diferencias y buenas prácticas"
+seoTitulo: "Tipos primitivos vs wrappers en Java: diferencias"
 fecha: "2026-03-08"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

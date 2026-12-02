@@ -1,10 +1,10 @@
 ---
 titulo: "Codeforces 1352B - Same Parity Summands"
-seoTitulo: "Solución de 1352B. Same Parity Summands (CodeForces) en Python"
+seoTitulo: "Codeforces 1352B Same Parity Summands: solución en Python"
 fecha: "2026-06-16"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 643 (Div. 2)"
+descripcion: "Solución de Codeforces 1352B Same Parity Summands en Python: prueba con k impares o k pares y completa la suma con unos o doses. Explicación y código."
 imagenPortada: "https://i.imgur.com/WGyd0Cl.png?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "1200 elo", "Matemáticas", "Greedy"]
 categoria: "coding"
@@ -166,3 +166,7 @@ for _ in range(t):
         print("NO")
 ```
 </details>
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. La paridad también decide [4A - Watermelon](/2026/02/4a-watermelon), uno de los problemas más clásicos de Codeforces.

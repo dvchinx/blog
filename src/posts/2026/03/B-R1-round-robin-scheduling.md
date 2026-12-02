@@ -4,7 +4,7 @@ seoTitulo: "Round Robin Scheduling — solución, explicación y algoritmos"
 fecha: "2026-03-06"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Ejercicio B - CCPL R1 2026"
+descripcion: "Solución de Round Robin Scheduling (CCPL R1) en Python: ordena las tareas por tiempo y calcula cuándo termina cada una sin simular segundo a segundo."
 imagenPortada: "https://i.imgur.com/xrcKuDA.png?w=800&h=500&fit=crop"
 etiquetas: ["CCPL"]
 categoria: "coding"
@@ -116,3 +116,7 @@ for time in completion_time:
 <br/>
 
 >  You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. Ordenar antes de procesar también es la clave de [1399A - Remove Smallest](/2026/07/1399a-remove-smallest).

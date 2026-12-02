@@ -1,10 +1,10 @@
 ---
 titulo: "Los doce factores de una aplicación cloud-native"
-seoTitulo: "Los 12 factores (12-Factor App): guía para aplicaciones cloud-native modernas"
+seoTitulo: "12-Factor App: guía para aplicaciones cloud-native"
 fecha: "2026-07-09"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Entiende la metodología 12-Factor App: doce principios para construir aplicaciones modernas escalables, portátiles y fáciles de mantener en cualquier entorno cloud."
+descripcion: "La metodología 12-Factor App: doce principios para construir aplicaciones cloud-native escalables, portables y fáciles de mantener."
 imagenPortada: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Cloud", "Best Practices", "DevOps", "12-Factor"]
 categoria: "tech"
@@ -131,7 +131,7 @@ spring:
 
 La metodología original identifica tres tipos de brecha entre desarrollo y producción: la brecha de tiempo (el código tarda semanas en llegar a producción), la brecha de personal (los developers no participan en el despliegue) y la **brecha de herramientas** (el developer usa SQLite en local y PostgreSQL en producción).
 
-La brecha de herramientas es la más peligrosa porque introduce comportamientos distintos que solo aparecen en producción. La solución es usar las mismas tecnologías en todos los entornos, y Docker lo hace trivial: puedes correr PostgreSQL, Redis y Kafka localmente con un `docker-compose.yml` en segundos.
+La brecha de herramientas es la más peligrosa porque introduce comportamientos distintos que solo aparecen en producción. La solución es usar las mismas tecnologías en todos los entornos, y Docker lo hace trivial: puedes correr PostgreSQL, Redis y [Kafka](/2026/06/spring-kafka) localmente con un `docker-compose.yml` en segundos.
 
 ```yaml
 # docker-compose.yml para desarrollo
@@ -149,7 +149,7 @@ services:
 
 La aplicación no debe preocuparse por el enrutamiento ni el almacenamiento de sus logs. Su única responsabilidad es **escribir eventos en stdout**, sin buffers, como un flujo continuo ordenado cronológicamente.
 
-El entorno de ejecución es quien se encarga de capturar ese flujo y enviarlo donde corresponda: un archivo, un sistema de aggregation de logs como Elasticsearch, o una herramienta de observabilidad como Datadog. La aplicación no sabe ni le importa a dónde van sus logs.
+El entorno de ejecución es quien se encarga de capturar ese flujo y enviarlo donde corresponda: un archivo, un sistema de aggregation de logs como Elasticsearch, o una herramienta de [observabilidad](/2026/07/observabilidad-microservicios) como Datadog. La aplicación no sabe ni le importa a dónde van sus logs.
 
 Esta separación de responsabilidades permite cambiar de herramienta de logs sin tocar el código y facilita la correlación de eventos entre múltiples instancias de la misma aplicación.
 
@@ -170,7 +170,7 @@ No deben ser scripts sueltos que dependen de herramientas locales ni procesos qu
 docker run --env-file .env.production my-app:v1.5.2 java -jar app.jar migrate
 ```
 
-En el ecosistema Spring Boot, Flyway y Liquibase integran las migraciones directamente en el arranque de la aplicación, garantizando que siempre se ejecutan antes de que la aplicación atienda solicitudes.
+En el ecosistema Spring Boot, [Flyway](/2026/08/spring-flyway) y Liquibase integran las migraciones directamente en el arranque de la aplicación, garantizando que siempre se ejecutan antes de que la aplicación atienda solicitudes.
 
 ## Los doce factores como sistema
 

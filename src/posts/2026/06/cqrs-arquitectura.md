@@ -1,10 +1,10 @@
 ---
 titulo: "CQRS: separar lecturas y escrituras para escalar mejor"
-seoTitulo: "CQRS explicado: qué es Command Query Responsibility Segregation y cuándo usarlo"
+seoTitulo: "CQRS explicado: qué es y cuándo usarlo"
 fecha: "2026-06-27"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es CQRS, cómo separa las operaciones de lectura y escritura en un sistema, cuándo tiene sentido aplicarlo y qué ventajas ofrece frente a un modelo CRUD tradicional."
+descripcion: "Qué es CQRS, cómo separa lecturas y escrituras, cuándo conviene aplicarlo y qué ventajas tiene frente a un modelo CRUD tradicional."
 imagenPortada: "https://i.imgur.com/G4VvzdP.png?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "CQRS", "Best Practices", "Software", "Design Patterns"]
 categoria: "tech"
@@ -65,7 +65,7 @@ Esta sincronización puede ser síncrona (en la misma transacción, si lectura y
 
 ## CQRS con Event Sourcing
 
-CQRS se menciona frecuentemente junto con Event Sourcing, pero son patrones independientes que se complementan bien.
+CQRS se menciona frecuentemente junto con [Event Sourcing](/2026/07/event-sourcing), pero son patrones independientes que se complementan bien.
 
 **Event Sourcing** propone almacenar no el estado actual del sistema, sino la secuencia completa de eventos que lo produjeron. En lugar de guardar `pedido.estado = "cancelado"`, se guarda el evento `PedidoCancelado` con su timestamp y sus datos. El estado actual se reconstruye reproduciendo todos los eventos.
 
@@ -94,7 +94,7 @@ No tiene sentido cuando:
 
 CQRS funciona bien junto con varios patrones que ya existen en sistemas bien diseñados:
 
-- **Arquitectura hexagonal**: el lado de comandos y el de consultas son puertos distintos con adaptadores propios.
+- **[Arquitectura hexagonal](/2026/06/arquitectura-hexagonal)**: el lado de comandos y el de consultas son puertos distintos con adaptadores propios.
 - **Eventos de dominio**: son el mecanismo natural para propagar cambios del lado de escritura al de lectura.
 - **Repository pattern**: el repositorio del lado de escritura maneja el ciclo de vida de los agregados; el del lado de lectura devuelve proyecciones planas.
 - **Mediator pattern**: frameworks como MediatR (en .NET) o herramientas equivalentes en otros ecosistemas registran los manejadores de comandos y consultas y enrutan las peticiones al handler correspondiente.

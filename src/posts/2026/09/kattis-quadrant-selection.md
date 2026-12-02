@@ -1,10 +1,10 @@
 ---
 titulo: "Kattis - Quadrant Selection"
-seoTitulo: "Kattis Quadrant Selection — solución en C++: determinar el cuadrante de un punto"
+seoTitulo: "Kattis Quadrant Selection: solución en C++ explicada"
 fecha: "2026-09-12"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Dificultad: 1.1 Fácil"
+descripcion: "Solución de Kattis Quadrant Selection en C++: el cuadrante de un punto según el signo de x e y, con indexado por booleanos. Código explicado."
 imagenPortada: "https://i.imgur.com/qVt4pWP.png?w=800&h=500&fit=crop"
 etiquetas: ["Kattis", "Math", "Geometry", "Conditionals"]
 categoria: "coding"
@@ -157,3 +157,7 @@ int main() {
 <br/>
 
 > You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. Una tabla de consulta en lugar de condicionales es también la idea de [Bela](/2026/08/kattis-bela).

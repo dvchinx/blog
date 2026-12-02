@@ -1,10 +1,10 @@
 ---
 titulo: "IA en el cierre de agosto: Anthropic gana dinero, Luna gratis, Gemini llega a mil millones y xAI no para"
-seoTitulo: "Noticias IA cierre agosto 2026: Anthropic primer beneficio Q2, GPT-5.6 Luna gratis, Gemini 1B usuarios, Grok 4.6, EU AI Act"
+seoTitulo: "Noticias IA fin de agosto 2026: Anthropic, GPT-5.6 y Gemini"
 fecha: "2026-08-27"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "La segunda mitad de agosto cierra con Anthropic reportando su primer beneficio operativo de $559M con $10.9B de ingresos en Q2, GPT-5.6 Luna convirtiéndose en el modelo gratuito predeterminado de ChatGPT tras un corte del 80% de precios, Gemini cruzando los 1.000 millones de usuarios activos mensuales y lanzando Gemini 3.7 Flash, Grok 4.6 empatando con Sol en el índice de inteligencia de Artificial Analysis, DeepSeek subiendo precios un 93%, y la Unión Europea comenzando a aplicar el Reglamento de IA el 2 de agosto."
+descripcion: "Noticias de IA de fin de agosto 2026: primer beneficio de Anthropic, GPT-5.6 Luna gratis en ChatGPT, Gemini con 1.000M de usuarios y Grok 4.6."
 imagenPortada: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Anthropic", "OpenAI", "Google", "xAI", "DeepSeek", "Regulación IA"]
 categoria: "tech"
@@ -43,7 +43,7 @@ El lanzamiento llega después de que Gemini 3.5 Pro —el flagship esperado— s
 
 ## Grok 4.6: empate con Sol en el índice de inteligencia, 500K de contexto y la trampa del precio
 
-El 12 de agosto xAI lanzó **Grok 4.6**, la primera iteración del ciclo de actualización rápida que Elon Musk anunció al presentar Grok 4.5. El modelo alcanza un **índice de inteligencia de 61 en Artificial Analysis** —empatado con GPT-5.6 Sol Max y un punto por debajo de Claude Fable 5 Max (62)— con un precio base de **$2/$6/M**, la misma tarifa que Grok 4.5. La ventana de contexto se expande a **500.000 tokens**, y en CursorBench v3.2 el modelo logra el 69,9%, frente al 66,7% de Grok 4.5.
+El 12 de agosto xAI lanzó **Grok 4.6**, la primera iteración del ciclo de actualización rápida que Elon Musk anunció al presentar Grok 4.5. El modelo alcanza un **índice de inteligencia de 61 en Artificial Analysis** —empatado con GPT-5.6 Sol Max y un punto por debajo de [Claude Fable 5](/2026/06/claude-fable-5) Max (62)— con un precio base de **$2/$6/M**, la misma tarifa que Grok 4.5. La ventana de contexto se expande a **500.000 tokens**, y en CursorBench v3.2 el modelo logra el 69,9%, frente al 66,7% de Grok 4.5.
 
 El detalle que más importa en producción es la estructura de precios: los $2/M se aplican únicamente a peticiones con un prompt de **menos de 200.000 tokens**. Por encima de ese umbral, la tarifa se dobla a $4/$12/M —y se aplica a todos los tokens de la petición, no solo a los que exceden el límite—. Una petición de 201.000 tokens se factura al doble de tarifa en su totalidad. Para equipos que quieran aprovechar el contexto extendido, la tarifa de entrada en caché ($0,50/M) es donde está el ahorro real; gestionar el contexto con caché agresiva mantiene las ventajas de precio incluso en conversaciones largas.
 

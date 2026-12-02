@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Cache Abstraction: caché declarativa en Spring Boot"
-seoTitulo: "Spring Cache en Spring Boot: @Cacheable, @CachePut, @CacheEvict con Redis y EhCache"
+seoTitulo: "Spring Cache: @Cacheable, @CacheEvict y Redis"
 fecha: "2026-06-09"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a usar la abstracción de caché de Spring Boot: almacena resultados con @Cacheable, actualiza entradas con @CachePut, invalida con @CacheEvict e integra Redis o EhCache como proveedor."
+descripcion: "Caché en Spring Boot con @Cacheable, @CachePut y @CacheEvict: cómo funciona la abstracción y cómo usar Redis o EhCache como proveedor."
 imagenPortada: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Java", "Cache", "Redis", "EhCache", "Backend", "Performance"]
 categoria: "tech"
@@ -382,7 +382,7 @@ public Product findById(Long id) { ... }
 
 ## Monitoreo con Spring Boot Actuator
 
-Si tienes Spring Boot Actuator en el proyecto, el endpoint `/actuator/caches` expone las cachés configuradas y permite limpiarlas:
+Si tienes [Spring Boot Actuator](/2026/06/spring-boot-actuator) en el proyecto, el endpoint `/actuator/caches` expone las cachés configuradas y permite limpiarlas:
 
 ```bash
 # Listar todos los cachés

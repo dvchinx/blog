@@ -1,10 +1,10 @@
 ---
 titulo: "Kattis - Reversed Binary Numbers"
-seoTitulo: "Kattis Reversed Binary Numbers — solución en Python: invertir representación binaria"
+seoTitulo: "Kattis Reversed Binary Numbers: solución en Python"
 fecha: "2026-08-09"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Dificultad: 2.0 Fácil"
+descripcion: "Solución de Kattis Reversed Binary Numbers en Python: invierte la representación binaria de n y conviértela a decimal con int(s, 2)."
 imagenPortada: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=800&h=500&fit=crop"
 etiquetas: ["Kattis", "Math", "Strings", "Binary"]
 categoria: "coding"
@@ -114,3 +114,7 @@ print(int(reversed_str, 2))
 <br/>
 
 > You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. Otro problema sobre cómo se escribe un número es [1352A - Sum of Round Numbers](/2026/07/1352a-sum-of-round-numbers).

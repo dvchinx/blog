@@ -1,10 +1,10 @@
 ---
 titulo: "gRPC y Protocol Buffers: comunicación eficiente entre microservicios"
-seoTitulo: "gRPC y Protocol Buffers: qué son, cómo funcionan y cuándo usarlos en microservicios"
+seoTitulo: "gRPC y Protocol Buffers: qué son y cuándo usarlos"
 fecha: "2026-09-19"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es gRPC, cómo funcionan los Protocol Buffers, los cuatro tipos de streaming que ofrece, y cuándo tiene sentido usarlo en lugar de REST en arquitecturas de microservicios."
+descripcion: "Qué es gRPC, cómo funcionan los Protocol Buffers, sus cuatro tipos de streaming y cuándo conviene usarlo en lugar de REST en microservicios."
 imagenPortada: "https://i.imgur.com/0gGKtzp.png?w=800&h=500&fit=crop"
 etiquetas: ["gRPC", "Protocol Buffers", "Microservices", "APIs", "Architecture", "Backend"]
 categoria: "tech"
@@ -13,7 +13,7 @@ keywords: "gRPC, protocol buffers, protobuf, microservicios, gRPC vs REST, strea
 
 # gRPC y Protocol Buffers: comunicación eficiente entre microservicios
 
-Cuando se diseña una arquitectura de microservicios, una de las primeras decisiones que hay que tomar es cómo se van a comunicar los servicios entre sí. REST sobre HTTP/JSON es la respuesta habitual, y tiene sentido: es ubicuo, legible, fácil de depurar con cualquier cliente HTTP y prácticamente universal. Sin embargo, REST tiene costes que en sistemas de alta escala o en comunicación interna entre servicios pueden volverse relevantes: la serialización y deserialización de JSON es costosa en CPU, los mensajes son verbosos y HTTP/1.1 no fue diseñado para el modelo de comunicación bidireccional y de alta frecuencia que muchos sistemas modernos necesitan.
+Cuando se diseña una arquitectura de [microservicios](/2026/01/microservicios-spring-boot), una de las primeras decisiones que hay que tomar es cómo se van a comunicar los servicios entre sí. REST sobre HTTP/JSON es la respuesta habitual, y tiene sentido: es ubicuo, legible, fácil de depurar con cualquier cliente HTTP y prácticamente universal. Sin embargo, REST tiene costes que en sistemas de alta escala o en comunicación interna entre servicios pueden volverse relevantes: la serialización y deserialización de JSON es costosa en CPU, los mensajes son verbosos y HTTP/1.1 no fue diseñado para el modelo de comunicación bidireccional y de alta frecuencia que muchos sistemas modernos necesitan.
 
 **gRPC** es el framework de Remote Procedure Call (RPC) de Google, publicado como open source en 2016. Resuelve exactamente esos problemas: usa HTTP/2 como transporte, **Protocol Buffers** como formato de serialización binaria, y genera código cliente y servidor en múltiples lenguajes a partir de una única definición de interfaz. El resultado es una comunicación entre servicios más rápida, más compacta y fuertemente tipada.
 
@@ -230,9 +230,9 @@ La generación de código a partir del `.proto` es una ventaja para equipos gran
 
 **REST sigue siendo la mejor opción** para APIs públicas expuestas a clientes externos: navegadores, aplicaciones móviles o terceros que no controlas. La razón es pragmática: cualquier herramienta puede consumir una API REST con HTTP y JSON. gRPC requiere que el cliente entienda el protocolo y tenga acceso al archivo `.proto` o al registro de esquemas. Aunque gRPC-Web extiende gRPC parcialmente a navegadores, sigue siendo más complejo que REST para ese caso de uso.
 
-REST también gana en depuración y observabilidad básica: cualquier herramienta —curl, Postman, un navegador— puede inspeccionar mensajes JSON. Los mensajes Protobuf binarios requieren herramientas específicas como `grpc_cli` o Postman con soporte gRPC para leerlos.
+REST también gana en depuración y [observabilidad](/2026/07/observabilidad-microservicios) básica: cualquier herramienta —curl, Postman, un navegador— puede inspeccionar mensajes JSON. Los mensajes Protobuf binarios requieren herramientas específicas como `grpc_cli` o Postman con soporte gRPC para leerlos.
 
-En la práctica, muchas arquitecturas usan ambos: REST en el edge (la frontera con clientes externos y el API Gateway) y gRPC para la comunicación interna entre microservicios.
+En la práctica, muchas arquitecturas usan ambos: REST en el edge (la frontera con clientes externos y el [API Gateway](/2026/06/patrones-microservicios)) y gRPC para la comunicación interna entre microservicios.
 
 ![Clientes externos hablando REST/HTTP/JSON con el API Gateway, que a su vez se comunica por gRPC con los servicios internos de Pedidos, Catálogo e Inventario](/diagrams/2026/09/grpc-protocol-buffers/Clientes%20usando%20REST%20HTTP%20JSON%20por%20gRPC.png)
 

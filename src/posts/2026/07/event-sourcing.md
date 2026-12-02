@@ -1,10 +1,10 @@
 ---
 titulo: "Event Sourcing: guardar eventos en lugar de estado"
-seoTitulo: "Event Sourcing explicado: qué es, cómo funciona, ventajas y cuándo usarlo"
+seoTitulo: "Event Sourcing: qué es, cómo funciona y cuándo usarlo"
 fecha: "2026-07-03"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es Event Sourcing, por qué almacenar el historial de eventos en lugar del estado actual simplifica la auditoría y el debugging, y cómo se complementa con CQRS para construir sistemas más trazables y resilientes."
+descripcion: "Qué es Event Sourcing, por qué guardar eventos en lugar del estado facilita la auditoría y el debugging, y cómo se combina con CQRS."
 imagenPortada: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "Event Sourcing", "CQRS", "Best Practices", "Software"]
 categoria: "tech"
@@ -225,7 +225,7 @@ Los snapshots se crean típicamente en background de forma periódica o cuando e
 
 ## Event Sourcing y CQRS: la combinación natural
 
-Event Sourcing y CQRS se complementan de forma muy directa. El Event Store es la fuente de verdad para los comandos (escrituras). Las proyecciones son vistas materializadas construidas a partir de los eventos, optimizadas para las consultas (lecturas).
+Event Sourcing y [CQRS](/2026/06/cqrs-arquitectura) se complementan de forma muy directa. El Event Store es la fuente de verdad para los comandos (escrituras). Las proyecciones son vistas materializadas construidas a partir de los eventos, optimizadas para las consultas (lecturas).
 
 Cuando se persiste un nuevo evento en el Event Store, un proceso asíncrono lo consume y actualiza las proyecciones relevantes:
 
@@ -295,4 +295,4 @@ Por otro lado, si el sistema es un CRUD relativamente simple donde el historial 
 
 Lo más poderoso de Event Sourcing no es técnico: es que convierte el historial del sistema en un activo. Los datos de eventos pueden alimentar modelos de análisis, detectar patrones de comportamiento, generar auditorías automáticas y responder preguntas que todavía no se han hecho. Con un sistema CRUD tradicional, cuando necesitas el historial y no lo guardaste, ya es demasiado tarde.
 
-La combinación de Event Sourcing con CQRS y DDD, conceptos que ya hemos visto en el blog, forma una base sólida para sistemas que necesitan ser trazables, escalables y evolucionables a medida que el negocio crece.
+La combinación de Event Sourcing con CQRS y [DDD](/2026/06/domain-driven-design), conceptos que ya hemos visto en el blog, forma una base sólida para sistemas que necesitan ser trazables, escalables y evolucionables a medida que el negocio crece.

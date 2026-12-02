@@ -1,10 +1,10 @@
 ---
 titulo: "Domain-Driven Design: modelar el software desde el negocio"
-seoTitulo: "Domain-Driven Design (DDD): conceptos clave, bounded contexts y entidades explicados"
+seoTitulo: "Domain-Driven Design (DDD): conceptos clave explicados"
 fecha: "2026-06-29"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende qué es Domain-Driven Design, por qué pone el negocio en el centro del diseño y cómo sus conceptos clave — entidades, agregados, repositorios y bounded contexts — se traducen en código más expresivo y mantenible."
+descripcion: "Qué es Domain-Driven Design y cómo sus conceptos clave (entidades, agregados, repositorios y bounded contexts) llevan a un código más expresivo."
 imagenPortada: "https://i.imgur.com/Y7Fi4Yg.png?w=800&h=500&fit=crop"
 etiquetas: ["Architecture", "DDD", "Domain-Driven Design", "Best Practices", "Software"]
 categoria: "tech"
@@ -139,7 +139,7 @@ public interface PedidoRepository {
 }
 ```
 
-La implementación concreta vive en la capa de infraestructura — fuera del dominio. Este es exactamente el mismo principio que usa la arquitectura hexagonal con los puertos y adaptadores.
+La implementación concreta vive en la capa de infraestructura — fuera del dominio. Este es exactamente el mismo principio que usa la [arquitectura hexagonal](/2026/06/arquitectura-hexagonal) con los puertos y adaptadores.
 
 ## Cuándo usar DDD
 
@@ -147,7 +147,7 @@ DDD no es la respuesta correcta para todos los proyectos. Su valor aparece cuand
 
 Para un CRUD simple, aplicar DDD completo es sobreespecificación. Pero incluso en proyectos pequeños, algunos de sus conceptos son útiles: el lenguaje ubicuo hace que el código sea más fácil de leer, y los value objects eliminan clases enteras de bugs relacionados con validación y comparación.
 
-La conexión con otros patrones que ya hemos visto en el blog es directa: la arquitectura hexagonal define cómo separar el dominio de la infraestructura; CQRS define cómo separar las lecturas de las escrituras; DDD define cómo estructurar el dominio mismo. Los tres se complementan bien cuando el problema lo amerita.
+La conexión con otros patrones que ya hemos visto en el blog es directa: la arquitectura hexagonal define cómo separar el dominio de la infraestructura; [CQRS](/2026/06/cqrs-arquitectura) define cómo separar las lecturas de las escrituras; DDD define cómo estructurar el dominio mismo. Los tres se complementan bien cuando el problema lo amerita.
 
 ## El modelo de dominio como corazón del sistema
 

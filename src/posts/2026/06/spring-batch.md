@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Batch: procesamiento de datos en lotes con Spring Boot"
-seoTitulo: "Spring Batch: guía práctica de procesamiento batch con Spring Boot"
+seoTitulo: "Spring Batch: procesamiento batch con Spring Boot"
 fecha: "2026-06-21"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a construir pipelines de procesamiento batch con Spring Batch: Jobs, Steps, chunk-oriented processing, ItemReader, ItemProcessor, ItemWriter y manejo de errores."
+descripcion: "Pipelines batch con Spring Batch: Jobs, Steps, procesamiento por chunks, ItemReader, ItemProcessor, ItemWriter y manejo de errores."
 imagenPortada: "https://i.imgur.com/YvDSYzx.png?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Spring Batch", "Java", "Backend", "Batch Processing", "ETL"]
 categoria: "tech"

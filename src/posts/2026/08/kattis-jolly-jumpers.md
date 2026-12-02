@@ -1,10 +1,10 @@
 ---
 titulo: "Kattis - Jolly Jumpers"
-seoTitulo: "Kattis Jolly Jumpers — solución en Python: verificar diferencias consecutivas completas"
+seoTitulo: "Kattis Jolly Jumpers: solución en Python explicada"
 fecha: "2026-08-14"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Dificultad: 2.5 Media"
+descripcion: "Solución de Kattis Jolly Jumpers en Python: comprueba que las diferencias absolutas consecutivas cubren de 1 a n−1. Casos borde y código."
 imagenPortada: "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=800&h=500&fit=crop"
 etiquetas: ["Kattis", "Sets", "Math", "Sorting"]
 categoria: "coding"
@@ -154,3 +154,7 @@ for line in sys.stdin:
 <br/>
 
 > You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. Usar una estructura para registrar lo que ya apareció es la idea de [4C - Registration System](/2026/09/4c-registration-system).

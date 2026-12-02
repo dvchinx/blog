@@ -1,10 +1,10 @@
 ---
 titulo: "Spring Boot Actuator: monitoreo y observabilidad en producción"
-seoTitulo: "Spring Boot Actuator: health checks, métricas y monitoreo en producción"
+seoTitulo: "Spring Boot Actuator: health checks, métricas y monitoreo"
 fecha: "2026-06-08"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a usar Spring Boot Actuator para exponer endpoints de salud, métricas e información del sistema. Cubre configuración, seguridad de endpoints, integración con Micrometer y Prometheus, y personalización de health checks."
+descripcion: "Spring Boot Actuator: expón health checks, métricas e información del sistema, asegura los endpoints e integra Micrometer y Prometheus."
 imagenPortada: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop"
 etiquetas: ["Spring Boot", "Actuator", "Java", "Backend", "Monitoreo", "Prometheus", "Micrometer"]
 categoria: "tech"
@@ -89,7 +89,7 @@ El endpoint `/actuator/health` devuelve el estado agregado de la aplicación. Po
 - **DiskSpaceHealthIndicator**: espacio disponible en disco
 - **DataSourceHealthIndicator**: conectividad con la base de datos
 - **RedisHealthIndicator**: si Redis está configurado
-- Otros indicadores para RabbitMQ, MongoDB, Elasticsearch, etc.
+- Otros indicadores para [RabbitMQ](/2026/07/spring-amqp-rabbitmq), [MongoDB](/2026/07/spring-data-mongodb), Elasticsearch, etc.
 
 La respuesta básica:
 
@@ -134,7 +134,7 @@ Con eso la respuesta incluye el estado de cada dependencia:
 }
 ```
 
-El estado general es `DOWN` si cualquier componente individual está en `DOWN`. Esto es lo que usa un load balancer o un orchestrador como Kubernetes para determinar si debe enviar tráfico a la instancia.
+El estado general es `DOWN` si cualquier componente individual está en `DOWN`. Esto es lo que usa un load balancer o un orchestrador como [Kubernetes](/2026/10/spring-boot-kubernetes) para determinar si debe enviar tráfico a la instancia.
 
 ### Health check personalizado
 

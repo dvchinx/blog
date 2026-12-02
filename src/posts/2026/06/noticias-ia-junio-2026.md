@@ -1,10 +1,10 @@
 ---
 titulo: "Lo más importante en IA: junio de 2026"
-seoTitulo: "Noticias de inteligencia artificial junio 2026: Apple WWDC, Anthropic y OpenAI"
+seoTitulo: "Noticias de IA junio 2026: WWDC, Anthropic y OpenAI"
 fecha: "2026-06-02"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Apple prepara la mayor renovación de Siri en su historia para WWDC 2026, Anthropic lanza agentes gestionados y cambia su modelo de facturación, y OpenAI avanza hacia su IPO con GPT-5.5 como experiencia por defecto."
+descripcion: "Noticias de IA de junio 2026: Apple renueva Siri en la WWDC, Anthropic lanza agentes gestionados y OpenAI avanza hacia su IPO con GPT-5.5."
 imagenPortada: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "Apple", "Anthropic", "OpenAI"]
 categoria: "tech"

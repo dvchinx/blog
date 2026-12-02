@@ -1,10 +1,10 @@
 ---
 titulo: "Kattis - Ants"
-seoTitulo: "Kattis Ants — solución en Python: el truco de las hormigas que se atraviesan"
+seoTitulo: "Kattis Ants: solución en Python y el truco clave"
 fecha: "2026-07-31"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Dificultad: 2.1 Fácil"
+descripcion: "Solución de Kattis Ants en Python: si las hormigas se atraviesan en vez de rebotar, el tiempo mínimo y el máximo salen de una sola pasada."
 imagenPortada: "https://i.imgur.com/v3rMluG.png?w=800&h=600&fit=crop"
 etiquetas: ["Kattis", "Greedy", "Math"]
 categoria: "coding"
@@ -146,3 +146,7 @@ print("\n".join(out))
 <br/>
 
 > You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. Otro problema de Kattis donde una observación simplifica todo es [Jolly Jumpers](/2026/08/kattis-jolly-jumpers).

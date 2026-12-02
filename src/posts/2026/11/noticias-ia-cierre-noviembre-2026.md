@@ -1,6 +1,6 @@
 ---
 titulo: "Noticias IA en el cierre de noviembre: Anthropic debuta en Nasdaq, Fable 5.2, GPT-6.2 y la vuelta de Jensen Huang"
-seoTitulo: "Noticias IA cierre noviembre 2026: IPO de Anthropic y GPT-6.2"
+seoTitulo: "Noticias IA fin de noviembre 2026: IPO de Anthropic"
 fecha: "2026-11-31"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"

@@ -1,10 +1,10 @@
 ---
 titulo: "Documentación automática de APIs con Springdoc OpenAPI en Spring Boot"
-seoTitulo: "Springdoc OpenAPI en Spring Boot: guía completa de documentación automática de APIs REST"
+seoTitulo: "Springdoc OpenAPI en Spring Boot: Swagger UI y docs"
 fecha: "2026-08-08"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende a generar documentación interactiva de tus APIs REST con Springdoc OpenAPI: configura Swagger UI, anota controladores y DTOs, protege el esquema con JWT, organiza múltiples grupos de APIs y personaliza la especificación para entornos reales."
+descripcion: "Documenta tus APIs REST con Springdoc OpenAPI en Spring Boot: Swagger UI, anotaciones en controladores y DTOs, seguridad JWT y grupos de APIs."
 imagenPortada: "https://i.imgur.com/D0kJrND.png?w=800&h=600&fit=crop"
 etiquetas: ["Spring Boot", "OpenAPI", "Swagger", "Java", "Backend", "REST API", "Documentación"]
 categoria: "tech"
@@ -29,7 +29,7 @@ Springdoc OpenAPI tiene una única dependencia que incluye tanto la generación 
 </dependency>
 ```
 
-Si usas WebFlux en lugar de Spring MVC, cambia el artefacto por `springdoc-openapi-starter-webflux-ui`.
+Si usas [WebFlux](/2026/06/spring-webflux) en lugar de Spring MVC, cambia el artefacto por `springdoc-openapi-starter-webflux-ui`.
 
 Con solo agregar la dependencia y arrancar la aplicación, Springdoc ya genera la especificación en `http://localhost:8080/v3/api-docs` y abre Swagger UI en `http://localhost:8080/swagger-ui.html`.
 
@@ -344,7 +344,7 @@ También es posible excluir un controlador entero aplicando `@Hidden` a nivel de
 
 ## Integración con Spring Security
 
-Si la aplicación usa Spring Security, hay que permitir el acceso a las rutas de Springdoc en la configuración de seguridad:
+Si la aplicación usa [Spring Security](/2026/05/spring-security-jwt), hay que permitir el acceso a las rutas de Springdoc en la configuración de seguridad:
 
 ```java
 @Bean

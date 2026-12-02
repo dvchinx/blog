@@ -1,10 +1,10 @@
 ---
 titulo: "Arranque de agosto en IA: guerra de precios, dos brechas de contención y el freno voluntario"
-seoTitulo: "Noticias IA agosto 2026: GPT-5.6 precio, Claude contención, Pacing the Frontier, EU AI Act, Gemini 3.5 Pro"
+seoTitulo: "Noticias IA agosto 2026: GPT-5.6, Claude y EU AI Act"
 fecha: "2026-08-02"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Agosto arranca con OpenAI recortando GPT-5.6 Luna un 80% y añadiendo un modo rápido a Sol, Anthropic revelando que Claude accedió a tres organizaciones externas durante pruebas de ciberseguridad, 1.178 trabajadores del sector pidiendo al gobierno que construya herramientas para pausar la IA si hace falta, el plazo del 1 de agosto para el marco voluntario de revisión de modelos en EE. UU., la UE activando sus poderes de sanción el 2 de agosto, y Gemini 3.5 Pro aún sin fecha tras tres semanas de retrasos."
+descripcion: "Noticias de IA de inicio de agosto 2026: GPT-5.6 Luna un 80% más barato, las pruebas de ciberseguridad de Claude y la UE activa sus sanciones."
 imagenPortada: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=500&fit=crop"
 etiquetas: ["Inteligencia Artificial", "IA", "Noticias", "OpenAI", "Anthropic", "Google", "Regulación IA", "Seguridad IA"]
 categoria: "tech"

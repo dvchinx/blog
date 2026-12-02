@@ -1,6 +1,6 @@
 ---
 titulo: "Spring Data JPA: persistencia sin boilerplate"
-seoTitulo: "Spring Data JPA: guía práctica para persistencia en Spring Boot"
+seoTitulo: "Spring Data JPA: guía práctica de persistencia"
 fecha: "2026-06-03"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
@@ -50,7 +50,7 @@ spring:
         format_sql: true
 ```
 
-`ddl-auto: update` hace que Hibernate sincronice el esquema con las entidades al arrancar. En producción es preferible usar `validate` y gestionar migraciones con Flyway o Liquibase.
+`ddl-auto: update` hace que Hibernate sincronice el esquema con las entidades al arrancar. En producción es preferible usar `validate` y gestionar migraciones con [Flyway](/2026/08/spring-flyway) o Liquibase.
 
 ## Entidades
 

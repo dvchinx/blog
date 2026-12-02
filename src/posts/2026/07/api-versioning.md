@@ -1,10 +1,10 @@
 ---
 titulo: "API Versioning: cómo evolucionar tus APIs REST sin romper a tus clientes"
-seoTitulo: "API Versioning: estrategias para versionar APIs REST y mantener compatibilidad hacia atrás"
+seoTitulo: "Versionado de APIs REST: estrategias y compatibilidad"
 fecha: "2026-07-29"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Aprende las principales estrategias de versionado de APIs REST —URI, cabecera, query param y media type—, cuándo introducir una nueva versión y cómo gestionar la deprecación sin romper a tus clientes existentes."
+descripcion: "Cómo versionar APIs REST (URI, cabecera, query param o media type), cuándo crear una versión nueva y cómo deprecar sin romper a tus clientes."
 imagenPortada: "https://i.imgur.com/QmXu2Nb.png?w=800&h=500&fit=crop"
 etiquetas: ["API Design", "REST", "Best Practices", "Architecture", "Software"]
 categoria: "tech"

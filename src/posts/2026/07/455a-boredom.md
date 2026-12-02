@@ -1,10 +1,10 @@
 ---
 titulo: "Codeforces 455A - Boredom"
-seoTitulo: "Solución de 455A. Boredom (CodeForces) en Python — Programación Dinámica"
+seoTitulo: "Codeforces 455A Boredom: solución con DP en Python"
 fecha: "2026-07-18"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Codeforces Round 260 (Div. 1)"
+descripcion: "Solución de Codeforces 455A Boredom en Python: reduce el problema a frecuencias y aplica programación dinámica, como en House Robber. Código explicado."
 imagenPortada: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&h=500&fit=crop"
 etiquetas: ["CodeForces", "1500 elo", "DP", "Greedy"]
 categoria: "coding"
@@ -193,3 +193,7 @@ main()
 <br/>
 
 > You are welcome to share your solution in another programming language
+
+## Sigue practicando
+
+Si estás empezando, la [ruta para llegar a 1000 de rating en Codeforces](/2026/11/ruta-1000-rating-codeforces) ordena los temas que conviene dominar y los problemas para practicar cada uno. Para seguir con programación dinámica, [189A - Cut Ribbon](/2026/07/189a-cut-ribbon) se modela como una mochila ilimitada.

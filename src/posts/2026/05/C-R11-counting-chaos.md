@@ -1,10 +1,10 @@
 ---
 titulo: "CCPL R11 - C. Counting Chaos"
-seoTitulo: "Solución de C. Couting Chaos (UVa 11309) | CCPL R11 | Python"
+seoTitulo: "UVa 11309 Counting Chaos: solución en Python (CCPL R11)"
 fecha: "2026-05-21"
 nombreAutor: "Jesús Flórez"
 fotoAutor: "/authors/jesus-florez.jpeg"
-descripcion: "Ejercicio C - CCPL R11 2025"
+descripcion: "Solución de UVa 11309 Counting Chaos (CCPL R11) en Python: precalcula los horarios palíndromos del día y halla el siguiente con búsqueda binaria."
 imagenPortada: "https://i.imgur.com/TN5kzeQ.png?w=1000&h=500&fit=crop"
 etiquetas: ["CCPL", "UVa", "Precomputation", "Binary Search"]
 categoria: "coding"
@@ -325,3 +325,7 @@ for _ in range(n):
         print(print_time(palindromic_times[i]))
 ```
 </details>
+
+## Sigue practicando
+
+Si todavía estás eligiendo dónde entrenar, en [Codeforces vs AtCoder vs Kattis](/2026/11/codeforces-vs-atcoder-vs-kattis) se comparan las tres plataformas y hay una ruta semanal para combinarlas. La búsqueda binaria sobre datos precalculados vuelve a aparecer en [474B - Worms](/2026/07/474b-worms).

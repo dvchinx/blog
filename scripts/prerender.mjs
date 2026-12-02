@@ -159,6 +159,14 @@ function domProps(props) {
   return rest
 }
 
+// Solo los enlaces a otros sitios abren pestaña nueva; los internos y las
+// anclas navegan en la misma, como cualquier enlace del blog.
+function linkProps(props) {
+  const rest = domProps(props)
+  const external = /^https?:\/\//.test(rest.href || '') && !rest.href.startsWith('https://blog.jesusflorez.cloud/')
+  return external ? { ...rest, target: '_blank', rel: 'noopener noreferrer' } : rest
+}
+
 function renderArticleHtml(markdown) {
   const components = {
     pre: (props) => e(React.Fragment, null, props.children),
@@ -178,7 +186,7 @@ function renderArticleHtml(markdown) {
         code
       )
     },
-    a: (props) => e('a', { ...domProps(props), target: '_blank', rel: 'noopener noreferrer' }),
+    a: (props) => e('a', linkProps(props)),
     img: (props) => e('img', { ...domProps(props), loading: 'lazy' })
   }
 

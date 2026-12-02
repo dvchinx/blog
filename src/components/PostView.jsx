@@ -18,6 +18,14 @@ function domProps(props) {
   return rest
 }
 
+// Solo los enlaces a otros sitios abren pestaña nueva; los internos y las
+// anclas navegan en la misma, como cualquier enlace del blog.
+function linkProps(props) {
+  const rest = domProps(props)
+  const external = /^https?:\/\//.test(rest.href || '') && !rest.href.startsWith('https://blog.jesusflorez.cloud/')
+  return external ? { ...rest, target: '_blank', rel: 'noopener noreferrer' } : rest
+}
+
 function PostView() {
   const { year, month, slug } = useParams()
   const entry = findPost(year, month, slug)
@@ -181,7 +189,7 @@ function PostView() {
                 </SyntaxHighlighter>
               )
             },
-            a: (props) => <a target="_blank" rel="noopener noreferrer" {...domProps(props)} />,
+            a: (props) => <a {...linkProps(props)} />,
             img: (props) => <img loading="lazy" {...domProps(props)} />
           }}
         >

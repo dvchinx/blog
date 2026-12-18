@@ -436,13 +436,13 @@ public interface PedidoRepository extends JpaRepository<Pedido, Long> {
     @EntityGraph(attributePaths = {"cliente", "lineas"})
     Optional<Pedido> findWithDetalleById(Long id);
 
-    // Para listados paginados: cliente con JOIN (relación a uno, no rompe la paginación)
+    // Para listados paginados: cliente con JOIN (relación a uno, no multiplica filas)
     @EntityGraph(attributePaths = "cliente")
     Page<Pedido> findAllBy(Pageable pageable);
 }
 ```
 
-En listados paginados no hagas *fetch join* de colecciones (`lineas`): Hibernate no puede paginar en SQL y acaba cargando todo en memoria con el aviso `HHH90003004`. Para las colecciones, configura `spring.jpa.properties.hibernate.default_batch_fetch_size: 50` y Hibernate cargará las líneas de toda la página en una o dos consultas con `IN (...)`. Y para listados que solo muestran unas columnas, considera saltarte la entidad: una proyección con `record` en la consulta JPQL evita cargar entidades gestionadas, y MapStruct se reserva para los casos en que sí trabajas con el modelo completo.
+En listados paginados, el *fetch join* de colecciones (`lineas`) depende de tu versión de Hibernate: desde la 7.4, incluida en Spring Boot 4.2, [el límite se aplica en la base de datos](https://docs.hibernate.org/orm/7.4/whats-new/); en las anteriores, Hibernate carga todo en memoria con el aviso `HHH90003004`. Una alternativa que funciona igual en todas las versiones es dejar las colecciones *lazy* y configurar `spring.jpa.properties.hibernate.default_batch_fetch_size: 50`: Hibernate cargará las líneas de toda la página en una o dos consultas con `IN (...)`. Y para listados que solo muestran unas columnas, considera saltarte la entidad: una proyección con `record` en la consulta JPQL evita cargar entidades gestionadas, y MapStruct se reserva para los casos en que sí trabajas con el modelo completo.
 
 Otro detalle sutil: **evita mapear la relación inversa**. Si `LineaResponse` tuviera un campo `pedido` y `PedidoResponse` tuviera `lineas`, MapStruct generaría una recursión infinita (o tendrías que romperla con `@Context` y un registro de objetos visitados). Diseña los DTO como árboles, no como grafos: el hijo no necesita apuntar al padre.
 

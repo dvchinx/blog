@@ -407,16 +407,23 @@ public List<PedidoResumen> siguientes(EstadoPedido estado, CursorPedido cursor, 
 
 Para saber si hay más resultados sin un `count`, aplica el mismo truco que `Slice`: pide `limit + 1` filas y, si llegan, descarta la última y marca `hasNext = true`.
 
-## Paginación con JOIN FETCH: el error que carga la tabla en memoria
+## Paginación con JOIN FETCH: qué cambia en Hibernate 7.4
 
 Un caso clásico: quieres paginar pedidos y traer sus líneas en la misma consulta para evitar el N+1.
 
 ```java
 @Query("select p from Pedido p join fetch p.lineas where p.estado = :estado")
-Page<Pedido> conLineas(EstadoPedido estado, Pageable pageable); // ¡cuidado!
+Page<Pedido> conLineas(EstadoPedido estado, Pageable pageable); // depende de tu versión de Hibernate
 ```
 
-SQL no puede aplicar `LIMIT 20` a "20 pedidos" cuando cada pedido ocupa varias filas por sus líneas, así que Hibernate trae **todos** los resultados y pagina en memoria, dejando en el log el aviso `HHH90003004: firstResult/maxResults specified with collection fetch; applying in memory`. Con una tabla pequeña no se nota; con una grande es un `OutOfMemoryError` esperando turno. Haz que falle en lugar de avisar:
+Un `LIMIT 20` sobre el resultado del *join* cortaría filas, no pedidos, porque cada pedido ocupa tantas filas como líneas tiene. Lo que hace Hibernate con eso depende de la versión:
+
+- **Hibernate 7.4 o posterior** (el que incluyen Spring Boot 4.1 y 4.2): el límite se aplica en la base de datos, en una subconsulta sobre los pedidos, y el *join* con las líneas se hace después. Las [notas de Hibernate 7.4](https://docs.hibernate.org/orm/7.4/whats-new/) lo dan por seguro en todas las bases de datos soportadas excepto Sybase ASE.
+- **Hibernate 7.3 y anteriores** (incluido Hibernate 6, el de Spring Boot 3): trae **todos** los resultados y pagina en memoria, dejando en el log el aviso `HHH90003004: firstResult/maxResults specified with collection fetch; applying in memory`. Con una tabla pequeña no se nota; con una grande es un `OutOfMemoryError` esperando turno.
+
+Aunque estés en 7.4, toma dos precauciones. No filtres por la propia colección que cargas: hay [casos documentados](https://github.com/omnifaces/omnipersistence/issues/59) en los que la condición acaba en la subconsulta y produce un error de SQL. Y no ejecutes la misma consulta con y sin paginación (por ejemplo, con `Pageable.unpaged()`): según el error HHH-20943, cuya [corrección](https://github.com/hibernate/hibernate-orm/pull/13611) seguía pendiente a principios de diciembre de 2026, el plan cacheado sin límite puede reutilizarse y devolver todos los resultados.
+
+Si tu versión es anterior a la 7.4, haz que falle en lugar de avisar:
 
 ```yaml
 spring:
@@ -425,7 +432,7 @@ spring:
       hibernate.query.fail_on_pagination_over_collection_fetch: true
 ```
 
-La solución es paginar en dos pasos: primero los identificadores (paginación barata, sin colecciones) y después las entidades completas para esos identificadores.
+Y pagina en dos pasos: primero los identificadores (paginación barata, sin colecciones) y después las entidades completas para esos identificadores. La técnica funciona igual en todas las versiones, así que también sirve en 7.4 si necesitas filtrar por la colección.
 
 ```java
 @Query("select p.id from Pedido p where p.estado = :estado")
@@ -504,7 +511,7 @@ Añade un segundo test que inserte registros entre dos llamadas: con keyset, los
 6. **Crea el índice compuesto que coincide con filtro + orden** y verifica el plan con `EXPLAIN ANALYZE`.
 7. **Columnas de keyset `NOT NULL`** y presentes en cualquier proyección.
 8. **Cursores opacos, tipados y validados**, idealmente firmados y ligados a los filtros con los que se generaron.
-9. **Nunca pagines sobre un `JOIN FETCH` de colecciones**: activa `fail_on_pagination_over_collection_fetch` y pagina en dos pasos.
+9. **Comprueba tu versión de Hibernate antes de paginar un `JOIN FETCH` de colecciones**: antes de la 7.4, activa `fail_on_pagination_over_collection_fetch` y pagina en dos pasos.
 10. **Prueba los bordes con la base de datos real**: empates, última página parcial, inserciones concurrentes y cursores inválidos.
 
 ## Preguntas frecuentes
@@ -531,10 +538,10 @@ Devuelve un `PagedModel` (`new PagedModel<>(page)`) o tu propio DTO de respuesta
 
 ### ¿Se puede usar paginación con JOIN FETCH en Spring Data JPA?
 
-No directamente con colecciones: Hibernate no puede aplicar el `LIMIT` en SQL y pagina en memoria tras cargar todos los resultados, con el aviso `HHH90003004`. La solución es paginar primero los identificadores y, en una segunda consulta, cargar las entidades con `JOIN FETCH` para esos IDs. Activa `hibernate.query.fail_on_pagination_over_collection_fetch` para detectar el problema en desarrollo.
+Con relaciones a uno, siempre. Con colecciones depende de la versión: desde Hibernate 7.4 (Spring Boot 4.1 y 4.2) el límite se aplica en la base de datos mediante una subconsulta. En versiones anteriores, Hibernate carga todos los resultados y pagina en memoria con el aviso `HHH90003004`; ahí conviene paginar primero los identificadores y cargar después las entidades con `JOIN FETCH` para esos IDs.
 
 ## Conclusión
 
 La paginación en Spring Boot empieza con un `Pageable` y una línea de código, y por eso es fácil no volver a pensar en ella hasta que el endpoint se convierte en el más lento del sistema. Las decisiones importantes son pocas: qué devuelves (`Page` solo si alguien mira el total, `Slice` o `Window` en el resto de casos), con qué orden (determinista y con índice) y qué contrato expones (`page`/`size` para tablas administrativas, cursor opaco para APIs y scroll infinito).
 
-Si te quedas con lo esencial: ordena siempre con la clave primaria como desempate, limita el tamaño de página, no serialices `PageImpl`, desconfía del `count` y de los `JOIN FETCH` paginados, y cuando la tabla crezca pasa a keyset con `Window` y `ScrollPosition`, que Spring Data ya trae de serie. Con un índice compuesto que encaje con el filtro y el orden, la página 50.000 responde igual de rápido que la primera, y la base de datos deja de pagar por filas que nadie va a ver.
+Si te quedas con lo esencial: ordena siempre con la clave primaria como desempate, limita el tamaño de página, no serialices `PageImpl`, desconfía del `count` y, antes de Hibernate 7.4, de los `JOIN FETCH` de colecciones paginados, y cuando la tabla crezca pasa a keyset con `Window` y `ScrollPosition`, que Spring Data ya trae de serie. Con un índice compuesto que encaje con el filtro y el orden, la página 50.000 responde igual de rápido que la primera, y la base de datos deja de pagar por filas que nadie va a ver.
